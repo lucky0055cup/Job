@@ -15,6 +15,7 @@ import html
 import json
 import re
 import urllib.request
+from urllib.parse import urljoin
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
 from email.utils import parsedate_to_datetime
@@ -22,9 +23,9 @@ from email.utils import parsedate_to_datetime
 OUT = "jobs.json"
 UA = {"User-Agent": "Mozilla/5.0 (compatible; JobScanner/1.0)"}
 TIMEOUT = 20
-MAX_DETAIL = 80      # post pages opened per run (rest are done on later runs)
-KEEP_EXPIRED_DAYS = 14
-KEEP_UNDATED_DAYS = 60
+MAX_DETAIL = 120     # post pages opened per run (rest are done on later runs)
+KEEP_EXPIRED_DAYS = 30
+KEEP_UNDATED_DAYS = 120
 
 # sector: "Government" or "Private" (default for that source; text can override)
 # NOTE: feed addresses are not guaranteed - check the run log (the "sources"
@@ -35,6 +36,72 @@ FEEDS = [
     {"name": "RojgarResult", "url": "https://www.rojgarresult.com/feed/", "sector": "Government"},
     {"name": "SarkariNaukriBlog", "url": "https://www.sarkarinaukriblog.com/feeds/posts/default?alt=rss&max-results=100", "sector": "Government"},
     {"name": "FreeJobAlert-Private", "url": "https://www.freejobalert.com/category/private-jobs/feed/", "sector": "Private"},
+]
+
+
+# Official / company websites WITHOUT an RSS feed. The scanner opens the page
+# and collects every link that looks like a recruitment / vacancy /
+# notification / career / PDF link. level / state / district / area are
+# defaults used when the post text does not say.
+# sector: "Government", "Private" or "Mixed".
+def P(name, url, sector="Government", level="Other", state="", district="", area=""):
+    return {"type": "page", "name": name, "url": url, "sector": sector,
+            "level": level, "state": state, "district": district, "area": area}
+
+
+WB = "West Bengal"
+PAGES = [
+    # ---- Central government / banks / schools
+    P("Employment News", "https://www.employmentnews.gov.in/", level="Central"),
+    P("National Career Service", "https://www.ncs.gov.in/", sector="Mixed", level="Central"),
+    P("SSC", "https://ssc.gov.in/", level="Central"),
+    P("UPSC", "https://upsc.gov.in/", level="Central"),
+    P("IBPS", "https://www.ibps.in/", level="Central"),
+    P("UCO Bank", "https://www.uco.bank.in/", level="Central", state=WB, area="Kolkata"),
+    P("SBI Careers", "https://sbi.co.in/web/careers", level="Central"),
+    P("KVS", "https://kvsangathan.nic.in/", level="Central"),
+    P("NVS", "https://navodaya.gov.in/", level="Central"),
+    P("IIEST Shibpur", "https://www.iiests.ac.in/", level="Central", state=WB, area="Howrah"),
+    # ---- Railway
+    P("Indian Railways", "https://indianrailways.gov.in/", level="Central"),
+    P("Eastern Railway RRC", "https://rrcer.com/", level="Central", state=WB, area="Howrah"),
+    P("RRB Kolkata", "https://www.rrbkolkata.gov.in/", level="Central", state=WB, area="Kolkata"),
+    P("South Eastern Railway", "https://ser.indianrailways.gov.in/", level="Central", state=WB, area="Kharagpur"),
+    # ---- West Bengal state
+    P("WBPSC", "https://wbpsc.gov.in/", level="State", state=WB),
+    P("WBSSC", "https://www.wbssc.gov.in/", level="State", state=WB),
+    P("WBHRB Health Recruitment", "https://wbhrb.in/", level="State", state=WB),
+    P("WB Health Department", "https://www.wbhealth.gov.in/", level="State", state=WB),
+    P("WB Police", "https://wbpolice.gov.in/", level="State", state=WB),
+    P("WBSETCL", "https://www.wbsetcl.in/", level="State", state=WB),
+    P("WBSEDCL", "https://www.wbsedcl.in/", level="State", state=WB),
+    # ---- District / municipal
+    P("Howrah District", "https://howrah.gov.in/", level="District", state=WB, district="Howrah", area="Howrah"),
+    P("Hooghly District", "https://hooghly.gov.in/", level="District", state=WB, district="Hooghly", area="Hooghly"),
+    P("Purba Medinipur District", "https://purbamedinipur.gov.in/", level="District", state=WB, district="Purba Medinipur", area="Purba Medinipur"),
+    P("Paschim Medinipur District", "https://paschimmedinipur.gov.in/", level="District", state=WB, district="Paschim Medinipur", area="Paschim Medinipur"),
+    P("Kolkata District", "https://kolkata.gov.in/", level="District", state=WB, district="Kolkata", area="Kolkata"),
+    P("Kolkata Municipal Corporation", "https://www.kmcgov.in/", level="District", state=WB, district="Kolkata", area="Kolkata"),
+    # ---- Job listing websites (pages)
+    P("Jobs in Kolkata", "https://jobsinkolkata.in/", sector="Mixed", state=WB, area="Kolkata"),
+    P("FreeJobAlert (home)", "https://www.freejobalert.com/"),
+    P("India Government Jobs", "https://www.indgovtjobs.in/"),
+]
+
+# Your local areas. Jobs that mention these words get an area tag.
+AREAS = [
+    ("Howrah", r"howrah"),
+    ("Kharagpur", r"kharagpur"),
+    ("South Eastern Railway", r"south[\s-]*east(?:ern)?\s*railway"),
+    ("Purba Medinipur", r"purba\s*medinipur|east\s*midnapore|purba\s*midnapore"),
+    ("Paschim Medinipur", r"paschim\s*medinipur|west\s*midnapore"),
+    ("Panskura", r"panskura|paskura"),
+    ("Mecheda", r"mecheda|mechada"),
+    ("Uluberia", r"uluberia"),
+    ("Bagnan", r"bagnan"),
+    ("Kolaghat", r"kolaghat"),
+    ("Kolkata", r"kolkata|calcutta"),
+    ("Hooghly", r"hooghly|hugli"),
 ]
 
 STATES = [
@@ -164,7 +231,13 @@ def find_state(text):
 
 def find_district(text):
     m = re.search(r"District\s+([A-Z][a-z]{2,})", text) or re.search(r"([A-Z][a-z]{2,})\s+(?:District|Zilla)", text)
-    return m.group(1) if m else ""
+    if not m:
+        return ""
+    name = m.group(1)
+    if name in {"Hospital", "Court", "Magistrate", "Collector", "Office", "Level", "Wise", "Health",
+                "Education", "Administration", "Judge", "Police", "Recruitment", "Level"}:
+        return ""
+    return name
 
 
 def find_notification(body):
@@ -211,6 +284,41 @@ def parse_feed(xml_bytes):
     return items
 
 
+JOB_WORDS = re.compile(r"(?i)recruit|vacanc|notification|advertis|advt|career|walk[\s-]*in|engagement|invit|appointment|applications?\b|apply|\bjobs?\b|opening|empanel|contractual|deputation|posts? of|\bposts\b")
+SKIP_LABEL = re.compile(r"(?i)^(home|contact|about|login|sitemap|faq|skip|privacy|disclaimer)\b")
+
+
+def parse_page(raw, base):
+    """Collect job-looking links from an ordinary web page."""
+    page = raw.decode("utf-8", "ignore")
+    items, seen = [], set()
+    for href, label in re.findall(r'(?is)<a\b[^>]*?href=["\']([^"\']+)["\'][^>]*>(.*?)</a>', page):
+        title = text_of(label)
+        href = html.unescape(href).strip()
+        if len(title) < 8 or len(title) > 250 or SKIP_LABEL.match(title):
+            continue
+        if href.lower().startswith(("#", "javascript:", "mailto:", "tel:")):
+            continue
+        url = urljoin(base, href)
+        if not url.startswith("http") or url in seen:
+            continue
+        is_pdf = url.lower().split("?")[0].endswith(".pdf")
+        if not (JOB_WORDS.search(title) or (is_pdf and JOB_WORDS.search(url))):
+            continue
+        seen.add(url)
+        items.append({"title": title, "link": url, "date": "", "desc": ""})
+        if len(items) >= 150:
+            break
+    return items
+
+
+def find_areas(text, default=None):
+    found = [name for name, pat in AREAS if re.search(pat, text or "", re.I)]
+    if default and default not in found:
+        found.append(default)
+    return found
+
+
 def feed_date(s):
     if not s:
         return None
@@ -250,6 +358,11 @@ def build_job(item, src):
     else:
         level = "Other"
 
+    state = state or src.get("state", "")
+    district = district or src.get("district", "")
+    if sector != "Private" and level == "Other" and src.get("level"):
+        level = src["level"]
+
     age = find_age(base)
     last = find_last_date(base)
     posted = feed_date(item["date"]) or dt.date.today()
@@ -260,6 +373,7 @@ def build_job(item, src):
         "level": level,
         "state": state,
         "district": district,
+        "area": find_areas(base, src.get("area")),
         "quals": find_quals(f"{title} {desc[:600]}"),
         "age_min": age[0] if age else None,
         "age_max": age[1] if age else None,
@@ -274,6 +388,8 @@ def build_job(item, src):
 
 def enrich(job):
     job["detail"] = True
+    if job["link"].lower().split("?")[0].endswith(".pdf"):
+        return
     try:
         page = get(job["link"]).decode("utf-8", "ignore")
     except Exception:
@@ -295,6 +411,7 @@ def enrich(job):
     n = find_notification(body)
     if n:
         job["notification"] = n
+    job["area"] = sorted(set(job.get("area", [])) | set(find_areas(text[:3000])))
 
 
 def main():
@@ -308,12 +425,15 @@ def main():
 
     def load_feed(src):
         try:
-            return src, parse_feed(get(src["url"])), None
+            raw = get(src["url"])
+            if src.get("type") == "page":
+                return src, parse_page(raw, src["url"]), None
+            return src, parse_feed(raw), None
         except Exception as e:
             return src, [], str(e)[:120]
 
     with ThreadPoolExecutor(6) as ex:
-        results = list(ex.map(load_feed, FEEDS))
+        results = list(ex.map(load_feed, FEEDS + PAGES))
 
     status, new = [], {}
     for src, items, err in results:
