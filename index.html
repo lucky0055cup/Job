@@ -52,6 +52,12 @@ a.btn.alt{background:transparent;color:var(--brand);border:1px solid var(--brand
         <select id="level"><option value="">All</option><option>Central</option><option>State</option><option>District</option><option>Other</option></select></div>
       <div><label>State</label><select id="state"><option value="">All states</option></select></div>
       <div><label>District</label><input id="district" placeholder="type district name"></div>
+      <div><label>Local area</label>
+        <select id="area"><option value="">All areas</option>
+          <option>Howrah</option><option>Kharagpur</option><option>South Eastern Railway</option>
+          <option>Purba Medinipur</option><option>Paschim Medinipur</option><option>Panskura</option>
+          <option>Mecheda</option><option>Uluberia</option><option>Bagnan</option><option>Kolaghat</option>
+          <option>Kolkata</option><option>Hooghly</option></select></div>
       <div><label>Qualification</label>
         <select id="qual"><option value="">All</option>
           <option>8th Pass</option><option>10th Pass</option><option>12th Pass</option><option>ITI</option><option>Diploma</option>
@@ -82,6 +88,52 @@ a.btn.alt{background:transparent;color:var(--brand);border:1px solid var(--brand
     </table>
   </div>
   <button id="more" class="ghost" style="display:none">Show more</button>
+  <details class="panel" style="margin-top:12px">
+    <summary><b>Job source websites (tap to open)</b></summary>
+    <p class="sub">West Bengal and local</p>
+    <p>
+      <a href="https://wbpsc.gov.in/" target="_blank" rel="noopener">WBPSC</a> |
+      <a href="https://www.wbssc.gov.in/" target="_blank" rel="noopener">WBSSC</a> |
+      <a href="https://wbhrb.in/" target="_blank" rel="noopener">WBHRB Health</a> |
+      <a href="https://www.wbhealth.gov.in/" target="_blank" rel="noopener">WB Health Dept</a> |
+      <a href="https://wbpolice.gov.in/" target="_blank" rel="noopener">WB Police</a> |
+      <a href="https://www.wbsetcl.in/" target="_blank" rel="noopener">WBSETCL</a> |
+      <a href="https://www.wbsedcl.in/" target="_blank" rel="noopener">WBSEDCL</a> |
+      <a href="https://howrah.gov.in/" target="_blank" rel="noopener">Howrah District</a> |
+      <a href="https://hooghly.gov.in/" target="_blank" rel="noopener">Hooghly District</a> |
+      <a href="https://purbamedinipur.gov.in/" target="_blank" rel="noopener">Purba Medinipur</a> |
+      <a href="https://paschimmedinipur.gov.in/" target="_blank" rel="noopener">Paschim Medinipur</a> |
+      <a href="https://kolkata.gov.in/" target="_blank" rel="noopener">Kolkata District</a> |
+      <a href="https://www.kmcgov.in/" target="_blank" rel="noopener">Kolkata Municipal Corp</a> |
+      <a href="https://www.iiests.ac.in/" target="_blank" rel="noopener">IIEST Shibpur</a> |
+      <a href="https://jobsinkolkata.in/" target="_blank" rel="noopener">Jobs in Kolkata</a>
+    </p>
+    <p class="sub">Central, railway, banks, schools</p>
+    <p>
+      <a href="https://www.employmentnews.gov.in/" target="_blank" rel="noopener">Employment News</a> |
+      <a href="https://www.ncs.gov.in/" target="_blank" rel="noopener">National Career Service</a> |
+      <a href="https://ssc.gov.in/" target="_blank" rel="noopener">SSC</a> |
+      <a href="https://upsc.gov.in/" target="_blank" rel="noopener">UPSC</a> |
+      <a href="https://indianrailways.gov.in/" target="_blank" rel="noopener">Indian Railways</a> |
+      <a href="https://rrcer.com/" target="_blank" rel="noopener">Eastern Railway RRC</a> |
+      <a href="https://www.rrbkolkata.gov.in/" target="_blank" rel="noopener">RRB Kolkata</a> |
+      <a href="https://ser.indianrailways.gov.in/" target="_blank" rel="noopener">South Eastern Railway</a> |
+      <a href="https://www.ibps.in/" target="_blank" rel="noopener">IBPS</a> |
+      <a href="https://www.uco.bank.in/" target="_blank" rel="noopener">UCO Bank</a> |
+      <a href="https://sbi.co.in/web/careers" target="_blank" rel="noopener">SBI Careers</a> |
+      <a href="https://kvsangathan.nic.in/" target="_blank" rel="noopener">KVS</a> |
+      <a href="https://navodaya.gov.in/" target="_blank" rel="noopener">NVS</a>
+    </p>
+    <p class="sub">Private and general job sites (search pages)</p>
+    <p>
+      <a href="https://www.naukri.com/jobs-in-howrah" target="_blank" rel="noopener">Naukri - Howrah</a> |
+      <a href="https://www.naukri.com/jobs-in-kolkata" target="_blank" rel="noopener">Naukri - Kolkata</a> |
+      <a href="https://in.indeed.com/jobs?l=Howrah%2C+West+Bengal" target="_blank" rel="noopener">Indeed - Howrah</a> |
+      <a href="https://in.indeed.com/jobs?l=Kolkata%2C+West+Bengal" target="_blank" rel="noopener">Indeed - Kolkata</a> |
+      <a href="https://www.freejobalert.com/" target="_blank" rel="noopener">FreeJobAlert</a> |
+      <a href="https://www.indgovtjobs.in/" target="_blank" rel="noopener">India Government Jobs</a>
+    </p>
+  </details>
   <p class="sub">Details like age, qualification and last date are read automatically from job posts and can be missing or wrong. Always confirm on the official notification before applying.</p>
 </main>
 
@@ -135,6 +187,7 @@ function apply() {
     if (sector && j.sector !== sector) return false;
     if (level && j.level !== level) return false;
     if (state && j.state !== state) return false;
+    if ($("area").value && !(j.area || []).includes($("area").value)) return false;
     if (dist && !((j.district || "") + " " + j.title).toLowerCase().includes(dist)) return false;
     if (qual) {
       if (j.quals && j.quals.length) { if (!j.quals.includes(qual)) return false; }
@@ -186,24 +239,25 @@ function row(j, n) {
     last = esc(fmt(j.last_date)) + '<div class="left ' + cls + '">' + txt + "</div>";
   }
   const place = [j.state, j.district].filter(Boolean).map(esc).join(" / ") || '<span class="mute">-</span>';
+  const areas = (j.area || []).map(a => '<span class="tag">' + esc(a) + "</span>").join("");
   const quals = (j.quals && j.quals.length) ? j.quals.map(q => '<span class="tag">' + esc(q) + "</span>").join("") : '<span class="mute">Not found</span>';
   const isPdf = /\.pdf(\?|$)/i.test(j.notification || "");
   const direct = j.notification && j.notification !== j.link;
   const btn = '<a class="btn' + (direct ? "" : " alt") + '" href="' + esc(safeUrl(j.notification || j.link)) + '" target="_blank" rel="noopener noreferrer">' + (isPdf ? "Notification PDF" : (direct ? "Notification" : "Open post")) + "</a>";
   return "<tr><td>" + n + '</td><td class="title">' + esc(j.title) + '<div class="mute" style="font-weight:400;font-size:12px">Posted ' + esc(fmt(j.posted)) + "</div></td>" +
     '<td><span class="' + (j.sector === "Private" ? "pvt" : "gov") + '">' + esc(j.sector) + "</span></td>" +
-    "<td>" + esc(j.level) + "</td><td>" + place + "</td><td>" + quals + "</td><td>" + age + "</td><td>" + last + "</td>" +
+    "<td>" + esc(j.level) + "</td><td>" + place + (areas ? "<div>" + areas + "</div>" : "") + "</td><td>" + quals + "</td><td>" + age + "</td><td>" + last + "</td>" +
     '<td class="mute">' + esc(j.source) + "</td><td>" + btn + "</td></tr>";
 }
 
-["q","sector","level","state","district","qual","age","from","to","sort","hideExp","unk"].forEach(id => {
+["q","sector","level","state","district","area","qual","age","from","to","sort","hideExp","unk"].forEach(id => {
   $(id).addEventListener(id === "q" || id === "district" || id === "age" ? "input" : "change", render);
 });
 $("more").onclick = more;
 $("refresh").onclick = load;
 $("reset").onclick = () => {
   ["q","district","age","from","to"].forEach(id => $(id).value = "");
-  ["sector","level","state","qual"].forEach(id => $(id).value = "");
+  ["sector","level","state","area","qual"].forEach(id => $(id).value = "");
   $("sort").value = "posted"; $("hideExp").checked = true; $("unk").checked = true;
   render();
 };
