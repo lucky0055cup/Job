@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Job Alert India - Govt and Private Jobs</title>
+<style>
+:root{--bg:#f4f6fb;--card:#fff;--ink:#1b2430;--mute:#667385;--brand:#1a56db;--line:#e2e8f0;--ok:#0e9f6e;--warn:#d97706;--bad:#e02424}
+@media(prefers-color-scheme:dark){:root{--bg:#0f141b;--card:#171e28;--ink:#e6ebf2;--mute:#97a3b4;--brand:#6ea0ff;--line:#263040}}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.45 system-ui,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+header{padding:18px 16px 6px;max-width:1300px;margin:auto}
+h1{margin:0;font-size:22px}
+.sub{color:var(--mute);font-size:13px;margin-top:4px}
+main{max-width:1300px;margin:auto;padding:8px 16px 40px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:12px}
+.filters{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px}
+label{display:block;font-size:12px;color:var(--mute);margin-bottom:3px}
+input,select{width:100%;padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:inherit}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:12px}
+button{padding:8px 14px;border:0;border-radius:8px;background:var(--brand);color:#fff;font:inherit;cursor:pointer}
+button.ghost{background:transparent;color:var(--brand);border:1px solid var(--brand)}
+.chk{display:flex;align-items:center;gap:6px;font-size:13px}
+.chk input{width:auto}
+.tablewrap{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;min-width:980px}
+th,td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--mute);background:var(--bg);position:sticky;top:0}
+td.title{min-width:260px;font-weight:600}
+.tag{display:inline-block;padding:2px 8px;border-radius:99px;font-size:12px;background:var(--bg);border:1px solid var(--line);margin:1px 2px 1px 0;white-space:nowrap}
+.gov{color:var(--brand)} .pvt{color:#9333ea}
+.left{font-size:12px;margin-top:2px}
+.ok{color:var(--ok)} .warn{color:var(--warn)} .bad{color:var(--bad)}
+a.btn{display:inline-block;padding:6px 10px;border-radius:8px;background:var(--brand);color:#fff;text-decoration:none;font-size:13px;white-space:nowrap}
+a.btn.alt{background:transparent;color:var(--brand);border:1px solid var(--brand)}
+.mute{color:var(--mute)}
+#more{display:block;margin:14px auto}
+</style>
+</head>
+<body>
+<header>
+  <h1>Job Alert India</h1>
+  <div class="sub" id="status">Loading latest jobs...</div>
+</header>
+<main>
+  <div class="panel">
+    <div class="filters">
+      <div><label>Search</label><input id="q" placeholder="post, department, keyword"></div>
+      <div><label>Job type</label>
+        <select id="sector"><option value="">All (Govt + Private)</option><option>Government</option><option>Private</option></select></div>
+      <div><label>Govt level</label>
+        <select id="level"><option value="">All</option><option>Central</option><option>State</option><option>District</option><option>Other</option></select></div>
+      <div><label>State</label><select id="state"><option value="">All states</option></select></div>
+      <div><label>District</label><input id="district" placeholder="type district name"></div>
+      <div><label>Qualification</label>
+        <select id="qual"><option value="">All</option>
+          <option>8th Pass</option><option>10th Pass</option><option>12th Pass</option><option>ITI</option><option>Diploma</option>
+          <option>Graduate</option><option>Post Graduate</option><option>B.Tech / BE</option><option>Medical / Nursing</option>
+          <option>Teaching (B.Ed/TET)</option><option>Law</option></select></div>
+      <div><label>My age</label><input id="age" type="number" min="14" max="70" placeholder="e.g. 24"></div>
+      <div><label>Last date from</label><input id="from" type="date"></div>
+      <div><label>Last date to</label><input id="to" type="date"></div>
+      <div><label>Sort by</label>
+        <select id="sort"><option value="posted">Newest first</option><option value="last">Last date (soonest)</option></select></div>
+    </div>
+    <div class="row">
+      <label class="chk"><input type="checkbox" id="hideExp" checked> Hide expired</label>
+      <label class="chk"><input type="checkbox" id="unk" checked> Include jobs where age / qualification / date is not found</label>
+      <button id="reset" class="ghost">Reset filters</button>
+      <button id="refresh">Refresh now</button>
+      <span id="count" class="mute"></span>
+    </div>
+  </div>
+
+  <div class="tablewrap">
+    <table>
+      <thead><tr>
+        <th>#</th><th>Job / Post</th><th>Type</th><th>Level</th><th>State / District</th>
+        <th>Qualification</th><th>Age limit</th><th>Last date</th><th>Source</th><th>Notification</th>
+      </tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div>
+  <button id="more" class="ghost" style="display:none">Show more</button>
+  <p class="sub">Details like age, qualification and last date are read automatically from job posts and can be missing or wrong. Always confirm on the official notification before applying.</p>
+</main>
+
+<script>
+const $ = id => document.getElementById(id);
+const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safeUrl = u => /^https?:\/\//i.test(u || "") ? u : "#";
+const MON = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+const fmt = iso => { if(!iso) return ""; const p = iso.split("-"); return p[2] + " " + MON[+p[1]-1] + " " + p[0]; };
+const pad = n => String(n).padStart(2, "0");
+const now = new Date();
+const TODAY = now.getFullYear() + "-" + pad(now.getMonth()+1) + "-" + pad(now.getDate());
+const daysBetween = (a, b) => Math.round((new Date(b + "T00:00:00") - new Date(a + "T00:00:00")) / 86400000);
+
+let JOBS = [], filtered = [], shown = 0;
+const PAGE = 100;
+
+async function load() {
+  $("status").textContent = "Loading latest jobs...";
+  try {
+    const r = await fetch("jobs.json?t=" + Date.now(), {cache: "no-store"});
+    if (!r.ok) throw new Error("HTTP " + r.status);
+    const d = await r.json();
+    JOBS = d.jobs || [];
+    const when = d.updated ? new Date(d.updated).toLocaleString() : "not yet";
+    const bad = (d.sources || []).filter(s => s.error).length;
+    $("status").textContent = JOBS.length + " jobs scanned from " + ((d.sources || []).length - bad) + " sources. Data updated: " + when;
+    fillStates();
+    render();
+  } catch (e) {
+    $("status").textContent = "Could not load jobs.json (" + e.message + "). Run the update workflow once.";
+  }
+}
+
+function fillStates() {
+  const cur = $("state").value;
+  const set = [...new Set(JOBS.map(j => j.state).filter(Boolean))].sort();
+  $("state").innerHTML = '<option value="">All states</option>' + set.map(s => "<option>" + esc(s) + "</option>").join("");
+  $("state").value = cur;
+}
+
+function apply() {
+  const q = $("q").value.trim().toLowerCase();
+  const sector = $("sector").value, level = $("level").value, state = $("state").value;
+  const dist = $("district").value.trim().toLowerCase(), qual = $("qual").value;
+  const age = parseInt($("age").value, 10), from = $("from").value, to = $("to").value;
+  const hideExp = $("hideExp").checked, unk = $("unk").checked;
+
+  filtered = JOBS.filter(j => {
+    if (q && !(j.title + " " + j.source + " " + j.state + " " + j.district).toLowerCase().includes(q)) return false;
+    if (sector && j.sector !== sector) return false;
+    if (level && j.level !== level) return false;
+    if (state && j.state !== state) return false;
+    if (dist && !((j.district || "") + " " + j.title).toLowerCase().includes(dist)) return false;
+    if (qual) {
+      if (j.quals && j.quals.length) { if (!j.quals.includes(qual)) return false; }
+      else if (!unk) return false;
+    }
+    if (!isNaN(age)) {
+      if (j.age_max != null) { if (age < (j.age_min || 0) || age > j.age_max) return false; }
+      else if (!unk) return false;
+    }
+    if (from || to) {
+      if (j.last_date) { if ((from && j.last_date < from) || (to && j.last_date > to)) return false; }
+      else if (!unk) return false;
+    }
+    if (hideExp && j.last_date && j.last_date < TODAY) return false;
+    return true;
+  });
+
+  const by = $("sort").value;
+  filtered.sort((a, b) => {
+    if (by === "last") return (a.last_date || "9999").localeCompare(b.last_date || "9999");
+    return b.posted.localeCompare(a.posted);
+  });
+}
+
+function render() {
+  apply();
+  shown = 0;
+  $("rows").innerHTML = "";
+  $("count").textContent = filtered.length + " matching jobs";
+  more();
+}
+
+function more() {
+  const part = filtered.slice(shown, shown + PAGE);
+  $("rows").insertAdjacentHTML("beforeend", part.map((j, i) => row(j, shown + i + 1)).join(""));
+  shown += part.length;
+  $("more").style.display = shown < filtered.length ? "block" : "none";
+  if (!filtered.length) $("rows").innerHTML = '<tr><td colspan="10" class="mute">No jobs match these filters.</td></tr>';
+}
+
+function row(j, n) {
+  let age = '<span class="mute">Not found</span>';
+  if (j.age_max != null) age = (j.age_min != null ? j.age_min : "") + (j.age_min != null ? " - " : "up to ") + j.age_max + " yrs";
+  let last = '<span class="mute">Not found</span>';
+  if (j.last_date) {
+    const d = daysBetween(TODAY, j.last_date);
+    let cls = "ok", txt = d + " days left";
+    if (d < 0) { cls = "bad"; txt = "Expired"; } else if (d === 0) { cls = "bad"; txt = "Last day today"; } else if (d <= 7) cls = "warn";
+    last = esc(fmt(j.last_date)) + '<div class="left ' + cls + '">' + txt + "</div>";
+  }
+  const place = [j.state, j.district].filter(Boolean).map(esc).join(" / ") || '<span class="mute">-</span>';
+  const quals = (j.quals && j.quals.length) ? j.quals.map(q => '<span class="tag">' + esc(q) + "</span>").join("") : '<span class="mute">Not found</span>';
+  const isPdf = /\.pdf(\?|$)/i.test(j.notification || "");
+  const direct = j.notification && j.notification !== j.link;
+  const btn = '<a class="btn' + (direct ? "" : " alt") + '" href="' + esc(safeUrl(j.notification || j.link)) + '" target="_blank" rel="noopener noreferrer">' + (isPdf ? "Notification PDF" : (direct ? "Notification" : "Open post")) + "</a>";
+  return "<tr><td>" + n + '</td><td class="title">' + esc(j.title) + '<div class="mute" style="font-weight:400;font-size:12px">Posted ' + esc(fmt(j.posted)) + "</div></td>" +
+    '<td><span class="' + (j.sector === "Private" ? "pvt" : "gov") + '">' + esc(j.sector) + "</span></td>" +
+    "<td>" + esc(j.level) + "</td><td>" + place + "</td><td>" + quals + "</td><td>" + age + "</td><td>" + last + "</td>" +
+    '<td class="mute">' + esc(j.source) + "</td><td>" + btn + "</td></tr>";
+}
+
+["q","sector","level","state","district","qual","age","from","to","sort","hideExp","unk"].forEach(id => {
+  $(id).addEventListener(id === "q" || id === "district" || id === "age" ? "input" : "change", render);
+});
+$("more").onclick = more;
+$("refresh").onclick = load;
+$("reset").onclick = () => {
+  ["q","district","age","from","to"].forEach(id => $(id).value = "");
+  ["sector","level","state","qual"].forEach(id => $(id).value = "");
+  $("sort").value = "posted"; $("hideExp").checked = true; $("unk").checked = true;
+  render();
+};
+document.addEventListener("visibilitychange", () => { if (!document.hidden) load(); });
+setInterval(load, 10 * 60 * 1000);
+load();
+</script>
+</body>
+</html>
