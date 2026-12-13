@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T02:41:30+00:00",
+ "updated": "2026-12-13T17:17:34+00:00",
  "sources": [
   {
    "source": "FreeJobAlert",
@@ -8,13 +8,13 @@
   },
   {
    "source": "SarkariResult",
-   "items": 10,
-   "error": null
+   "items": 0,
+   "error": "HTTP Error 403: Forbidden"
   },
   {
    "source": "RojgarResult",
-   "items": 0,
-   "error": "HTTP Error 403: Forbidden"
+   "items": 10,
+   "error": null
   },
   {
    "source": "SarkariNaukriBlog",
@@ -59,7 +59,7 @@
   {
    "source": "SBI Careers",
    "items": 0,
-   "error": null
+   "error": "HTTP Error 404: Not Found"
   },
   {
    "source": "KVS",
@@ -69,7 +69,7 @@
   {
    "source": "NVS",
    "items": 0,
-   "error": "<urlopen error [Errno 101] Network is unreachable>"
+   "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
   },
   {
    "source": "IIEST Shibpur",
@@ -163,8 +163,8 @@
   },
   {
    "source": "Jobs in Kolkata",
-   "items": 0,
-   "error": "<urlopen error [Errno 101] Network is unreachable>"
+   "items": 50,
+   "error": null
   },
   {
    "source": "FreeJobAlert (home)",
@@ -173,7 +173,7 @@
   },
   {
    "source": "India Government Jobs",
-   "items": 99,
+   "items": 117,
    "error": null
   }
  ],
@@ -220,6 +220,673 @@
    "source": "India Government Jobs",
    "link": "https://www.indgovtjobs.in/search?updated-max=2026-12-11T21:31:00%2B05:30&max-results=10",
    "notification": "https://www.balmerlawrie.com/storage/CareerDocument//Career_1796115511.pdf",
+   "detail": true
+  },
+  {
+   "id": "3e8e0cb7bf53",
+   "title": "BIADA Recruitment 2026 – Apply Online for 14 General Manager, Deputy General Manager Posts",
+   "sector": "Government",
+   "level": "State",
+   "state": "Bihar",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": 52,
+   "last_date": "2027-01-13",
+   "posted": "2026-12-13",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/biada-recruitment-2026-general-manager-deputy-general-manager-3090107",
+   "notification": "https://biada1.bihar.gov.in/pdf/5710.pdf",
+   "detail": true
+  },
+  {
+   "id": "06611f327cd5",
+   "title": "KAU Assistant Professor (Floriculture & Landscaping) Recruitment 2026 – Walkin",
+   "sector": "Government",
+   "level": "State",
+   "state": "Kerala",
+   "district": "",
+   "area": [],
+   "quals": [
+    "Post Graduate"
+   ],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2026-12-17",
+   "posted": "2026-12-13",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/kau-assistant-professor-floriculture-landscaping-recruitment-2026-3090105",
+   "notification": "https://www.kau.in/sites/default/files/announcements/coavka-3742-2026-e2.pdf",
+   "detail": true
+  },
+  {
+   "id": "0f265d69462b",
+   "title": "UHF Recruitment 2026 – Apply Offline for 9 Project Assistant/Office Assistant/DEO, Project Manager and More Posts",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": 18,
+   "age_max": 45,
+   "last_date": "2026-12-31",
+   "posted": "2026-12-13",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/uhf-recruitment-2026-project-assistant-office-assistant-deo-3090103",
+   "notification": "https://uhf.ac.in/storage/uploads/docs/1797150948.pdf",
+   "detail": true
+  },
+  {
+   "id": "8c617a9116ba",
+   "title": "SSVV Guest Lecturer Recruitment 2026 – Walkin",
+   "sector": "Private",
+   "level": "N/A",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [
+    "Graduate",
+    "Post Graduate"
+   ],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2027-01-02",
+   "posted": "2026-12-13",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/ssvv-recruitment-2026-guest-lecturer-3090101",
+   "notification": "https://www.ssvv.ac.in/download/advt/Walk%20in%20Interview%20Adertisment%20%2002.pdf",
+   "detail": true
+  },
+  {
+   "id": "16ea5bfb18e9",
+   "title": "Shri Sangved Adarsh Sanskrit Mahavidyalaya Recruitment 2026 – Apply Offline for 3 Assistant Head of Department and More Posts",
+   "sector": "Government",
+   "level": "District",
+   "state": "",
+   "district": "Sant",
+   "area": [],
+   "quals": [
+    "Teaching (B.Ed/TET)"
+   ],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2026-12-15",
+   "posted": "2026-12-13",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/shri-sangved-adarsh-sanskrit-mahavidyalaya-recruitment-2026-assistant-3090099",
+   "notification": "https://www.ssvv.ac.in/download/advt/advt-2026/%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%20%E0%A4%B8%E0%A4%BE%E0%A4%AE%E0%A4%B5%E0%A5%87%E0%A4%A6%20%E0%A4%86%E0%A4%A6%E0%A4%B0%E0%A5%8D%E0%A4%B6%20%E0%A4%B8%E0%A4%82%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A5%83%E0%A4%A4%20%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%B5%E0%A4%BF%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B2%E0%A4%AF%20%E0%A4%B8%E0%A4%82%E0%A4%A4%20%E0%A4%95%E0%A4%AC%E0%A5%80%E0%A4%B0%20%E0%A4%A8%E0%A4%97%E0%A4%B0.pdf",
+   "detail": true
+  },
+  {
+   "id": "1fd423f0f4ea",
+   "title": "Sanskrit Mahavidyalaya Rampur Principal Recruitment 2026 – Apply Offline",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [
+    "Graduate",
+    "Post Graduate"
+   ],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2027-01-02",
+   "posted": "2026-12-13",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/sanskrit-mahavidyalaya-rampur-principal-recruitment-2026-3090097",
+   "notification": "https://www.ssvv.ac.in/download/advt/advt-2026/%E0%A4%B8%E0%A4%82%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A5%83%E0%A4%A4%20%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%B5%E0%A4%BF%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B2%E0%A4%AF%20%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%AA%E0%A5%81%E0%A4%B0%20%E0%A4%97%E0%A4%BE%E0%A4%9C%E0%A4%BC%E0%A5%80%E0%A4%AA%E0%A5%81%E0%A4%B0.pdf",
+   "detail": true
+  },
+  {
+   "id": "9bb23c8e42ed",
+   "title": "RIMS Imphal Recruitment 2026 – Apply Online for 3 Research Scientist, Lab Technician Posts",
+   "sector": "Government",
+   "level": "State",
+   "state": "Manipur",
+   "district": "",
+   "area": [],
+   "quals": [
+    "B.Tech / BE"
+   ],
+   "age_min": null,
+   "age_max": 40,
+   "last_date": "2026-12-17",
+   "posted": "2026-12-13",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/rims-imphal-recruitment-2026-lab-technician-research-scientist-3090095",
+   "notification": "https://rims.edu.in/rimsman/wp-content/uploads/Advt-MRU-10-12-2026.pdf",
+   "detail": true
+  },
+  {
+   "id": "d35d90a3d511",
+   "title": "NIT Durgapur Senior Research Fellow Recruitment 2026 – Apply Online",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [
+    "Graduate",
+    "Post Graduate"
+   ],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2026-12-18",
+   "posted": "2026-12-13",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/nit-durgapur-senior-research-fellow-srf-recruitment-2026-3090093",
+   "notification": "https://nitdgp.ac.in/uploads/SRF_Advertisement_on_09_12_2026.pdf",
+   "detail": true
+  },
+  {
+   "id": "0fbc8b46e0cf",
+   "title": "DRSC Karimnagar District Road Safety Coordinator Recruitment 2026 – Apply Offline",
+   "sector": "Government",
+   "level": "District",
+   "state": "Telangana",
+   "district": "Road",
+   "area": [],
+   "quals": [
+    "Diploma",
+    "B.Tech / BE"
+   ],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2026-12-20",
+   "posted": "2026-12-13",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/drsc-karimnagar-district-road-safety-coordinator-recruitment-2026-3090091",
+   "notification": "https://cdn.s3waas.gov.in/s372b32a1f754ba1c09b3695e0cb6cde7f/uploads/2026/12/17970886178083.pdf",
+   "detail": true
+  },
+  {
+   "id": "0271b50e1392",
+   "title": "IIT Gandhinagar Recruitment 2026 – Apply Online for 3 Program Associate, Assistant Administrative Officer Posts",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [
+    "10th Pass",
+    "12th Pass"
+   ],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2026-12-23",
+   "posted": "2026-12-13",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/iit-gandhinagar-recruitment-2026-program-associate-3090089",
+   "notification": "https://iitgn.ac.in/assets/pdfs/careers/Advertisement-Media-Communication-Office-Nov_2026.pdf",
+   "detail": true
+  },
+  {
+   "id": "970982d535e4",
+   "title": "Mandi Samiti Sakti Assistant Grade-03 Recruitment 2026 – Apply Offline",
+   "sector": "Government",
+   "level": "District",
+   "state": "Chhattisgarh",
+   "district": "Sakti",
+   "area": [],
+   "quals": [
+    "12th Pass",
+    "Diploma",
+    "Graduate"
+   ],
+   "age_min": 18,
+   "age_max": 40,
+   "last_date": "2027-01-15",
+   "posted": "2026-12-13",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/mandi-samiti-sakti-assistant-grade-03-recruitment-2026-3090087",
+   "notification": "http://agriportal.cg.nic.in/MANDI/%E0%A4%A8%E0%A4%B5%E0%A5%80%E0%A4%A8%E0%A4%A4%E0%A4%AE%20%E0%A4%98%E0%A4%9F%E0%A4%A8%E0%A4%BELatestUpcomming%20Events/202612/docHi20261211111820.pdf",
+   "detail": true
+  },
+  {
+   "id": "7018ebd3eb72",
+   "title": "Chengalpattu DHS Recruitment 2026 – Apply Offline for 113 DEO, Lab Technician and More Posts",
+   "sector": "Government",
+   "level": "District",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [
+    "B.Tech / BE",
+    "Medical / Nursing"
+   ],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2026-12-19",
+   "posted": "2026-12-13",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/chengalpattu-dhs-recruitment-2026-deo-lab-technician-3090085",
+   "notification": "https://cdn.s3waas.gov.in/s39778d5d219c5080b9a6a17bef029331c/uploads/2026/12/17971390065355.pdf",
+   "detail": true
+  },
+  {
+   "id": "d32a67603624",
+   "title": "NLC Nurse and Paramedics Recruitment 2027 - Apply Online for 76 Posts | Last Date 04-01-2027",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [
+    "Graduate",
+    "Medical / Nursing"
+   ],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2027-01-04",
+   "posted": "2026-12-13",
+   "source": "India Government Jobs",
+   "link": "https://www.indgovtjobs.in/2026/12/nlc-nurse-and-paramedics-recruitment.html",
+   "notification": "https://drive.google.com/file/d/1VoOXthGkc3kGFpwsbvZgUrNu4NOCtCgE/view?usp=sharing",
+   "detail": true
+  },
+  {
+   "id": "f29c44d4aeb7",
+   "title": "NLC Nurse and Paramedics Recruitment 2026 Detailed Notification PDF",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": null,
+   "posted": "2026-12-13",
+   "source": "India Government Jobs",
+   "link": "https://drive.google.com/file/d/1VoOXthGkc3kGFpwsbvZgUrNu4NOCtCgE/view?usp=sharing",
+   "notification": "https://drive.google.com/file/d/1VoOXthGkc3kGFpwsbvZgUrNu4NOCtCgE/view?usp=sharing",
+   "detail": true
+  },
+  {
+   "id": "04de466d1f41",
+   "title": "Apply Online Link",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": null,
+   "posted": "2026-12-13",
+   "source": "India Government Jobs",
+   "link": "https://web.nlcindia.in/rec092026/index.php",
+   "notification": "https://web.nlcindia.in/rec092026/index.php",
+   "detail": true
+  },
+  {
+   "id": "4ca1408aebe0",
+   "title": "14 December 2026 Closing Govt Jobs – Notifications, Apply Online Link",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2026-12-14",
+   "posted": "2026-12-13",
+   "source": "India Government Jobs",
+   "link": "https://www.indgovtjobs.in/2024/02/last-date-government-jobs.html",
+   "notification": "https://www.indgovtjobs.in/2024/02/last-date-government-jobs.html",
+   "detail": true
+  },
+  {
+   "id": "d50a90044cc5",
+   "title": "NSIC Recruitment 2026",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": 28,
+   "age_max": 55,
+   "last_date": "2026-12-14",
+   "posted": "2026-12-13",
+   "source": "India Government Jobs",
+   "link": "https://www.indgovtjobs.in/2026/11/nsic-various-posts-recruitment.html",
+   "notification": "https://drive.google.com/file/d/1-maN3mXYrp5FTif4g-sZPBhOAnLL-XLL/view?usp=sharing",
+   "detail": true
+  },
+  {
+   "id": "23d2ce066a7b",
+   "title": "Oil India Limited Recruitment 2026",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": 27,
+   "age_max": 42,
+   "last_date": "2026-12-14",
+   "posted": "2026-12-13",
+   "source": "India Government Jobs",
+   "link": "https://www.indgovtjobs.in/2026/11/oil-india-limited-executive-recruitment.html",
+   "notification": "https://drive.google.com/file/d/1FnReR9-ZKEXzZO3O9kJKzQdXtlT59Z_n/view?usp=sharing",
+   "detail": true
+  },
+  {
+   "id": "5f4298e9d1ac",
+   "title": "NLC Recruitment 2026",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [
+    "Graduate",
+    "B.Tech / BE"
+   ],
+   "age_min": null,
+   "age_max": 30,
+   "last_date": "2026-12-14",
+   "posted": "2026-12-13",
+   "source": "India Government Jobs",
+   "link": "https://www.indgovtjobs.in/2026/11/nlc-get-recruitment.html",
+   "notification": "https://drive.google.com/file/d/1yDupMH71mqoGLxlADAis2_lzdXCbGzLL/view?usp=sharing",
+   "detail": true
+  },
+  {
+   "id": "88a5aa0ddaf9",
+   "title": "BRIC RGCB Recruitment 2026",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": 35,
+   "last_date": "2026-12-14",
+   "posted": "2026-12-13",
+   "source": "India Government Jobs",
+   "link": "https://www.indgovtjobs.in/2026/10/bric-rgcb-recruitment.html",
+   "notification": "https://rgcb.res.in/positions/",
+   "detail": true
+  },
+  {
+   "id": "c8a382df93c8",
+   "title": "Assam Rifles Recruitment 2026",
+   "sector": "Government",
+   "level": "State",
+   "state": "Assam",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": 18,
+   "age_max": 23,
+   "last_date": "2026-12-14",
+   "posted": "2026-12-13",
+   "source": "India Government Jobs",
+   "link": "https://www.indgovtjobs.in/2026/11/assam-rifles-technical-and-tradesman.html",
+   "notification": "https://drive.google.com/file/d/115cbEbEDVEZu9-X4MJtSIbrUHTzVwbz6/view?usp=sharing",
+   "detail": true
+  },
+  {
+   "id": "f1a71ae0dc8b",
+   "title": "AGICL Recruitment 2026",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2026-12-14",
+   "posted": "2026-12-13",
+   "source": "India Government Jobs",
+   "link": "https://www.indgovtjobs.in/2026/12/agicl-recruitment.html",
+   "notification": "https://agiclfiles.blob.core.windows.net/job-files/cfa08645-96a5-49bb-a484-f300598a40c9_Notification%20no%209.pdf",
+   "detail": true
+  },
+  {
+   "id": "535b43c5ce64",
+   "title": "AIIMS Bilaspur Recruitment 2026",
+   "sector": "Government",
+   "level": "Central",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": 50,
+   "age_max": 58,
+   "last_date": "2026-12-14",
+   "posted": "2026-12-13",
+   "source": "India Government Jobs",
+   "link": "https://www.indgovtjobs.in/2026/11/aiims-bilaspur-faculty-recruitment.html",
+   "notification": "https://www.aiimsbilaspur.edu.in/sites/default/files/2026-11/Advertisement%20Nov%202026.pdf",
+   "detail": true
+  },
+  {
+   "id": "5600a7400815",
+   "title": "IIAP Recruitment 2026",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": null,
+   "posted": "2026-12-13",
+   "source": "India Government Jobs",
+   "link": "https://www.indgovtjobs.in/2026/12/iiap-engineer-trainee-recruitment.html",
+   "notification": "https://www.iiap.res.in/iia_jobs/sites/default/files/EngineerTraineeElectronics-1.pdf",
+   "detail": true
+  },
+  {
+   "id": "8aebe91bffad",
+   "title": "AGICL Official Notification Pdf",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": null,
+   "posted": "2026-12-13",
+   "source": "India Government Jobs",
+   "link": "https://agiclfiles.blob.core.windows.net/job-files/cfa08645-96a5-49bb-a484-f300598a40c9_Notification%20no%209.pdf",
+   "notification": "https://agiclfiles.blob.core.windows.net/job-files/cfa08645-96a5-49bb-a484-f300598a40c9_Notification%20no%209.pdf",
+   "detail": true
+  },
+  {
+   "id": "99c6174a68d6",
+   "title": "AGICL Apply Online",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": null,
+   "posted": "2026-12-13",
+   "source": "India Government Jobs",
+   "link": "https://agicl.org/careers",
+   "notification": "https://agicl.org/careers",
+   "detail": true
+  },
+  {
+   "id": "31b0e1d76064",
+   "title": "NSIC Advt. No. HR/01/2026 Notification PDF",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": null,
+   "posted": "2026-12-13",
+   "source": "India Government Jobs",
+   "link": "https://drive.google.com/file/d/1-maN3mXYrp5FTif4g-sZPBhOAnLL-XLL/view?usp=sharing",
+   "notification": "https://drive.google.com/file/d/1-maN3mXYrp5FTif4g-sZPBhOAnLL-XLL/view?usp=sharing",
+   "detail": true
+  },
+  {
+   "id": "255c0ad2a4c7",
+   "title": "NSIC Advt. No. HR/02/2026 Notification PDF",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": null,
+   "posted": "2026-12-13",
+   "source": "India Government Jobs",
+   "link": "https://drive.google.com/file/d/1EX7BxFpxWYwyJ1K7_ENFAjUBEYOBjZdD/view?usp=sharing",
+   "notification": "https://drive.google.com/file/d/1EX7BxFpxWYwyJ1K7_ENFAjUBEYOBjZdD/view?usp=sharing",
+   "detail": true
+  },
+  {
+   "id": "da4841b9edce",
+   "title": "NSIC Apply Online Link",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": null,
+   "posted": "2026-12-13",
+   "source": "India Government Jobs",
+   "link": "https://career.nsic.co.in/",
+   "notification": "https://career.nsic.co.in/",
+   "detail": true
+  },
+  {
+   "id": "73c003f02281",
+   "title": "Oil India Limited Executive Detailed Notification Pdf",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": null,
+   "posted": "2026-12-13",
+   "source": "India Government Jobs",
+   "link": "https://drive.google.com/file/d/1FnReR9-ZKEXzZO3O9kJKzQdXtlT59Z_n/view?usp=sharing",
+   "notification": "https://drive.google.com/file/d/1FnReR9-ZKEXzZO3O9kJKzQdXtlT59Z_n/view?usp=sharing",
+   "detail": true
+  },
+  {
+   "id": "b5f1529cb6ff",
+   "title": "OIL Executive Apply Online Link",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": null,
+   "posted": "2026-12-13",
+   "source": "India Government Jobs",
+   "link": "https://cdn.digialm.com/EForms/configuredHtml/1258/101869/cLS13NVBAyZXSMfBYd/Index.html",
+   "notification": "https://g03.tcsion.com//per/g03/pub/726/EForms/image/ImageDocUpload/71161/7/6702104774.pdf",
+   "detail": true
+  },
+  {
+   "id": "71a8921601b7",
+   "title": "Download Notification",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": null,
+   "posted": "2026-12-13",
+   "source": "India Government Jobs",
+   "link": "https://drive.google.com/file/d/115cbEbEDVEZu9-X4MJtSIbrUHTzVwbz6/view?usp=sharing",
+   "notification": "https://drive.google.com/file/d/115cbEbEDVEZu9-X4MJtSIbrUHTzVwbz6/view?usp=sharing",
+   "detail": true
+  },
+  {
+   "id": "4a31a8250f65",
+   "title": "NLC GET Detailed Notification Pdf",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": null,
+   "posted": "2026-12-13",
+   "source": "India Government Jobs",
+   "link": "https://drive.google.com/file/d/1yDupMH71mqoGLxlADAis2_lzdXCbGzLL/view?usp=sharing",
+   "notification": "https://drive.google.com/file/d/1yDupMH71mqoGLxlADAis2_lzdXCbGzLL/view?usp=sharing",
+   "detail": true
+  },
+  {
+   "id": "ba62e9ea170f",
+   "title": "NLCIL Official Website / Apply Online",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": null,
+   "posted": "2026-12-13",
+   "source": "India Government Jobs",
+   "link": "https://www.nlcindia.in/website/en/careers/jobs/currentopenings.html",
+   "notification": "https://www.nlcindia.in/website/en/careers/jobs/currentopenings.html",
+   "detail": true
+  },
+  {
+   "id": "34277a9412f3",
+   "title": "Older Posts",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [
+    "Graduate",
+    "B.Tech / BE"
+   ],
+   "age_min": null,
+   "age_max": 35,
+   "last_date": "2026-12-14",
+   "posted": "2026-12-13",
+   "source": "India Government Jobs",
+   "link": "https://www.indgovtjobs.in/search?updated-max=2026-12-13T13:29:00%2B05:30&max-results=10",
+   "notification": "https://www.nhpcindia.com/assests/pzi_public/job/details_1795586047_7633.pdf",
    "detail": true
   },
   {
@@ -2192,6 +2859,98 @@
    "posted": "2026-12-12",
    "source": "SarkariResult",
    "link": "https://www.sarkariresult.com/2026/sb-junior-officer-dec2026/",
+   "notification": "https://www.sainik.bank.in/bank_career_resumes/Junior_Officer__Recruitment_instructions_in_English.pdf",
+   "detail": true
+  },
+  {
+   "id": "079cc318278f",
+   "title": "BHU Non Teaching Post Group A B C Online Form 2026 for 578 Post",
+   "sector": "Government",
+   "level": "District",
+   "state": "Uttar Pradesh",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2026-12-15",
+   "posted": "2026-12-12",
+   "source": "RojgarResult",
+   "link": "https://rojgarresult.com/bhu-non-teaching-2026/",
+   "notification": "https://bhu.ac.in/Images/files/Advt%20No_%2006-2026-27%20hospital%20group%20A%20B%20%26%20C%202026.pdf",
+   "detail": true
+  },
+  {
+   "id": "32ce6bf4431f",
+   "title": "Punjab and Sind Bank SO Specialist Officers Online Form 2026 for 171 Post",
+   "sector": "Government",
+   "level": "Central",
+   "state": "Punjab",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2026-12-15",
+   "posted": "2026-12-12",
+   "source": "RojgarResult",
+   "link": "https://rojgarresult.com/punjab-sind-bank-so-2026/",
+   "notification": "https://punjabandsind.bank.in/system/uploads/recruitment/7932_2026113023010497554.pdf",
+   "detail": true
+  },
+  {
+   "id": "6872f9de8adc",
+   "title": "UKSSSC Graduate Level Online Form 2026 for 293 Post",
+   "sector": "Government",
+   "level": "District",
+   "state": "Uttarakhand",
+   "district": "",
+   "area": [],
+   "quals": [
+    "Graduate"
+   ],
+   "age_min": 28,
+   "age_max": 35,
+   "last_date": "2027-01-10",
+   "posted": "2026-12-12",
+   "source": "RojgarResult",
+   "link": "https://rojgarresult.com/uksssc-graduate-level-2026/",
+   "notification": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/202612011736894850.pdf",
+   "detail": true
+  },
+  {
+   "id": "763d442ac0d4",
+   "title": "UP CM Kamal Yojana Registration 2026 Online Form",
+   "sector": "Government",
+   "level": "Central",
+   "state": "Uttar Pradesh",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": null,
+   "posted": "2026-12-12",
+   "source": "RojgarResult",
+   "link": "https://rojgarresult.com/up-cm-kamal-yojana/",
+   "notification": "https://rojgarresult.com/",
+   "detail": true
+  },
+  {
+   "id": "6bc740d5ab26",
+   "title": "Sainik Bank Junior Officer Online Form 2026",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2026-12-31",
+   "posted": "2026-12-12",
+   "source": "RojgarResult",
+   "link": "https://rojgarresult.com/sainik-bank-junior-officer-2026/",
    "notification": "https://www.sainik.bank.in/bank_career_resumes/Junior_Officer__Recruitment_instructions_in_English.pdf",
    "detail": true
   },
@@ -13119,7 +13878,7 @@
    "source": "India Government Jobs",
    "link": "https://www.indgovtjobs.in/2014/07/Sports-Quota-Recruitment.html",
    "notification": "https://www.indgovtjobs.in/2014/07/Sports-Quota-Recruitment.html",
-   "detail": false
+   "detail": true
   },
   {
    "id": "43699f27e181",
@@ -13139,7 +13898,7 @@
    "source": "India Government Jobs",
    "link": "https://www.indgovtjobs.in/2014/11/govt-teachers-jobs.html",
    "notification": "https://www.indgovtjobs.in/2014/11/govt-teachers-jobs.html",
-   "detail": false
+   "detail": true
   },
   {
    "id": "af0b0afca073",
@@ -13149,7 +13908,12 @@
    "state": "",
    "district": "",
    "area": [],
-   "quals": [],
+   "quals": [
+    "Diploma",
+    "Graduate",
+    "Post Graduate",
+    "B.Tech / BE"
+   ],
    "age_min": null,
    "age_max": null,
    "last_date": null,
@@ -13157,7 +13921,7 @@
    "source": "India Government Jobs",
    "link": "https://www.indgovtjobs.in/2014/04/it-fresher-jobs.html",
    "notification": "https://www.indgovtjobs.in/2014/04/it-fresher-jobs.html",
-   "detail": false
+   "detail": true
   },
   {
    "id": "fde7b283cba7",
@@ -13167,15 +13931,18 @@
    "state": "Bihar",
    "district": "",
    "area": [],
-   "quals": [],
-   "age_min": null,
-   "age_max": null,
-   "last_date": null,
+   "quals": [
+    "Graduate",
+    "Teaching (B.Ed/TET)"
+   ],
+   "age_min": 21,
+   "age_max": 42,
+   "last_date": "2026-12-31",
    "posted": "2026-12-10",
    "source": "India Government Jobs",
    "link": "https://www.indgovtjobs.in/search/label/Bihar%20Jobs",
-   "notification": "https://www.indgovtjobs.in/search/label/Bihar%20Jobs",
-   "detail": false
+   "notification": "https://iimbg.ac.in/wp-content/uploads/2026/10/RoR-Non-Faculty.pdf",
+   "detail": true
   },
   {
    "id": "d4ec8f95a903",
@@ -13185,15 +13952,19 @@
    "state": "Delhi",
    "district": "",
    "area": [],
-   "quals": [],
-   "age_min": null,
-   "age_max": null,
-   "last_date": null,
+   "quals": [
+    "10th Pass",
+    "12th Pass",
+    "Graduate"
+   ],
+   "age_min": 18,
+   "age_max": 25,
+   "last_date": "2026-12-23",
    "posted": "2026-12-10",
    "source": "India Government Jobs",
    "link": "https://www.indgovtjobs.in/search/label/Delhi%20Jobs",
-   "notification": "https://www.indgovtjobs.in/search/label/Delhi%20Jobs",
-   "detail": false
+   "notification": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advt_06_2026_j_e_electrical_mts_1.pdf",
+   "detail": true
   },
   {
    "id": "1bbf05e1cd5c",
@@ -13203,15 +13974,23 @@
    "state": "Goa",
    "district": "",
    "area": [],
-   "quals": [],
+   "quals": [
+    "10th Pass",
+    "12th Pass",
+    "ITI",
+    "Diploma",
+    "Graduate",
+    "Post Graduate",
+    "B.Tech / BE"
+   ],
    "age_min": null,
-   "age_max": null,
-   "last_date": null,
+   "age_max": 45,
+   "last_date": "2026-11-22",
    "posted": "2026-12-10",
    "source": "India Government Jobs",
    "link": "https://www.indgovtjobs.in/search/label/Goa%20Jobs",
-   "notification": "https://www.indgovtjobs.in/search/label/Goa%20Jobs",
-   "detail": false
+   "notification": "https://www.nitgoa.ac.in/uploads/faculty_recruitment2026/Advt_Faculty%20_%20Recruitment%2031august2026.pdf",
+   "detail": true
   },
   {
    "id": "7393caa964a8",
@@ -13221,15 +14000,19 @@
    "state": "Gujarat",
    "district": "",
    "area": [],
-   "quals": [],
-   "age_min": null,
-   "age_max": null,
-   "last_date": null,
+   "quals": [
+    "12th Pass",
+    "Graduate",
+    "Post Graduate"
+   ],
+   "age_min": 18,
+   "age_max": 35,
+   "last_date": "2027-01-06",
    "posted": "2026-12-10",
    "source": "India Government Jobs",
    "link": "https://www.indgovtjobs.in/search/label/Gujarat%20Jobs",
-   "notification": "https://www.indgovtjobs.in/search/label/Gujarat%20Jobs",
-   "detail": false
+   "notification": "https://www.sac.gov.in/file/career/SAC_02-2026-%20dated%2010.09.2026.pdf",
+   "detail": true
   },
   {
    "id": "34f691cce852",
@@ -13239,15 +14022,18 @@
    "state": "Haryana",
    "district": "",
    "area": [],
-   "quals": [],
-   "age_min": null,
-   "age_max": null,
-   "last_date": null,
+   "quals": [
+    "ITI",
+    "B.Tech / BE"
+   ],
+   "age_min": 25,
+   "age_max": 35,
+   "last_date": "2026-12-11",
    "posted": "2026-12-10",
    "source": "India Government Jobs",
    "link": "https://www.indgovtjobs.in/search/label/Haryana%20Jobs",
-   "notification": "https://www.indgovtjobs.in/search/label/Haryana%20Jobs",
-   "detail": false
+   "notification": "https://hridc.co.in/pdf/Sr.%20Executive%20Civil.pdf",
+   "detail": true
   },
   {
    "id": "5df0ce37cb57",
@@ -13257,15 +14043,21 @@
    "state": "Himachal Pradesh",
    "district": "",
    "area": [],
-   "quals": [],
-   "age_min": null,
-   "age_max": null,
-   "last_date": null,
+   "quals": [
+    "10th Pass",
+    "12th Pass",
+    "Diploma",
+    "Graduate",
+    "B.Tech / BE"
+   ],
+   "age_min": 50,
+   "age_max": 58,
+   "last_date": "2026-12-14",
    "posted": "2026-12-10",
    "source": "India Government Jobs",
    "link": "https://www.indgovtjobs.in/search/label/Himachal%20Pradesh%20Jobs",
-   "notification": "https://www.indgovtjobs.in/search/label/Himachal%20Pradesh%20Jobs",
-   "detail": false
+   "notification": "https://www.aiimsbilaspur.edu.in/sites/default/files/2026-11/Advertisement%20Nov%202026.pdf",
+   "detail": true
   },
   {
    "id": "315742068140",
@@ -13275,15 +14067,21 @@
    "state": "Jammu & Kashmir",
    "district": "",
    "area": [],
-   "quals": [],
-   "age_min": null,
-   "age_max": null,
-   "last_date": null,
+   "quals": [
+    "Diploma",
+    "Graduate",
+    "Post Graduate",
+    "B.Tech / BE",
+    "Medical / Nursing"
+   ],
+   "age_min": 20,
+   "age_max": 28,
+   "last_date": "2026-12-26",
    "posted": "2026-12-10",
    "source": "India Government Jobs",
    "link": "https://www.indgovtjobs.in/search/label/Jammu%20Kashmir%20Jobs",
-   "notification": "https://www.indgovtjobs.in/search/label/Jammu%20Kashmir%20Jobs",
-   "detail": false
+   "notification": "https://jkb.bank.in/sites/default/files/2026-09/Detailed%20Notification_10092026.pdf",
+   "detail": true
   },
   {
    "id": "f5aa4ff928b3",
@@ -13293,15 +14091,21 @@
    "state": "Jharkhand",
    "district": "",
    "area": [],
-   "quals": [],
-   "age_min": null,
-   "age_max": null,
-   "last_date": null,
+   "quals": [
+    "10th Pass",
+    "12th Pass",
+    "ITI",
+    "Diploma",
+    "Graduate"
+   ],
+   "age_min": 18,
+   "age_max": 22,
+   "last_date": "2026-12-22",
    "posted": "2026-12-10",
    "source": "India Government Jobs",
    "link": "https://www.indgovtjobs.in/search/label/Jharkhand%20Jobs",
-   "notification": "https://www.indgovtjobs.in/search/label/Jharkhand%20Jobs",
-   "detail": false
+   "notification": "https://www.aiimsdeoghar.edu.in/Content/resources/document/Recruitment/vrdl_recruitmentdec_2026_04122026025347288.pdf",
+   "detail": true
   },
   {
    "id": "5aa271282be9",
@@ -13311,15 +14115,22 @@
    "state": "Karnataka",
    "district": "",
    "area": [],
-   "quals": [],
-   "age_min": null,
-   "age_max": null,
-   "last_date": null,
+   "quals": [
+    "12th Pass",
+    "Diploma",
+    "Graduate",
+    "Post Graduate",
+    "B.Tech / BE",
+    "Teaching (B.Ed/TET)"
+   ],
+   "age_min": 29,
+   "age_max": 48,
+   "last_date": "2026-12-03",
    "posted": "2026-12-10",
    "source": "India Government Jobs",
    "link": "https://www.indgovtjobs.in/search/label/Karnataka%20Jobs",
-   "notification": "https://www.indgovtjobs.in/search/label/Karnataka%20Jobs",
-   "detail": false
+   "notification": "https://beml.registrationform.in/notification/Advt%20KP_S_18_2026%20Final.pdf",
+   "detail": true
   },
   {
    "id": "fd38c89782d1",
@@ -13329,33 +14140,18 @@
    "state": "Kerala",
    "district": "",
    "area": [],
-   "quals": [],
+   "quals": [
+    "12th Pass",
+    "Graduate"
+   ],
    "age_min": null,
-   "age_max": null,
-   "last_date": null,
+   "age_max": 35,
+   "last_date": "2026-12-14",
    "posted": "2026-12-10",
    "source": "India Government Jobs",
    "link": "https://www.indgovtjobs.in/search/label/Kerala%20Jobs",
-   "notification": "https://www.indgovtjobs.in/search/label/Kerala%20Jobs",
-   "detail": false
-  },
-  {
-   "id": "97fd642740ac",
-   "title": "Ladakh Jobs",
-   "sector": "Government",
-   "level": "State",
-   "state": "Ladakh",
-   "district": "",
-   "area": [],
-   "quals": [],
-   "age_min": null,
-   "age_max": null,
-   "last_date": null,
-   "posted": "2026-12-10",
-   "source": "India Government Jobs",
-   "link": "https://www.indgovtjobs.in/search/label/Ladakh%20Jobs",
-   "notification": "https://www.indgovtjobs.in/search/label/Ladakh%20Jobs",
-   "detail": false
+   "notification": "https://iimk.ac.in/uploads/userfiles/Notification_A-02.2026.pdf",
+   "detail": true
   },
   {
    "id": "089c4f241167",
@@ -13365,15 +14161,21 @@
    "state": "Madhya Pradesh",
    "district": "",
    "area": [],
-   "quals": [],
-   "age_min": null,
-   "age_max": null,
-   "last_date": null,
+   "quals": [
+    "Diploma",
+    "Graduate",
+    "Post Graduate",
+    "B.Tech / BE",
+    "Medical / Nursing"
+   ],
+   "age_min": 35,
+   "age_max": 63,
+   "last_date": "2027-01-03",
    "posted": "2026-12-10",
    "source": "India Government Jobs",
    "link": "https://www.indgovtjobs.in/search/label/Madhya%20Pradesh%20Jobs",
-   "notification": "https://www.indgovtjobs.in/search/label/Madhya%20Pradesh%20Jobs",
-   "detail": false
+   "notification": "https://vikramuniv.ac.in/uploads/gallery/media/1793463852-6017100206ae6162c7ead9!jrf%20adv%2030%20oct%20(1)%20(1).pdf?1793463852=",
+   "detail": true
   },
   {
    "id": "d5fe1e8d27a8",
@@ -13383,33 +14185,18 @@
    "state": "Maharashtra",
    "district": "",
    "area": [],
-   "quals": [],
+   "quals": [
+    "Diploma",
+    "Graduate"
+   ],
    "age_min": null,
-   "age_max": null,
-   "last_date": null,
+   "age_max": 53,
+   "last_date": "2026-12-21",
    "posted": "2026-12-10",
    "source": "India Government Jobs",
    "link": "https://www.indgovtjobs.in/search/label/Maharashtra%20Jobs",
-   "notification": "https://www.indgovtjobs.in/search/label/Maharashtra%20Jobs",
-   "detail": false
-  },
-  {
-   "id": "c29259847bf4",
-   "title": "Manipur Jobs",
-   "sector": "Government",
-   "level": "State",
-   "state": "Manipur",
-   "district": "",
-   "area": [],
-   "quals": [],
-   "age_min": null,
-   "age_max": null,
-   "last_date": null,
-   "posted": "2026-12-10",
-   "source": "India Government Jobs",
-   "link": "https://www.indgovtjobs.in/search/label/Manipur%20Jobs",
-   "notification": "https://www.indgovtjobs.in/search/label/Manipur%20Jobs",
-   "detail": false
+   "notification": "https://docs.westerncoal.in/strapi/uploads/2971_CLERK_DEO_STORE_CLERK_NOTIFICATION_16112026_80527043a0.pdf",
+   "detail": true
   },
   {
    "id": "d41222189141",
@@ -13419,33 +14206,19 @@
    "state": "Meghalaya",
    "district": "",
    "area": [],
-   "quals": [],
-   "age_min": null,
-   "age_max": null,
-   "last_date": null,
+   "quals": [
+    "Graduate",
+    "Post Graduate",
+    "B.Tech / BE"
+   ],
+   "age_min": 35,
+   "age_max": 50,
+   "last_date": "2026-12-21",
    "posted": "2026-12-10",
    "source": "India Government Jobs",
    "link": "https://www.indgovtjobs.in/search/label/Meghalaya%20Jobs",
-   "notification": "https://www.indgovtjobs.in/search/label/Meghalaya%20Jobs",
-   "detail": false
-  },
-  {
-   "id": "7a58fe32a5cc",
-   "title": "Mizoram Jobs",
-   "sector": "Government",
-   "level": "State",
-   "state": "Mizoram",
-   "district": "",
-   "area": [],
-   "quals": [],
-   "age_min": null,
-   "age_max": null,
-   "last_date": null,
-   "posted": "2026-12-10",
-   "source": "India Government Jobs",
-   "link": "https://www.indgovtjobs.in/search/label/Mizoram%20Jobs",
-   "notification": "https://www.indgovtjobs.in/search/label/Mizoram%20Jobs",
-   "detail": false
+   "notification": "https://netcindia.in/JD_Sr.%20Manager%20or%20AGM.pdf",
+   "detail": true
   },
   {
    "id": "e6402d7eb711",
@@ -13456,14 +14229,14 @@
    "district": "",
    "area": [],
    "quals": [],
-   "age_min": null,
-   "age_max": null,
-   "last_date": null,
+   "age_min": 18,
+   "age_max": 35,
+   "last_date": "2027-01-06",
    "posted": "2026-12-10",
    "source": "India Government Jobs",
    "link": "https://www.indgovtjobs.in/search/label/Odisha%20Jobs",
-   "notification": "https://www.indgovtjobs.in/search/label/Odisha%20Jobs",
-   "detail": false
+   "notification": "https://www.indiancoastguard.gov.in/sites/default/files/English%20advertisement%20for%20FOS_0.pdf",
+   "detail": true
   },
   {
    "id": "6ef1cfa2ca27",
@@ -13473,15 +14246,21 @@
    "state": "Punjab",
    "district": "",
    "area": [],
-   "quals": [],
-   "age_min": null,
-   "age_max": null,
-   "last_date": null,
+   "quals": [
+    "10th Pass",
+    "ITI",
+    "Graduate",
+    "Post Graduate",
+    "Teaching (B.Ed/TET)"
+   ],
+   "age_min": 18,
+   "age_max": 35,
+   "last_date": "2026-11-30",
    "posted": "2026-12-10",
    "source": "India Government Jobs",
    "link": "https://www.indgovtjobs.in/search/label/Punjab%20Jobs",
-   "notification": "https://www.indgovtjobs.in/search/label/Punjab%20Jobs",
-   "detail": false
+   "notification": "https://g03.tcsion.com//per/g03/pub/726/EForms/image/ImageDocUpload/71161/7/9701461930.pdf",
+   "detail": true
   },
   {
    "id": "a31cc31b61f4",
@@ -13492,32 +14271,14 @@
    "district": "",
    "area": [],
    "quals": [],
-   "age_min": null,
-   "age_max": null,
-   "last_date": null,
+   "age_min": 18,
+   "age_max": 35,
+   "last_date": "2027-01-06",
    "posted": "2026-12-10",
    "source": "India Government Jobs",
    "link": "https://www.indgovtjobs.in/search/label/Rajasthan%20Jobs",
-   "notification": "https://www.indgovtjobs.in/search/label/Rajasthan%20Jobs",
-   "detail": false
-  },
-  {
-   "id": "ec46d51c8e3c",
-   "title": "Sikkim Jobs",
-   "sector": "Government",
-   "level": "State",
-   "state": "Sikkim",
-   "district": "",
-   "area": [],
-   "quals": [],
-   "age_min": null,
-   "age_max": null,
-   "last_date": null,
-   "posted": "2026-12-10",
-   "source": "India Government Jobs",
-   "link": "https://www.indgovtjobs.in/search/label/Sikkim%20Jobs",
-   "notification": "https://www.indgovtjobs.in/search/label/Sikkim%20Jobs",
-   "detail": false
+   "notification": "https://www.curaj.ac.in/sites/default/files/Advertisement%20No.%206460%20Dated%2004.08.2026%20Non-Teaching%20Positions%20under%20Direct%20Recruitment%20%282%29.pdf",
+   "detail": true
   },
   {
    "id": "55211f5c18e7",
@@ -13527,15 +14288,21 @@
    "state": "Tamil Nadu",
    "district": "",
    "area": [],
-   "quals": [],
-   "age_min": null,
-   "age_max": null,
-   "last_date": null,
+   "quals": [
+    "10th Pass",
+    "ITI",
+    "Diploma",
+    "Graduate",
+    "Medical / Nursing"
+   ],
+   "age_min": 18,
+   "age_max": 35,
+   "last_date": "2027-01-04",
    "posted": "2026-12-10",
    "source": "India Government Jobs",
    "link": "https://www.indgovtjobs.in/search/label/Tamil%20Nadu%20Jobs",
-   "notification": "https://www.indgovtjobs.in/search/label/Tamil%20Nadu%20Jobs",
-   "detail": false
+   "notification": "https://www.iiap.res.in/iia_jobs/sites/default/files/EngineerTraineeElectronics-1.pdf",
+   "detail": true
   },
   {
    "id": "e27071c1f04d",
@@ -13545,15 +14312,19 @@
    "state": "Telangana",
    "district": "",
    "area": [],
-   "quals": [],
-   "age_min": null,
-   "age_max": null,
-   "last_date": null,
+   "quals": [
+    "Diploma",
+    "Graduate",
+    "B.Tech / BE"
+   ],
+   "age_min": 18,
+   "age_max": 35,
+   "last_date": "2027-01-06",
    "posted": "2026-12-10",
    "source": "India Government Jobs",
    "link": "https://www.indgovtjobs.in/search/label/Telangana%20Jobs",
-   "notification": "https://www.indgovtjobs.in/search/label/Telangana%20Jobs",
-   "detail": false
+   "notification": "https://www.rfcl.co.in/upload/Detailed%20Advt%2001_2026.pdf",
+   "detail": true
   },
   {
    "id": "2efe4e28f8b3",
@@ -13563,15 +14334,22 @@
    "state": "Uttar Pradesh",
    "district": "",
    "area": [],
-   "quals": [],
-   "age_min": null,
-   "age_max": null,
-   "last_date": null,
+   "quals": [
+    "12th Pass",
+    "Diploma",
+    "Graduate",
+    "Post Graduate",
+    "Teaching (B.Ed/TET)",
+    "Law"
+   ],
+   "age_min": 18,
+   "age_max": 22,
+   "last_date": "2027-01-10",
    "posted": "2026-12-10",
    "source": "India Government Jobs",
    "link": "https://www.indgovtjobs.in/search/label/Uttar%20Pradesh%20Jobs",
-   "notification": "https://www.indgovtjobs.in/search/label/Uttar%20Pradesh%20Jobs",
-   "detail": false
+   "notification": "https://aiimsgorakhpur.edu.in/wp-content/uploads/2026/11/ADVERTISEMENT-New.pdf",
+   "detail": true
   },
   {
    "id": "aab9511e37ff",
@@ -13581,15 +14359,20 @@
    "state": "Uttarakhand",
    "district": "",
    "area": [],
-   "quals": [],
-   "age_min": null,
-   "age_max": null,
-   "last_date": null,
+   "quals": [
+    "12th Pass",
+    "ITI",
+    "Graduate",
+    "Post Graduate"
+   ],
+   "age_min": 18,
+   "age_max": 25,
+   "last_date": "2026-12-26",
    "posted": "2026-12-10",
    "source": "India Government Jobs",
    "link": "https://www.indgovtjobs.in/search/label/Uttarakhand%20Jobs",
-   "notification": "https://www.indgovtjobs.in/search/label/Uttarakhand%20Jobs",
-   "detail": false
+   "notification": "https://drive.google.com/file/d/1X1tO6l5DdF508vwS-Lq2JQOCw8ilXnkX/view?usp=sharing",
+   "detail": true
   },
   {
    "id": "6e46b34feeea",
@@ -13599,15 +14382,20 @@
    "state": "West Bengal",
    "district": "",
    "area": [],
-   "quals": [],
-   "age_min": null,
-   "age_max": null,
-   "last_date": null,
+   "quals": [
+    "10th Pass",
+    "12th Pass",
+    "ITI",
+    "Graduate"
+   ],
+   "age_min": 18,
+   "age_max": 28,
+   "last_date": "2027-01-08",
    "posted": "2026-12-10",
    "source": "India Government Jobs",
    "link": "https://www.indgovtjobs.in/search/label/West%20Bengal%20Jobs",
-   "notification": "https://www.indgovtjobs.in/search/label/West%20Bengal%20Jobs",
-   "detail": false
+   "notification": "https://iicb.res.in/sites/default/files/recruitment/2026/10/Advertisement.pdf",
+   "detail": true
   },
   {
    "id": "440d44f4fcb9",
@@ -13617,15 +14405,20 @@
    "state": "Chhattisgarh",
    "district": "",
    "area": [],
-   "quals": [],
+   "quals": [
+    "10th Pass",
+    "12th Pass",
+    "ITI",
+    "Diploma"
+   ],
    "age_min": null,
-   "age_max": null,
-   "last_date": null,
+   "age_max": 30,
+   "last_date": "2026-11-15",
    "posted": "2026-12-10",
    "source": "India Government Jobs",
    "link": "https://www.indgovtjobs.in/search/label/chhattisgarh%20Jobs",
-   "notification": "https://www.indgovtjobs.in/search/label/chhattisgarh%20Jobs",
-   "detail": false
+   "notification": "https://www.sainikschoolambikapur.org.in/pdf/Recruit%20of%20Staff_2026.pdf",
+   "detail": true
   },
   {
    "id": "32e388bfe2f0",
@@ -13643,7 +14436,7 @@
    "source": "India Government Jobs",
    "link": "https://www.indgovtjobs.in/p/free-job-alert.html",
    "notification": "https://www.indgovtjobs.in/p/free-job-alert.html",
-   "detail": false
+   "detail": true
   },
   {
    "id": "0c781855dd4f",
@@ -13661,7 +14454,7 @@
    "source": "India Government Jobs",
    "link": "https://www.indgovtjobs.in/2014/12/faculty-govt-jobs.html",
    "notification": "https://www.indgovtjobs.in/2014/12/faculty-govt-jobs.html",
-   "detail": false
+   "detail": true
   },
   {
    "id": "6e701ed0dc8d",
@@ -13678,8 +14471,8 @@
    "posted": "2026-12-10",
    "source": "India Government Jobs",
    "link": "https://www.indgovtjobs.in/2016/05/Agriculture-Govt-Jobs.html",
-   "notification": "https://www.indgovtjobs.in/2016/05/Agriculture-Govt-Jobs.html",
-   "detail": false
+   "notification": "https://www.indgovtjobs.in/2026/11/upsc-advertisement-no-13.html",
+   "detail": true
   },
   {
    "id": "b30e358d8fff",
@@ -13689,15 +14482,17 @@
    "state": "",
    "district": "",
    "area": [],
-   "quals": [],
-   "age_min": null,
-   "age_max": null,
+   "quals": [
+    "10th Pass"
+   ],
+   "age_min": 18,
+   "age_max": 33,
    "last_date": null,
    "posted": "2026-12-10",
    "source": "India Government Jobs",
    "link": "https://www.indgovtjobs.in/2018/12/RRB-JE-Recruitment.html",
    "notification": "https://www.indgovtjobs.in/2018/12/RRB-JE-Recruitment.html",
-   "detail": false
+   "detail": true
   },
   {
    "id": "bf22c080ca4f",
@@ -13708,14 +14503,14 @@
    "district": "",
    "area": [],
    "quals": [],
-   "age_min": null,
-   "age_max": null,
+   "age_min": 17,
+   "age_max": 21,
    "last_date": null,
    "posted": "2026-12-10",
    "source": "India Government Jobs",
    "link": "https://www.indgovtjobs.in/2018/02/defence-jobs-govt-vacancy.html",
    "notification": "https://www.indgovtjobs.in/2018/02/defence-jobs-govt-vacancy.html",
-   "detail": false
+   "detail": true
   },
   {
    "id": "b266ed7c7040",
@@ -13725,15 +14520,17 @@
    "state": "",
    "district": "",
    "area": [],
-   "quals": [],
+   "quals": [
+    "Teaching (B.Ed/TET)"
+   ],
    "age_min": null,
    "age_max": null,
-   "last_date": null,
+   "last_date": "2026-12-14",
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/bbmku-director-recruitment-2026-3089553",
-   "notification": "https://www.freejobalert.com/articles/bbmku-director-recruitment-2026-3089553",
-   "detail": false
+   "notification": "https://bbmku.ac.in/storage/app/public/pdfs/Zc27Oi7LOBUKRBBWkjbaaP4QW3LnHRqMpBXxQqDM.pdf",
+   "detail": true
   },
   {
    "id": "492e038ce224",
@@ -13743,15 +14540,17 @@
    "state": "",
    "district": "",
    "area": [],
-   "quals": [],
+   "quals": [
+    "Graduate"
+   ],
    "age_min": null,
    "age_max": null,
-   "last_date": null,
+   "last_date": "2027-01-15",
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/jbu-office-assistant-recruitment-2026-3089551",
-   "notification": "https://www.freejobalert.com/articles/jbu-office-assistant-recruitment-2026-3089551",
-   "detail": false
+   "notification": "https://jbu.ac.in/images/e-notice/JBU_OP_2026_1112_110_355_Interview.pdf",
+   "detail": true
   },
   {
    "id": "a07ffcf6b9ed",
@@ -13763,13 +14562,13 @@
    "area": [],
    "quals": [],
    "age_min": null,
-   "age_max": null,
-   "last_date": null,
+   "age_max": 50,
+   "last_date": "2026-12-15",
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/tiss-senior-executive-guest-house-and-event-mgmt-recruitment-2026-3089549",
-   "notification": "https://www.freejobalert.com/articles/tiss-senior-executive-guest-house-and-event-mgmt-recruitment-2026-3089549",
-   "detail": false
+   "notification": "https://tiss.ac.in/uploads/files/Advertise_Sr_Executive_TISS_TC_26_Nov_2026_10_Dec_2026__fhPnVu0.pdf",
+   "detail": true
   },
   {
    "id": "e45483f8ffe8",
@@ -13779,15 +14578,19 @@
    "state": "",
    "district": "",
    "area": [],
-   "quals": [],
+   "quals": [
+    "Graduate",
+    "Post Graduate",
+    "B.Tech / BE"
+   ],
    "age_min": null,
    "age_max": null,
-   "last_date": null,
+   "last_date": "2026-12-25",
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/nit-calicut-junior-research-fellow-jrf-project-recruitment-2026-3089547",
-   "notification": "https://www.freejobalert.com/articles/nit-calicut-junior-research-fellow-jrf-project-recruitment-2026-3089547",
-   "detail": false
+   "notification": "https://nitc.ac.in/imgserver/uploads/attachments/Ed__0ffe3a62-2ab5-4465-922b-6bcc39c78854_.pdf",
+   "detail": true
   },
   {
    "id": "038b71601dba",
@@ -13799,13 +14602,13 @@
    "area": [],
    "quals": [],
    "age_min": null,
-   "age_max": null,
-   "last_date": null,
+   "age_max": 50,
+   "last_date": "2026-12-19",
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/nihe-recruitment-2026-ldc-tech-group-iv-technical-assistant-3089545",
-   "notification": "https://www.freejobalert.com/articles/nihe-recruitment-2026-ldc-tech-group-iv-technical-assistant-3089545",
-   "detail": false
+   "notification": "https://gbpihed.gov.in/PDF/Recruitment/Rec_Doc17969090661796907298_Advt_GBPI_1_26.pdf",
+   "detail": true
   },
   {
    "id": "aafe59e2f91b",
@@ -13815,15 +14618,19 @@
    "state": "Rajasthan",
    "district": "",
    "area": [],
-   "quals": [],
+   "quals": [
+    "Graduate",
+    "Post Graduate",
+    "Medical / Nursing"
+   ],
    "age_min": null,
-   "age_max": null,
-   "last_date": null,
+   "age_max": 45,
+   "last_date": "2026-12-31",
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/sihfw-recruitment-2026-midwifery-educator-3089543",
-   "notification": "https://www.freejobalert.com/articles/sihfw-recruitment-2026-midwifery-educator-3089543",
-   "detail": false
+   "notification": "https://rajswasthya.rajasthan.gov.in/admin/upload/cho_file/2026/12/DETAILED%20ADVT.pdf",
+   "detail": true
   },
   {
    "id": "7a883bfd1905",
@@ -13833,15 +14640,19 @@
    "state": "Kerala",
    "district": "",
    "area": [],
-   "quals": [],
+   "quals": [
+    "Graduate",
+    "Post Graduate",
+    "Medical / Nursing"
+   ],
    "age_min": null,
-   "age_max": null,
-   "last_date": null,
+   "age_max": 40,
+   "last_date": "2026-12-24",
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/shsrc-kerala-project-research-scientist-ii-medical-recruitment-2026-3089541",
-   "notification": "https://www.freejobalert.com/articles/shsrc-kerala-project-research-scientist-ii-medical-recruitment-2026-3089541",
-   "detail": false
+   "notification": "https://shsrc.kerala.gov.in/images/pdf/notification/Advertisement%20for%20project%20Psychiatrist.pdf",
+   "detail": true
   },
   {
    "id": "bc005c1230d6",
@@ -13851,15 +14662,17 @@
    "state": "",
    "district": "",
    "area": [],
-   "quals": [],
+   "quals": [
+    "Graduate"
+   ],
    "age_min": null,
-   "age_max": null,
-   "last_date": null,
+   "age_max": 40,
+   "last_date": "2026-12-31",
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/collectorate-west-champaran-gender-specialist-recruitment-2026-3089539",
-   "notification": "https://www.freejobalert.com/articles/collectorate-west-champaran-gender-specialist-recruitment-2026-3089539",
-   "detail": false
+   "notification": "https://cdn.s3waas.gov.in/s3c6e19e830859f2cb9f7c8f8cacb8d2a6/uploads/2026/12/17968967987533.pdf",
+   "detail": true
   },
   {
    "id": "f190b717a036",
@@ -13874,12 +14687,12 @@
    ],
    "age_min": null,
    "age_max": null,
-   "last_date": null,
+   "last_date": "2026-12-21",
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/gec-wayanad-trade-instructor-cse-recruitment-2026-3089537",
-   "notification": "https://www.freejobalert.com/articles/gec-wayanad-trade-instructor-cse-recruitment-2026-3089537",
-   "detail": false
+   "notification": "http://www.gecwyd.ac.in/walk-in-interview-for-the-post-of-trade-instructor-cse-on-16-12-2026/",
+   "detail": true
   },
   {
    "id": "536690251779",
@@ -13889,15 +14702,18 @@
    "state": "Gujarat",
    "district": "",
    "area": [],
-   "quals": [],
+   "quals": [
+    "Graduate",
+    "B.Tech / BE"
+   ],
    "age_min": null,
-   "age_max": null,
-   "last_date": null,
+   "age_max": 57,
+   "last_date": "2026-12-25",
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/gmrc-chief-general-manager-general-manager-rolling-recruitment-2026-3089535",
-   "notification": "https://www.freejobalert.com/articles/gmrc-chief-general-manager-general-manager-rolling-recruitment-2026-3089535",
-   "detail": false
+   "notification": "https://www.gujaratmetrorail.com/wp-content/uploads/2026/12/Recruitment-notification-CGM-GM-RS-10122026.pdf",
+   "detail": true
   },
   {
    "id": "d0616c85362d",
@@ -13911,13 +14727,13 @@
     "Teaching (B.Ed/TET)"
    ],
    "age_min": null,
-   "age_max": null,
-   "last_date": null,
+   "age_max": 45,
+   "last_date": "2026-12-19",
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/samagra-shiksha-biswanath-recruitment-2026-peon-cum-matron-3089533",
-   "notification": "https://www.freejobalert.com/articles/samagra-shiksha-biswanath-recruitment-2026-peon-cum-matron-3089533",
-   "detail": false
+   "notification": "https://biswanath.assam.gov.in/sites/default/files/public_utility/Advertisement_4.pdf",
+   "detail": true
   },
   {
    "id": "490407a45dee",
@@ -13930,12 +14746,12 @@
    "quals": [],
    "age_min": null,
    "age_max": null,
-   "last_date": null,
+   "last_date": "2027-01-09",
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/dmu-recruitment-2026-professor-assistant-professor-3089531",
-   "notification": "https://www.freejobalert.com/articles/dmu-recruitment-2026-professor-assistant-professor-3089531",
-   "detail": false
+   "notification": "https://dmu.ac.in/storage/pdfs/mnoZHTRiG3u8wWQrRCP5SaymHeICvM9X5To35ls4.pdf",
+   "detail": true
   },
   {
    "id": "9a94546c5b6e",
@@ -13948,12 +14764,12 @@
    "quals": [],
    "age_min": null,
    "age_max": null,
-   "last_date": null,
+   "last_date": "2026-12-17",
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/district-court-chamoli-safaikarmi-recruitment-2026-3089529",
-   "notification": "https://www.freejobalert.com/articles/district-court-chamoli-safaikarmi-recruitment-2026-3089529",
-   "detail": false
+   "notification": "https://cdnbbsr.s3waas.gov.in/s3ec03b848edae25876384476f8970b849/uploads/2026/12/2026121035.pdf",
+   "detail": true
   },
   {
    "id": "0116220d9023",
@@ -13968,12 +14784,12 @@
    ],
    "age_min": null,
    "age_max": null,
-   "last_date": null,
+   "last_date": "2026-12-22",
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/iiser-tvm-graduate-apprentice-trainee-secretarial-recruitment-2026-3089527",
-   "notification": "https://www.freejobalert.com/articles/iiser-tvm-graduate-apprentice-trainee-secretarial-recruitment-2026-3089527",
-   "detail": false
+   "notification": "https://www.iisertvm.ac.in/files/read/opening-admin-apprentice-2026-12-10",
+   "detail": true
   },
   {
    "id": "1e533ffa0ea0",
@@ -13986,12 +14802,12 @@
    "quals": [],
    "age_min": null,
    "age_max": null,
-   "last_date": null,
+   "last_date": "2027-01-10",
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/angrau-teaching-associate-agribusiness-management-recruitment-2026-3089525",
-   "notification": "https://www.freejobalert.com/articles/angrau-teaching-associate-agribusiness-management-recruitment-2026-3089525",
-   "detail": false
+   "notification": "https://angrau.ac.in/UPLOADS/CareersPDFs/SVAG_ABM_10_12.pdf",
+   "detail": true
   },
   {
    "id": "d3fbf046c23a",
@@ -14001,15 +14817,18 @@
    "state": "Gujarat",
    "district": "",
    "area": [],
-   "quals": [],
+   "quals": [
+    "Graduate",
+    "Post Graduate"
+   ],
    "age_min": null,
    "age_max": null,
-   "last_date": null,
+   "last_date": "2026-12-23",
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/gujarat-vidyapith-field-investigator-recruitment-2026-3089523",
-   "notification": "https://www.freejobalert.com/articles/gujarat-vidyapith-field-investigator-recruitment-2026-3089523",
-   "detail": false
+   "notification": "https://www.gujaratvidyapith.org/common/media/report_26121006270849.pdf",
+   "detail": true
   },
   {
    "id": "7522f13d8500",
@@ -14024,12 +14843,12 @@
    ],
    "age_min": null,
    "age_max": null,
-   "last_date": null,
+   "last_date": "2026-12-31",
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/nit-uttarakhand-project-associate-recruitment-2026-3089521",
-   "notification": "https://www.freejobalert.com/articles/nit-uttarakhand-project-associate-recruitment-2026-3089521",
-   "detail": false
+   "notification": "https://nituk.ac.in/uploads/topics/17961863562814.pdf",
+   "detail": true
   },
   {
    "id": "5bc93e41861d",
@@ -14039,15 +14858,19 @@
    "state": "Uttarakhand",
    "district": "",
    "area": [],
-   "quals": [],
+   "quals": [
+    "Graduate",
+    "Post Graduate",
+    "B.Tech / BE"
+   ],
    "age_min": null,
    "age_max": null,
    "last_date": "2026-12-31",
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/nit-uttarakhand-junior-research-fellow-jrf-recruitment-2026-3089519",
-   "notification": "https://www.freejobalert.com/articles/nit-uttarakhand-junior-research-fellow-jrf-recruitment-2026-3089519",
-   "detail": false
+   "notification": "https://nituk.ac.in/uploads/topics/17967928575179.pdf",
+   "detail": true
   },
   {
    "id": "02365fe9c457",
@@ -14060,12 +14883,12 @@
    "quals": [],
    "age_min": null,
    "age_max": null,
-   "last_date": null,
+   "last_date": "2026-12-23",
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/nit-uttarakhand-recruitment-2026-temporary-faculty-3089517",
-   "notification": "https://www.freejobalert.com/articles/nit-uttarakhand-recruitment-2026-temporary-faculty-3089517",
-   "detail": false
+   "notification": "https://nituk.ac.in/uploads/topics/17962033865571.pdf",
+   "detail": true
   },
   {
    "id": "a3b30c433de6",
@@ -14077,13 +14900,13 @@
    "area": [],
    "quals": [],
    "age_min": null,
-   "age_max": null,
-   "last_date": null,
+   "age_max": 65,
+   "last_date": "2026-12-24",
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/tidc-ltd-company-secretary-recruitment-2026-3089515",
-   "notification": "https://www.freejobalert.com/articles/tidc-ltd-company-secretary-recruitment-2026-3089515",
-   "detail": false
+   "notification": "https://tidc.tripura.gov.in/upload/recruitments/1796907211.pdf",
+   "detail": true
   },
   {
    "id": "06020fff5e4f",
@@ -14092,18 +14915,20 @@
    "level": "N/A",
    "state": "",
    "district": "",
-   "area": [],
+   "area": [
+    "Howrah"
+   ],
    "quals": [
     "B.Tech / BE"
    ],
    "age_min": null,
    "age_max": null,
-   "last_date": null,
+   "last_date": "2026-12-17",
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/iiest-shibpur-site-engineer-civil-engineering-recruitment-2026-3089513",
-   "notification": "https://www.freejobalert.com/articles/iiest-shibpur-site-engineer-civil-engineering-recruitment-2026-3089513",
-   "detail": false
+   "notification": "https://data.iiests.ac.in/uploads/announcements/files/1796903839_xUhSm1_website-copy-ambarish-ghosh-civil-09122026.pdf",
+   "detail": true
   },
   {
    "id": "6d165659d176",
@@ -14113,15 +14938,18 @@
    "state": "",
    "district": "",
    "area": [],
-   "quals": [],
+   "quals": [
+    "Graduate",
+    "Post Graduate"
+   ],
    "age_min": null,
-   "age_max": null,
-   "last_date": null,
+   "age_max": 35,
+   "last_date": "2026-12-24",
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/dgft-recruitment-2026-young-professional-3089511",
-   "notification": "https://www.freejobalert.com/articles/dgft-recruitment-2026-young-professional-3089511",
-   "detail": false
+   "notification": "https://content.dgft.gov.in/Website/dgftprod/880a61cb-7a99-445b-90cd-3a7e203046da/VC%20RA%20AHMEDABAD.pdf",
+   "detail": true
   },
   {
    "id": "cf3baee4032b",
@@ -14136,12 +14964,12 @@
    ],
    "age_min": null,
    "age_max": null,
-   "last_date": null,
+   "last_date": "2026-12-21",
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/jknlu-first-vice-chancellor-recruitment-2026-3089509",
-   "notification": "https://www.freejobalert.com/articles/jknlu-first-vice-chancellor-recruitment-2026-3089509",
-   "detail": false
+   "notification": "https://jkhighcourt.nic.in/upload/notices/Adv%20NLU%20soft.pdf",
+   "detail": true
   },
   {
    "id": "1301021b8cb1",
@@ -14153,13 +14981,13 @@
    "area": [],
    "quals": [],
    "age_min": null,
-   "age_max": null,
-   "last_date": null,
+   "age_max": 45,
+   "last_date": "2026-12-20",
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/iiser-thiruvananthapuram-research-associate-recruitment-2026-3089507",
-   "notification": "https://www.freejobalert.com/articles/iiser-thiruvananthapuram-research-associate-recruitment-2026-3089507",
-   "detail": false
+   "notification": "https://www.iisertvm.ac.in/files/read/opening-proj-ra-prof-nishantkt-2026-12-10",
+   "detail": true
   },
   {
    "id": "0d7a1c7e709d",
@@ -14176,8 +15004,8 @@
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/cupb-recruitment-2026-ldc-udc-technical-assistant-3089505",
-   "notification": "https://www.freejobalert.com/articles/cupb-recruitment-2026-ldc-udc-technical-assistant-3089505",
-   "detail": false
+   "notification": "https://www.cup.edu.in/sites/default/files/Advt%20details%2026_27_017%20Dec%2026.pdf",
+   "detail": true
   },
   {
    "id": "b7988b0ae698",
@@ -14190,12 +15018,12 @@
    "quals": [],
    "age_min": null,
    "age_max": null,
-   "last_date": null,
+   "last_date": "2026-12-12",
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/aissee-application-correction-window-2027-3089503",
-   "notification": "https://www.freejobalert.com/articles/aissee-application-correction-window-2027-3089503",
-   "detail": false
+   "notification": "https://nta.ac.in/Download/Notice/Notice_20261210140310.pdf",
+   "detail": true
   },
   {
    "id": "8d89ec013c32",
@@ -14209,13 +15037,13 @@
     "Medical / Nursing"
    ],
    "age_min": null,
-   "age_max": null,
-   "last_date": null,
+   "age_max": 70,
+   "last_date": "2026-12-15",
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/crpf-recruitment-2026-specialist-medical-officer-and-surgeon-3081799",
-   "notification": "https://www.freejobalert.com/articles/crpf-recruitment-2026-specialist-medical-officer-and-surgeon-3081799",
-   "detail": false
+   "notification": "https://rect.crpf.gov.in/Upload/Recruitment/Walk-in-interview_for_19_Specialist_Medical_Officers_337112026-567.pdf",
+   "detail": true
   },
   {
    "id": "761661f0ca2a",
@@ -14225,15 +15053,17 @@
    "state": "Uttarakhand",
    "district": "",
    "area": [],
-   "quals": [],
+   "quals": [
+    "Post Graduate"
+   ],
    "age_min": null,
-   "age_max": null,
-   "last_date": null,
+   "age_max": 50,
+   "last_date": "2026-12-26",
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/ufd-recruitment-2026-research-assistant-forestry-botany-wildlife-3089502",
-   "notification": "https://www.freejobalert.com/articles/ufd-recruitment-2026-research-assistant-forestry-botany-wildlife-3089502",
-   "detail": false
+   "notification": "https://forest.uk.gov.in/uploads/recruitments/rec-8990_letter-no-719.pdf",
+   "detail": true
   },
   {
    "id": "c169865914ae",
@@ -14245,13 +15075,13 @@
    "area": [],
    "quals": [],
    "age_min": null,
-   "age_max": null,
-   "last_date": null,
+   "age_max": 64,
+   "last_date": "2027-01-02",
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/dfccil-tower-wagon-driver-recruitment-2026-3089500",
-   "notification": "https://www.freejobalert.com/articles/dfccil-tower-wagon-driver-recruitment-2026-3089500",
-   "detail": false
+   "notification": "https://dfccil.com/upload/Advt-no-31_2026_6BJ2.pdf",
+   "detail": true
   },
   {
    "id": "dae52672063b",
@@ -14264,12 +15094,12 @@
    "quals": [],
    "age_min": null,
    "age_max": null,
-   "last_date": null,
+   "last_date": "2026-12-27",
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/panjab-university-field-investigator-recruitment-2026-3089498",
-   "notification": "https://www.freejobalert.com/articles/panjab-university-field-investigator-recruitment-2026-3089498",
-   "detail": false
+   "notification": "https://rpc.puchd.ac.in/includes/noticeboard/2026/20261210145749-advtliversafeinitiative.pdf?2026",
+   "detail": true
   },
   {
    "id": "1e1d558b1834",
@@ -14281,13 +15111,13 @@
    "area": [],
    "quals": [],
    "age_min": null,
-   "age_max": null,
-   "last_date": null,
+   "age_max": 65,
+   "last_date": "2026-12-18",
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/des-consultant-recruitment-2026-3089496",
-   "notification": "https://www.freejobalert.com/articles/des-consultant-recruitment-2026-3089496",
-   "detail": false
+   "notification": "https://py.gov.in/sites/default/files/des04122026rect.pdf",
+   "detail": true
   },
   {
    "id": "fbea95a98991",
@@ -14296,16 +15126,22 @@
    "level": "Other",
    "state": "",
    "district": "",
-   "area": [],
-   "quals": [],
+   "area": [
+    "Kolkata"
+   ],
+   "quals": [
+    "Diploma",
+    "Graduate",
+    "Post Graduate"
+   ],
    "age_min": null,
-   "age_max": null,
-   "last_date": null,
+   "age_max": 55,
+   "last_date": "2026-12-30",
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/isi-hindi-officer-recruitment-2026-3089494",
-   "notification": "https://www.freejobalert.com/articles/isi-hindi-officer-recruitment-2026-3089494",
-   "detail": false
+   "notification": "https://www.isical.ac.in/isical_web/admin/uploads/jobs/20261210_174328_8d8be4_Detailed%20Advertisement%20for%20recruitment%20to%20the%20post%20of%20Hindi%20Officer_Contractual%20%281%29.pdf",
+   "detail": true
   },
   {
    "id": "fa6acd2d8290",
@@ -14316,14 +15152,14 @@
    "district": "",
    "area": [],
    "quals": [],
-   "age_min": null,
-   "age_max": null,
-   "last_date": null,
+   "age_min": 18,
+   "age_max": 37,
+   "last_date": "2026-12-31",
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/poshan-project-narbal-recruitment-2026-anganwadi-worker-3089492",
-   "notification": "https://www.freejobalert.com/articles/poshan-project-narbal-recruitment-2026-anganwadi-worker-3089492",
-   "detail": false
+   "notification": "https://cdn.s3waas.gov.in/s31141938ba2c2b13f5505d7c424ebae5f/uploads/2026/12/17969017008198.pdf",
+   "detail": true
   },
   {
    "id": "d4cbe436d698",
@@ -14340,8 +15176,8 @@
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/nit-andhra-pradesh-assistant-professor-grade-ii-on-recruitment-2026-3089490",
-   "notification": "https://www.freejobalert.com/articles/nit-andhra-pradesh-assistant-professor-grade-ii-on-recruitment-2026-3089490",
-   "detail": false
+   "notification": "https://nitandhra.ac.in/main/Announcements/2026/NIT_Andhra_Internal_Upgradation_AsstProfGrII_Level10_to_11_2026_Physical_Application.pdf",
+   "detail": true
   },
   {
    "id": "0e322e54e376",
@@ -14351,15 +15187,18 @@
    "state": "Chandigarh",
    "district": "",
    "area": [],
-   "quals": [],
+   "quals": [
+    "Graduate",
+    "Post Graduate"
+   ],
    "age_min": null,
    "age_max": null,
-   "last_date": null,
+   "last_date": "2027-01-02",
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/panjab-university-project-assistant-recruitment-2026-3089488",
-   "notification": "https://www.freejobalert.com/articles/panjab-university-project-assistant-recruitment-2026-3089488",
-   "detail": false
+   "notification": "https://rpc.puchd.ac.in/includes/noticeboard/2026/20261210145610-advtlkisocialwelfare.pdf?2026",
+   "detail": true
   },
   {
    "id": "4be2aa7e8aa3",
@@ -14369,15 +15208,18 @@
    "state": "Meghalaya",
    "district": "",
    "area": [],
-   "quals": [],
+   "quals": [
+    "Graduate",
+    "Post Graduate"
+   ],
    "age_min": null,
    "age_max": null,
-   "last_date": null,
+   "last_date": "2027-01-10",
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/merb-recruitment-2026-assistant-professor-lecturer-in-khasi-and-garo-3089486",
-   "notification": "https://www.freejobalert.com/articles/merb-recruitment-2026-assistant-professor-lecturer-in-khasi-and-garo-3089486",
-   "detail": false
+   "notification": "https://megeducation.gov.in/edu_dept/notices_and_circulars/2026/KHASI%20&amp;%20GARO%20MERB%20Advertisement.pdf",
+   "detail": true
   },
   {
    "id": "827fc695b82e",
@@ -14392,12 +15234,12 @@
    ],
    "age_min": null,
    "age_max": null,
-   "last_date": null,
+   "last_date": "2026-12-25",
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/icgeb-recruitment-2026-research-associate-ra-i-3089484",
-   "notification": "https://www.freejobalert.com/articles/icgeb-recruitment-2026-research-associate-ra-i-3089484",
-   "detail": false
+   "notification": "https://www.icgeb.org/wp-content/uploads/2026/12/RA-1-3-positons_PJ_SS-1.pdf",
+   "detail": true
   },
   {
    "id": "153121a7be1c",
@@ -14412,12 +15254,12 @@
    ],
    "age_min": null,
    "age_max": null,
-   "last_date": null,
+   "last_date": "2026-12-19",
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/civil-surgeon-purnia-recruitment-2026-staff-nurse-art-data-manager-art-3089482",
-   "notification": "https://www.freejobalert.com/articles/civil-surgeon-purnia-recruitment-2026-staff-nurse-art-data-manager-art-3089482",
-   "detail": false
+   "notification": "https://cdn.s3waas.gov.in/s300ec53c4682d36f5c4359f4ae7bd7ba1/uploads/2026/12/17969004431750.pdf",
+   "detail": true
   },
   {
    "id": "73eb0ea208c4",
@@ -14428,14 +15270,14 @@
    "district": "",
    "area": [],
    "quals": [],
-   "age_min": null,
-   "age_max": null,
-   "last_date": null,
+   "age_min": 18,
+   "age_max": 37,
+   "last_date": "2026-12-26",
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/cdpo-budgam-recruitment-2026-anganwadi-worker-anganwadi-helper-3089480",
-   "notification": "https://www.freejobalert.com/articles/cdpo-budgam-recruitment-2026-anganwadi-worker-anganwadi-helper-3089480",
-   "detail": false
+   "notification": "https://cdn.s3waas.gov.in/s31141938ba2c2b13f5505d7c424ebae5f/uploads/2026/12/17969021377170.pdf",
+   "detail": true
   },
   {
    "id": "031f47338006",
@@ -14447,13 +15289,13 @@
    "area": [],
    "quals": [],
    "age_min": null,
-   "age_max": null,
-   "last_date": null,
+   "age_max": 56,
+   "last_date": "2027-01-10",
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/mea-under-secretary-deputy-secretary-recruitment-2026-3089478",
-   "notification": "https://www.freejobalert.com/articles/mea-under-secretary-deputy-secretary-recruitment-2026-3089478",
-   "detail": false
+   "notification": "https://www.mea.gov.in/Portal/Vacancy/151_1_Vacancy-Circular-101226.pdf",
+   "detail": true
   },
   {
    "id": "01949283f48a",
@@ -14468,12 +15310,12 @@
    ],
    "age_min": null,
    "age_max": null,
-   "last_date": null,
+   "last_date": "2026-12-12",
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/department-of-employment-and-training-recruitment-2026-sports-person-3089476",
-   "notification": "https://www.freejobalert.com/articles/department-of-employment-and-training-recruitment-2026-sports-person-3089476",
-   "detail": false
+   "notification": "https://drive.google.com/uc?export=download&amp;id=1_YlqjM6-3aXG-UGe0_gScN2FO0it3EKQ",
+   "detail": true
   },
   {
    "id": "5be0f9468370",
@@ -14483,15 +15325,18 @@
    "state": "Kerala",
    "district": "",
    "area": [],
-   "quals": [],
+   "quals": [
+    "Graduate",
+    "Post Graduate"
+   ],
    "age_min": null,
    "age_max": null,
-   "last_date": null,
+   "last_date": "2026-12-13",
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/cuk-guest-faculty-recruitment-2026-3089474",
-   "notification": "https://www.freejobalert.com/articles/cuk-guest-faculty-recruitment-2026-3089474",
-   "detail": false
+   "notification": "https://cukerala.ac.in/Uploads/PDFs/527174Notification_.pdf",
+   "detail": true
   },
   {
    "id": "4eae6b039ec8",
