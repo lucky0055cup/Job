@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T20:58:33+00:00",
+ "updated": "2026-12-17T01:47:20+00:00",
  "sources": [
   {
    "source": "FreeJobAlert",
@@ -128,7 +128,7 @@
   },
   {
    "source": "WBSEDCL",
-   "items": 0,
+   "items": 16,
    "error": null
   },
   {
@@ -178,6 +178,24 @@
   }
  ],
  "jobs": [
+  {
+   "id": "c29259847bf4",
+   "title": "Manipur Jobs",
+   "sector": "Government",
+   "level": "State",
+   "state": "Manipur",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": null,
+   "posted": "2026-12-17",
+   "source": "India Government Jobs",
+   "link": "https://www.indgovtjobs.in/search/label/Manipur%20Jobs",
+   "notification": "https://www.indgovtjobs.in/search/label/Manipur%20Jobs",
+   "detail": true
+  },
   {
    "id": "89d376631451",
    "title": "Final Score List i.c.w Recruitment of Staff under Utkarsh Bangla (PBSSD) for the post of BLS",
@@ -5355,6 +5373,60 @@
    "detail": true
   },
   {
+   "id": "8ac3b0f1de0a",
+   "title": "Taluka Selection Committee, Washi Revenue Sevak Recruitment 2026 – Apply Offline",
+   "sector": "Government",
+   "level": "District",
+   "state": "Maharashtra",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": 18,
+   "age_max": 41,
+   "last_date": "2026-12-31",
+   "posted": "2026-12-16",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/taluka-selection-committee-washi-revenue-sevak-kotwal-recruitment-2026-3091331",
+   "notification": "https://cdn.s3waas.gov.in/s3642e92efb79421734881b53e1e1b18b6/uploads/2026/12/17974204215439.pdf",
+   "detail": true
+  },
+  {
+   "id": "c4808dca666b",
+   "title": "Taluka Selection Committee, Umarga Mahsul Sevak Recruitment 2026 – Apply Offline",
+   "sector": "Government",
+   "level": "District",
+   "state": "Maharashtra",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": 18,
+   "age_max": 41,
+   "last_date": "2026-12-31",
+   "posted": "2026-12-16",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/taluka-selection-committee-umarga-mahsul-sevak-kotwal-recruitment-2026-3091329",
+   "notification": "https://cdn.s3waas.gov.in/s3642e92efb79421734881b53e1e1b18b6/uploads/2026/12/17974149369217.pdf",
+   "detail": true
+  },
+  {
+   "id": "255e4c98b3d4",
+   "title": "Taluka Selection Committee, Lohara Revenue Sevak Recruitment 2026 – Apply Offline",
+   "sector": "Government",
+   "level": "District",
+   "state": "Maharashtra",
+   "district": "Dharashiv",
+   "area": [],
+   "quals": [],
+   "age_min": 18,
+   "age_max": 41,
+   "last_date": "2026-12-31",
+   "posted": "2026-12-16",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/taluka-selection-committee-lohara-revenue-sevak-recruitment-2026-3091327",
+   "notification": "https://cdn.s3waas.gov.in/s3642e92efb79421734881b53e1e1b18b6/uploads/2026/12/17974203371677.pdf",
+   "detail": true
+  },
+  {
    "id": "12fddf740396",
    "title": "Bank of Maharashtra Generalist Officer Recruitment 2026 – Apply Online for 500 Posts",
    "sector": "Government",
@@ -7122,13 +7194,13 @@
     "B.Tech / BE"
    ],
    "age_min": null,
-   "age_max": null,
-   "last_date": null,
+   "age_max": 40,
+   "last_date": "2026-12-30",
    "posted": "2026-12-15",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/dhs-tiruppur-recruitment-2026-deo-trauma-registry-assistant-3090719",
-   "notification": "https://www.freejobalert.com/articles/dhs-tiruppur-recruitment-2026-deo-trauma-registry-assistant-3090719",
-   "detail": false
+   "notification": "https://cdn.s3waas.gov.in/s3d1f255a373a3cef72e03aa9d980c7eca/uploads/2026/12/17973310915509.pdf",
+   "detail": true
   },
   {
    "id": "390ff5de22c3",
@@ -7145,8 +7217,8 @@
    "posted": "2026-12-15",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/rssb-conductor-supervisor-final-result-2026-3090282",
-   "notification": "https://www.freejobalert.com/articles/rssb-conductor-supervisor-final-result-2026-3090282",
-   "detail": false
+   "notification": "https://rssb.rajasthan.gov.in/storage/result_item/1797066931.pdf",
+   "detail": true
   },
   {
    "id": "babfa281d860",
@@ -7163,8 +7235,8 @@
    "posted": "2026-12-15",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/appsc-cce-prelims-result-2026-3090717",
-   "notification": "https://www.freejobalert.com/articles/appsc-cce-prelims-result-2026-3090717",
-   "detail": false
+   "notification": "https://appsc.gov.in/upload/RECINS001/APPSCCEP2026_RESULT_NOTIFICATION__20261215_122559.pdf",
+   "detail": true
   },
   {
    "id": "37de64590108",
@@ -7181,8 +7253,8 @@
    "posted": "2026-12-15",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/appsc-cce-prelims-final-answer-key-2026-3090716",
-   "notification": "https://www.freejobalert.com/articles/appsc-cce-prelims-final-answer-key-2026-3090716",
-   "detail": false
+   "notification": "https://appsc.gov.in/upload/RECINS001/SPEAKING_ORDER_FOR_APPSCCE_P2026_WITH_FINAL_ANSWER_KEY_20261215_121045.pdf",
+   "detail": true
   },
   {
    "id": "d291b9b85133",
@@ -7195,12 +7267,12 @@
    "quals": [],
    "age_min": null,
    "age_max": null,
-   "last_date": null,
+   "last_date": "2026-12-20",
    "posted": "2026-12-15",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/ibps-rrb-officer-scale-2-3-admit-card-2026-3090675",
-   "notification": "https://www.freejobalert.com/articles/ibps-rrb-officer-scale-2-3-admit-card-2026-3090675",
-   "detail": false
+   "notification": "https://www.ibps.in/wp-content/uploads/IBPS_CALENDAR_2026-27_final.pdf",
+   "detail": true
   },
   {
    "id": "26bb3d676a44",
@@ -7213,14 +7285,14 @@
    "quals": [
     "Graduate"
    ],
-   "age_min": null,
-   "age_max": null,
+   "age_min": 21,
+   "age_max": 42,
    "last_date": "2027-01-10",
    "posted": "2026-12-15",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/uksssc-graduate-level-recruitment-2026-3086414",
-   "notification": "https://www.freejobalert.com/articles/uksssc-graduate-level-recruitment-2026-3086414",
-   "detail": false
+   "notification": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/202612011736894850.pdf",
+   "detail": true
   },
   {
    "id": "e71e6c8eeb9f",
@@ -7237,8 +7309,8 @@
    "posted": "2026-12-15",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/inst-project-research-scientist-i-non-medical-recruitment-2026-3088618",
-   "notification": "https://www.freejobalert.com/articles/inst-project-research-scientist-i-non-medical-recruitment-2026-3088618",
-   "detail": false
+   "notification": "https://inst.ac.in/userpics/1723_1797329487.pdf",
+   "detail": true
   },
   {
    "id": "5a3b19670bdc",
@@ -7251,12 +7323,12 @@
    "quals": [],
    "age_min": null,
    "age_max": null,
-   "last_date": null,
+   "last_date": "2027-01-06",
    "posted": "2026-12-15",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/mohfw-recruitment-2026-director-3076760",
-   "notification": "https://www.freejobalert.com/articles/mohfw-recruitment-2026-director-3076760",
-   "detail": false
+   "notification": "https://nti.gov.in/wp-content/uploads/2026/10/9051e0f89d771f330b3e7c9f6339aa2a.pdf",
+   "detail": true
   },
   {
    "id": "ec8e82be55ca",
@@ -7268,13 +7340,13 @@
    "area": [],
    "quals": [],
    "age_min": null,
-   "age_max": null,
-   "last_date": null,
+   "age_max": 62,
+   "last_date": "2027-01-05",
    "posted": "2026-12-15",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/aiahl-deputy-chief-finance-officer-recruitment-2026-3090715",
-   "notification": "https://www.freejobalert.com/articles/aiahl-deputy-chief-finance-officer-recruitment-2026-3090715",
-   "detail": false
+   "notification": "http://www.centaurhotels.com/wp-content/uploads/2026/12/Advertisement-for-the-post-of-Dy-CFO.pdf",
+   "detail": true
   },
   {
    "id": "9c2bac6f9b1e",
@@ -7291,8 +7363,8 @@
    "posted": "2026-12-15",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/cisf-paramedical-staff-exam-city-slip-2026-3090712",
-   "notification": "https://www.freejobalert.com/articles/cisf-paramedical-staff-exam-city-slip-2026-3090712",
-   "detail": false
+   "notification": "https://cisfrectt.cisf.gov.in/file_open.php?fnm=tlCfE6nCfZrOE5rQHvC-ao4Rdm_Q27ZwTnopgghynvvv3qQc_iFhFOxXt_k1J5K7XbnnRXwyZPat-gfAf4KzwFjClK5QC0PF8Y7YKt4DEeA",
+   "detail": true
   },
   {
    "id": "a0ebee515da6",
@@ -7302,15 +7374,17 @@
    "state": "",
    "district": "",
    "area": [],
-   "quals": [],
+   "quals": [
+    "10th Pass"
+   ],
    "age_min": null,
    "age_max": null,
-   "last_date": null,
+   "last_date": "2026-12-31",
    "posted": "2026-12-15",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/mysuru-city-corporation-community-mobilizer-recruitment-2026-apply-online-3090713",
-   "notification": "https://www.freejobalert.com/articles/mysuru-city-corporation-community-mobilizer-recruitment-2026-apply-online-3090713",
-   "detail": false
+   "notification": "http://mysurucity.mrc.gov.in/sites/mysurucity.mrc.gov.in/files/%E0%B2%B5%E0%B3%86%E0%B2%AC%E0%B2%B8%E0%B3%88%E0%B2%9F%E0%B3%8D%20%E0%B2%86%E0%B2%A8%E0%B3%8C%E0%B2%A8%E0%B3%8D%E0%B2%B8%E0%B2%AE%E0%B3%86%E0%B2%82%E0%B2%9F%E0%B3%8D.pdf",
+   "detail": true
   },
   {
    "id": "61809d5f5b6a",
@@ -7323,12 +7397,12 @@
    "quals": [],
    "age_min": null,
    "age_max": null,
-   "last_date": null,
+   "last_date": "2026-12-31",
    "posted": "2026-12-15",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/mpkv-recruitment-2026-junior-clerk-peon-agriculture-assistant-3090711",
-   "notification": "https://www.freejobalert.com/articles/mpkv-recruitment-2026-junior-clerk-peon-agriculture-assistant-3090711",
-   "detail": false
+   "notification": "https://mpkv.ac.in/Uploads/AKMU/20261215_153317_a4fc321336e772c1a5e6f59241ad524f.pdf",
+   "detail": true
   },
   {
    "id": "bf17dd4fdd23",
@@ -7338,15 +7412,17 @@
    "state": "Chhattisgarh",
    "district": "Project",
    "area": [],
-   "quals": [],
+   "quals": [
+    "Graduate"
+   ],
    "age_min": null,
-   "age_max": null,
-   "last_date": null,
+   "age_max": 40,
+   "last_date": "2026-12-30",
    "posted": "2026-12-15",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/dplc-dantewada-cluster-development-executive-recruitment-2026-3090709",
-   "notification": "https://www.freejobalert.com/articles/dplc-dantewada-cluster-development-executive-recruitment-2026-3090709",
-   "detail": false
+   "notification": "https://cdn.s3waas.gov.in/s3556f391937dfd4398cbac35e050a2177/uploads/2026/12/17973294729644.pdf",
+   "detail": true
   },
   {
    "id": "986ee341bc43",
@@ -7356,15 +7432,19 @@
    "state": "Chhattisgarh",
    "district": "Dakshin",
    "area": [],
-   "quals": [],
-   "age_min": null,
-   "age_max": null,
-   "last_date": null,
+   "quals": [
+    "8th Pass",
+    "10th Pass",
+    "12th Pass"
+   ],
+   "age_min": 21,
+   "age_max": 40,
+   "last_date": "2026-12-31",
    "posted": "2026-12-15",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/janpad-panchayat-katekalyan-gram-panchayat-rozgar-recruitment-2026-3090707",
-   "notification": "https://www.freejobalert.com/articles/janpad-panchayat-katekalyan-gram-panchayat-rozgar-recruitment-2026-3090707",
-   "detail": false
+   "notification": "https://cdn.s3waas.gov.in/s3556f391937dfd4398cbac35e050a2177/uploads/2026/12/17973291715457.pdf",
+   "detail": true
   },
   {
    "id": "f22fdcde859c",
@@ -7374,15 +7454,17 @@
    "state": "Kerala",
    "district": "",
    "area": [],
-   "quals": [],
+   "quals": [
+    "Graduate"
+   ],
    "age_min": null,
-   "age_max": null,
-   "last_date": null,
+   "age_max": 50,
+   "last_date": "2026-12-29",
    "posted": "2026-12-15",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/ckcl-sector-coordinator-recruitment-2026-3090705",
-   "notification": "https://www.freejobalert.com/articles/ckcl-sector-coordinator-recruitment-2026-3090705",
-   "detail": false
+   "notification": "https://prd.kerala.gov.in/storage/notifications/HoToIu3x5cUsn22brjAINEC3lwKI56jC1WXMIws9.pdf",
+   "detail": true
   },
   {
    "id": "dbb2880ad8bd",
@@ -7394,13 +7476,13 @@
    "area": [],
    "quals": [],
    "age_min": null,
-   "age_max": null,
-   "last_date": null,
+   "age_max": 54,
+   "last_date": "2026-12-31",
    "posted": "2026-12-15",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/collector-office-mancherial-district-recruitment-2026-mali-3090703",
-   "notification": "https://www.freejobalert.com/articles/collector-office-mancherial-district-recruitment-2026-mali-3090703",
-   "detail": false
+   "notification": "https://cdn.s3waas.gov.in/s33dd48ab31d016ffcbf3314df2b3cb9ce/uploads/2026/12/17973298626514.pdf",
+   "detail": true
   },
   {
    "id": "a760f0082ca4",
@@ -7413,12 +7495,12 @@
    "quals": [],
    "age_min": null,
    "age_max": null,
-   "last_date": null,
+   "last_date": "2026-12-31",
    "posted": "2026-12-15",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/niepmd-recruitment-2026-apply-offline-for-7-ear-mould-technician-assistant-professor-and-more-posts-3075511",
-   "notification": "https://www.freejobalert.com/articles/niepmd-recruitment-2026-apply-offline-for-7-ear-mould-technician-assistant-professor-and-more-posts-3075511",
-   "detail": false
+   "notification": "https://cdnbbsr.s3waas.gov.in/s33837a451cd0abc5ce4069304c5442c87/uploads/2026/09/20260916716488798.pdf",
+   "detail": true
   },
   {
    "id": "9018b9583cc0",
@@ -7430,13 +7512,13 @@
    "area": [],
    "quals": [],
    "age_min": null,
-   "age_max": null,
-   "last_date": null,
+   "age_max": 62,
+   "last_date": "2026-12-31",
    "posted": "2026-12-15",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/imu-recruitment-2026-faculty-on-contract-3086863",
-   "notification": "https://www.freejobalert.com/articles/imu-recruitment-2026-faculty-on-contract-3086863",
-   "detail": false
+   "notification": "https://www.imu.edu.in/imunew///uploads/files/recruitments/2026/EligibilityCriteria-Faculty.pdf",
+   "detail": true
   },
   {
    "id": "afbda3d363d0",
@@ -7445,16 +7527,18 @@
    "level": "Other",
    "state": "",
    "district": "",
-   "area": [],
+   "area": [
+    "Kolkata"
+   ],
    "quals": [],
    "age_min": null,
    "age_max": null,
-   "last_date": null,
+   "last_date": "2027-01-15",
    "posted": "2026-12-15",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/iim-bodh-gaya-faculty-recruitment-2026-apply-online-for-professor-associate-and-assistant-professor-posts-3071677",
-   "notification": "https://www.freejobalert.com/articles/iim-bodh-gaya-faculty-recruitment-2026-apply-online-for-professor-associate-and-assistant-professor-posts-3071677",
-   "detail": false
+   "notification": "https://iimbg.ac.in/wp-content/uploads/2026/10/RoR-Faculty-Rolling-Advertisement.pdf",
+   "detail": true
   },
   {
    "id": "df63ecd142ad",
@@ -7471,8 +7555,8 @@
    "posted": "2026-12-15",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/ibps-so-mains-score-card-2026-out-3090666",
-   "notification": "https://www.freejobalert.com/articles/ibps-so-mains-score-card-2026-out-3090666",
-   "detail": false
+   "notification": "https://ibps.in/wp-content/uploads/Detailed-Notification-CRP-SPL-XVI_Final_V1_30.06.2026.pdf",
+   "detail": true
   },
   {
    "id": "be59f8fbe9f4",
@@ -7487,12 +7571,12 @@
    ],
    "age_min": null,
    "age_max": null,
-   "last_date": null,
+   "last_date": "2026-12-23",
    "posted": "2026-12-15",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/bnu-recruitment-2026-guest-lecturer-contractual-faculty-3090701",
-   "notification": "https://www.freejobalert.com/articles/bnu-recruitment-2026-guest-lecturer-contractual-faculty-3090701",
-   "detail": false
+   "notification": "https://bnu.karnataka.gov.in/uploads/Walk%20in%20interview%20Notifications_1797329555.pdf",
+   "detail": true
   },
   {
    "id": "244f290b6939",
@@ -7505,14 +7589,14 @@
    "quals": [
     "Teaching (B.Ed/TET)"
    ],
-   "age_min": null,
-   "age_max": null,
-   "last_date": null,
+   "age_min": 21,
+   "age_max": 45,
+   "last_date": "2026-12-25",
    "posted": "2026-12-15",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/district-project-office-samagra-shiksha-mahasamund-recruitment-2026-3090699",
-   "notification": "https://www.freejobalert.com/articles/district-project-office-samagra-shiksha-mahasamund-recruitment-2026-3090699",
-   "detail": false
+   "notification": "https://cdn.s3waas.gov.in/s300ac8ed3b4327bdd4ebbebcb2ba10a00/uploads/2026/12/17973287821208.pdf",
+   "detail": true
   },
   {
    "id": "a4b1f84851d1",
@@ -7522,15 +7606,17 @@
    "state": "West Bengal",
    "district": "",
    "area": [],
-   "quals": [],
-   "age_min": null,
-   "age_max": null,
-   "last_date": null,
+   "quals": [
+    "10th Pass"
+   ],
+   "age_min": 30,
+   "age_max": 40,
+   "last_date": "2026-12-31",
    "posted": "2026-12-15",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/west-bengal-government-asha-recruitment-2026-3090696",
-   "notification": "https://www.freejobalert.com/articles/west-bengal-government-asha-recruitment-2026-3090696",
-   "detail": false
+   "notification": "https://cdn.s3waas.gov.in/s332bb90e8976aab5298d5da10fe66f21d/uploads/2026/12/17972509581772.pdf",
+   "detail": true
   },
   {
    "id": "4e5711ec0bc5",
@@ -7543,12 +7629,12 @@
    "quals": [],
    "age_min": null,
    "age_max": null,
-   "last_date": null,
+   "last_date": "2026-12-20",
    "posted": "2026-12-15",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/spa-new-delhi-recruitment-2026-visiting-professor-visiting-faculty-3090658",
-   "notification": "https://www.freejobalert.com/articles/spa-new-delhi-recruitment-2026-visiting-professor-visiting-faculty-3090658",
-   "detail": false
+   "notification": "https://spa.ac.in/sites/default/files/2026-12/VF_Visiting_Faculty.pdf",
+   "detail": true
   },
   {
    "id": "d65d480f6d8e",
@@ -7565,8 +7651,8 @@
    "posted": "2026-12-15",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/indian-coast-guard-assistant-commandant-final-result-2026-3090694",
-   "notification": "https://www.freejobalert.com/articles/indian-coast-guard-assistant-commandant-final-result-2026-3090694",
-   "detail": false
+   "notification": "https://joinindiancoastguard.cdac.in/cgcat/assets/img/news/selection/Asst_Comdt_Batch_2027/web_notice-2027.pdf",
+   "detail": true
   },
   {
    "id": "c27d56ca34e6",
@@ -7585,8 +7671,8 @@
    "posted": "2026-12-15",
    "source": "RojgarResult",
    "link": "https://rojgarresult.com/rrc-er-apprentice-2026/",
-   "notification": "https://rojgarresult.com/rrc-er-apprentice-2026/",
-   "detail": false
+   "notification": "https://rrcer.org/Notification%20of%20Act%20Apprentices%202026-27_Final.pdf",
+   "detail": true
   },
   {
    "id": "618a5c0a3132",
@@ -11295,8 +11381,8 @@
    "posted": "2026-12-14",
    "source": "RojgarResult",
    "link": "https://rojgarresult.com/nhpc-apprentice-2026/",
-   "notification": "https://rojgarresult.com/nhpc-apprentice-2026/",
-   "detail": false
+   "notification": "https://www.nhpcindia.com/assests/pzi_public/job/details_1797244390_5187.pdf",
+   "detail": true
   },
   {
    "id": "1f5830095236",
@@ -26692,13 +26778,13 @@
    "area": [],
    "quals": [],
    "age_min": null,
-   "age_max": null,
-   "last_date": null,
+   "age_max": 60,
+   "last_date": "2026-12-31",
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/sbi-recruitment-2026-circle-defence-banking-advisor-and-circle-advisor-3089455",
-   "notification": "https://www.freejobalert.com/articles/sbi-recruitment-2026-circle-defence-banking-advisor-and-circle-advisor-3089455",
-   "detail": false
+   "notification": "https://sbi.bank.in/documents/77530/57941334/ADV_CRPD_SCO_2026_27_33.pdf/4f1d2a03-0204-ed57-1ec6-ecc9730c0e6f?t=1796896090090",
+   "detail": true
   },
   {
    "id": "6bf737230808",
@@ -26710,13 +26796,13 @@
    "area": [],
    "quals": [],
    "age_min": null,
-   "age_max": null,
-   "last_date": null,
+   "age_max": 26,
+   "last_date": "2026-12-18",
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/nitk-library-trainee-recruitment-2026-3083070",
-   "notification": "https://www.freejobalert.com/articles/nitk-library-trainee-recruitment-2026-3083070",
-   "detail": false
+   "notification": "https://www.nitk.ac.in/document/attachments/10384/General_Instructions.pdf",
+   "detail": true
   },
   {
    "id": "3d1d66acaf82",
@@ -26732,12 +26818,12 @@
    ],
    "age_min": null,
    "age_max": null,
-   "last_date": null,
+   "last_date": "2026-12-30",
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/drdo-chess-apprentice-recruitment-2026-apply-offline-for-25-graduate-technician-apprentice-posts-3089453",
-   "notification": "https://www.freejobalert.com/articles/drdo-chess-apprentice-recruitment-2026-apply-offline-for-25-graduate-technician-apprentice-posts-3089453",
-   "detail": false
+   "notification": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtCHESS10122026HI.pdf",
+   "detail": true
   },
   {
    "id": "f769dae17e8c",
@@ -26756,8 +26842,8 @@
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/rpsc-assistant-agriculture-engineer-final-answer-key-2026-3089451",
-   "notification": "https://www.freejobalert.com/articles/rpsc-assistant-agriculture-engineer-final-answer-key-2026-3089451",
-   "detail": false
+   "notification": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/5E5D728E-CF01-4EC1-B2CD-90BB089CA685.pdf",
+   "detail": true
   },
   {
    "id": "38152f4a8c28",
@@ -26772,12 +26858,12 @@
    ],
    "age_min": null,
    "age_max": null,
-   "last_date": null,
+   "last_date": "2027-01-10",
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/csir-cmeri-recruitment-2026-walkin-for-19-project-associate-project-assistant-and-more-posts-3089450",
-   "notification": "https://www.freejobalert.com/articles/csir-cmeri-recruitment-2026-walkin-for-19-project-associate-project-assistant-and-more-posts-3089450",
-   "detail": false
+   "notification": "https://cmeri.res.in/sites/default/files/vacancy/Walk-In-Interview-Advertisement-PRCT062026.pdf",
+   "detail": true
   },
   {
    "id": "81fcf857e505",
@@ -26787,15 +26873,19 @@
    "state": "",
    "district": "",
    "area": [],
-   "quals": [],
-   "age_min": null,
-   "age_max": null,
+   "quals": [
+    "10th Pass",
+    "12th Pass",
+    "Diploma"
+   ],
+   "age_min": 18,
+   "age_max": 35,
    "last_date": "2027-01-08",
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/raichur-district-court-recruitment-2026-apply-online-for-7-peon-typist-stenographer-posts-3089448",
-   "notification": "https://www.freejobalert.com/articles/raichur-district-court-recruitment-2026-apply-online-for-7-peon-typist-stenographer-posts-3089448",
-   "detail": false
+   "notification": "https://cdnbbsr.s3waas.gov.in/s3ec0103bfc1d4783966c69cc6aef8247e/uploads/2026/12/2026121078.pdf",
+   "detail": true
   },
   {
    "id": "b761bd658437",
@@ -26807,13 +26897,13 @@
    "area": [],
    "quals": [],
    "age_min": null,
-   "age_max": null,
-   "last_date": null,
+   "age_max": 35,
+   "last_date": "2026-12-28",
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/nit-kurukshetra-junior-research-fellow-recruitment-2026-apply-online-3089446",
-   "notification": "https://www.freejobalert.com/articles/nit-kurukshetra-junior-research-fellow-recruitment-2026-apply-online-3089446",
-   "detail": false
+   "notification": "https://nitkkr.ac.in/wp-content/uploads/2026/12/Advt.-41.2026.pdf",
+   "detail": true
   },
   {
    "id": "f4042e0b0c22",
@@ -26823,15 +26913,18 @@
    "state": "",
    "district": "",
    "area": [],
-   "quals": [],
+   "quals": [
+    "Graduate",
+    "Post Graduate"
+   ],
    "age_min": null,
    "age_max": null,
-   "last_date": null,
+   "last_date": "2026-12-21",
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/dr-pdkv-recruitment-2026-apply-offline-for-8-assistant-professor-physical-education-instructor-posts-3089444",
-   "notification": "https://www.freejobalert.com/articles/dr-pdkv-recruitment-2026-apply-offline-for-8-assistant-professor-physical-education-instructor-posts-3089444",
-   "detail": false
+   "notification": "https://www.pdkv.ac.in/Recruitment/bfcoa_advt_921_101226.pdf",
+   "detail": true
   },
   {
    "id": "b5479a0aac49",
@@ -26844,12 +26937,12 @@
    "quals": [],
    "age_min": null,
    "age_max": null,
-   "last_date": null,
+   "last_date": "2027-01-10",
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/keltron-senior-engineer-electronics-recruitment-2026-3089442",
-   "notification": "https://www.freejobalert.com/articles/keltron-senior-engineer-electronics-recruitment-2026-3089442",
-   "detail": false
+   "notification": "https://kpesrb.kerala.gov.in/wp-content/uploads/2026/11/045-2026-Senior-Engineer-Electronics-Kerala-State-Electronics-Development-Corporation-Limited.pdf",
+   "detail": true
   },
   {
    "id": "ed5f7da011fb",
@@ -26859,15 +26952,18 @@
    "state": "",
    "district": "",
    "area": [],
-   "quals": [],
+   "quals": [
+    "Diploma",
+    "B.Tech / BE"
+   ],
    "age_min": null,
-   "age_max": null,
-   "last_date": null,
+   "age_max": 35,
+   "last_date": "2027-01-22",
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/chpa-executive-engineer-elec-class-i-recruitment-2026-3089440",
-   "notification": "https://www.freejobalert.com/articles/chpa-executive-engineer-elec-class-i-recruitment-2026-3089440",
-   "detail": false
+   "notification": "https://onlinevacancy.shipmin.nic.in/home/dwnld_advt/685",
+   "detail": true
   },
   {
    "id": "806669cddfc4",
@@ -26880,12 +26976,12 @@
    "quals": [],
    "age_min": null,
    "age_max": null,
-   "last_date": null,
+   "last_date": "2026-12-28",
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/gandhigram-rural-institute-recruitment-2026-teaching-assistant-3089437",
-   "notification": "https://www.freejobalert.com/articles/gandhigram-rural-institute-recruitment-2026-teaching-assistant-3089437",
-   "detail": false
+   "notification": "https://doc.ruraluniv.ac.in/careers/view/672",
+   "detail": true
   },
   {
    "id": "41e738740390",
@@ -26902,8 +26998,8 @@
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/hans-raj-college-assistant-professor-shortlisted-candidates-list-2026-3089438",
-   "notification": "https://www.freejobalert.com/articles/hans-raj-college-assistant-professor-shortlisted-candidates-list-2026-3089438",
-   "detail": false
+   "notification": "https://hansrajcollege.ac.in/hCPanel/uploads/focus/List%20of%20Shortlisted%20Candidates%20-%2009.12.2026_repaired_compressed_repaired_20261210082412.pdf",
+   "detail": true
   },
   {
    "id": "4ae780370e46",
@@ -26916,12 +27012,12 @@
    "quals": [],
    "age_min": null,
    "age_max": null,
-   "last_date": null,
+   "last_date": "2026-12-21",
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/zila-panchayat-raigarh-accountant-computer-programmer-eligible-list-2026-3089435",
-   "notification": "https://www.freejobalert.com/articles/zila-panchayat-raigarh-accountant-computer-programmer-eligible-list-2026-3089435",
-   "detail": false
+   "notification": "https://cdn.s3waas.gov.in/s351d92be1c60d1db1d2e5e7a07da55b26/uploads/2026/12/17968805624343.pdf",
+   "detail": true
   },
   {
    "id": "f3e8bd7082d2",
@@ -26936,12 +27032,12 @@
    ],
    "age_min": null,
    "age_max": null,
-   "last_date": null,
+   "last_date": "2026-12-18",
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/dr-pdkv-recruitment-2026-clock-hour-basis-teacher-and-teacher-3089434",
-   "notification": "https://www.freejobalert.com/articles/dr-pdkv-recruitment-2026-clock-hour-basis-teacher-and-teacher-3089434",
-   "detail": false
+   "notification": "https://www.pdkv.ac.in/Recruitment/vngcabt_advt_1044_091226.pdf",
+   "detail": true
   },
   {
    "id": "25d6ff6343e2",
@@ -26956,12 +27052,12 @@
    ],
    "age_min": null,
    "age_max": null,
-   "last_date": null,
+   "last_date": "2026-12-24",
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/kerala-psc-various-post-result-2026-3089432",
-   "notification": "https://www.freejobalert.com/articles/kerala-psc-various-post-result-2026-3089432",
-   "detail": false
+   "notification": "http://www.keralapsc.gov.in/sites/default/files/2026-12/621_2024_05_2.pdf",
+   "detail": true
   },
   {
    "id": "8295b255ef26",
@@ -26978,8 +27074,8 @@
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/rrc-wr-level-1-dv-date-2026-3089431",
-   "notification": "https://www.freejobalert.com/articles/rrc-wr-level-1-dv-date-2026-3089431",
-   "detail": false
+   "notification": "https://www.rrc-wr.com/rrwc/Files/3c6f58e2-1583-4f07-8afd-a2b084051e6f.pdf",
+   "detail": true
   },
   {
    "id": "8578b688fa8c",
@@ -26989,15 +27085,17 @@
    "state": "Jammu & Kashmir",
    "district": "Pulwama",
    "area": [],
-   "quals": [],
+   "quals": [
+    "8th Pass"
+   ],
    "age_min": null,
    "age_max": null,
    "last_date": null,
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/pulwama-kgbv-candidate-list-assistant-accountant-head-cook-assistant-cook-2026-3089430",
-   "notification": "https://www.freejobalert.com/articles/pulwama-kgbv-candidate-list-assistant-accountant-head-cook-assistant-cook-2026-3089430",
-   "detail": false
+   "notification": "https://cdn.s3waas.gov.in/s3c75b6f114c23a4d7ea11331e7c00e73c/uploads/2026/12/17968889906973.pdf",
+   "detail": true
   },
   {
    "id": "7d89c57b365c",
@@ -27014,8 +27112,8 @@
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/mayiladuthurai-district-sanitary-worker-recruitment-2026-3089429",
-   "notification": "https://www.freejobalert.com/articles/mayiladuthurai-district-sanitary-worker-recruitment-2026-3089429",
-   "detail": false
+   "notification": "https://cdn.s3waas.gov.in/s33871bd64012152bfb53fdf04b401193f/uploads/2026/12/17968943878994.pdf",
+   "detail": true
   },
   {
    "id": "08f76af45e06",
@@ -27032,8 +27130,8 @@
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/iiit-bhagalpur-assistant-registrar-exam-date-2026-3089427",
-   "notification": "https://www.freejobalert.com/articles/iiit-bhagalpur-assistant-registrar-exam-date-2026-3089427",
-   "detail": false
+   "notification": "https://www.iiitbh.ac.in/Instruction%20to%20candidate%20for%20CBT%20Examination.pdf",
+   "detail": true
   },
   {
    "id": "eebb307d519d",
@@ -27043,15 +27141,17 @@
    "state": "Kerala",
    "district": "",
    "area": [],
-   "quals": [],
+   "quals": [
+    "Diploma"
+   ],
    "age_min": null,
-   "age_max": null,
+   "age_max": 40,
    "last_date": "2027-01-10",
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/kpesrb-deputy-engineer-mechanical-recruitment-2026-3089426",
-   "notification": "https://www.freejobalert.com/articles/kpesrb-deputy-engineer-mechanical-recruitment-2026-3089426",
-   "detail": false
+   "notification": "https://kpesrb.kerala.gov.in/wp-content/uploads/2026/11/044-2026-Deputy-Engineer-Mechanical-Kerala-State-Electronics-Development-Corporation-Limited.pdf",
+   "detail": true
   },
   {
    "id": "ddc560338215",
@@ -27068,8 +27168,8 @@
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/vssut-non-teaching-exam-date-2026-3089424",
-   "notification": "https://www.freejobalert.com/articles/vssut-non-teaching-exam-date-2026-3089424",
-   "detail": false
+   "notification": "https://www.vssut.ac.in/images/documents/doc_1796824594.pdf",
+   "detail": true
   },
   {
    "id": "8cdb922d7298",
@@ -27086,8 +27186,8 @@
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/gurugram-university-assistant-professor-admit-card-2026-3089423",
-   "notification": "https://www.freejobalert.com/articles/gurugram-university-assistant-professor-admit-card-2026-3089423",
-   "detail": false
+   "notification": "https://gurugramuniversity.ac.in/Notice/NOTICE%20to%20download%20of%20Written%20Test%20Admit%20Card%20for%20All%20candidates%20who%20have%20applied%20for%20the%20post%20of%20Assistant%20Professor%20in%20Various%20Disciplines%20(Advt.%20No.%20T1-122025)%20%20,%20Gurugram%20University..pdf",
+   "detail": true
   },
   {
    "id": "f464540cc6b5",
@@ -27100,12 +27200,12 @@
    "quals": [],
    "age_min": null,
    "age_max": null,
-   "last_date": null,
+   "last_date": "2026-12-11",
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/neigrihms-faculty-interview-schedule-2026-3089422",
-   "notification": "https://www.freejobalert.com/articles/neigrihms-faculty-interview-schedule-2026-3089422",
-   "detail": false
+   "notification": "https://neigrihms.gov.in/Latest%20News/estt-2/2026/Important%20Notice%20for%20Faculty%20interviews.pdf",
+   "detail": true
   },
   {
    "id": "5db1b41574bd",
@@ -27122,8 +27222,8 @@
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/dcpo-salem-assistant-cum-data-entry-operator-recruitment-2026-apply-offline-3089421",
-   "notification": "https://www.freejobalert.com/articles/dcpo-salem-assistant-cum-data-entry-operator-recruitment-2026-apply-offline-3089421",
-   "detail": false
+   "notification": "https://cdn.s3waas.gov.in/s3c81e728d9d4c2f636f067f89cc14862c/uploads/2026/12/17968916432105.pdf",
+   "detail": true
   },
   {
    "id": "988b286f63b3",
@@ -27140,8 +27240,8 @@
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/vssut-non-teaching-exam-date-2026-postponed-3089418",
-   "notification": "https://www.freejobalert.com/articles/vssut-non-teaching-exam-date-2026-postponed-3089418",
-   "detail": false
+   "notification": "https://www.vssut.ac.in/images/documents/doc_1796889041.pdf",
+   "detail": true
   },
   {
    "id": "a1c85f37f059",
@@ -27158,8 +27258,8 @@
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/iocl-haldia-refinery-apprentice-3rd-trade-apprentice-dv-list-2026-3089415",
-   "notification": "https://www.freejobalert.com/articles/iocl-haldia-refinery-apprentice-3rd-trade-apprentice-dv-list-2026-3089415",
-   "detail": false
+   "notification": "https://iocl.com/admin/img/Apprenticeships/Files/ac291faf8bc14f46bc27bd0769c324b2.pdf",
+   "detail": true
   },
   {
    "id": "8c87e6e41f0b",
@@ -27172,12 +27272,12 @@
    "quals": [],
    "age_min": null,
    "age_max": null,
-   "last_date": null,
+   "last_date": "2026-12-23",
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/punjab-haryana-hc-chowkidar-interview-admit-card-2026-3089414",
-   "notification": "https://www.freejobalert.com/articles/punjab-haryana-hc-chowkidar-interview-admit-card-2026-3089414",
-   "detail": false
+   "notification": "https://highcourtchd.gov.in/sub_pages/left_menu/recruitments/staff/notices/inter_notc_08122026_66f17.pdf",
+   "detail": true
   },
   {
    "id": "589ecbf4cfee",
@@ -27189,13 +27289,13 @@
    "area": [],
    "quals": [],
    "age_min": null,
-   "age_max": null,
-   "last_date": null,
+   "age_max": 40,
+   "last_date": "2026-12-25",
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/kau-recruitment-2026-walkin-for-13-project-associate-skilled-assistant-posts-3089413",
-   "notification": "https://www.freejobalert.com/articles/kau-recruitment-2026-walkin-for-13-project-associate-skilled-assistant-posts-3089413",
-   "detail": false
+   "notification": "https://www.kau.in/sites/default/files/announcements/b.1834.2026_0001_0001.pdf",
+   "detail": true
   },
   {
    "id": "1164143b04a4",
@@ -27205,15 +27305,18 @@
    "state": "",
    "district": "",
    "area": [],
-   "quals": [],
+   "quals": [
+    "Graduate",
+    "Post Graduate"
+   ],
    "age_min": null,
    "age_max": null,
-   "last_date": null,
+   "last_date": "2026-12-28",
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/aiims-gorakhpur-recruitment-2026-apply-online-for-3-project-research-scientist-project-technical-support-posts-3089411",
-   "notification": "https://www.freejobalert.com/articles/aiims-gorakhpur-recruitment-2026-apply-online-for-3-project-research-scientist-project-technical-support-posts-3089411",
-   "detail": false
+   "notification": "https://aiimsgorakhpur.edu.in/wp-content/uploads/2026/12/icmr-complete-recruitment-paper.docx",
+   "detail": true
   },
   {
    "id": "a99d2c40c011",
@@ -27226,12 +27329,12 @@
    "quals": [],
    "age_min": null,
    "age_max": null,
-   "last_date": null,
+   "last_date": "2027-01-11",
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/aiims-nagpur-research-assistant-research-nurse-recruitment-2026-3089409",
-   "notification": "https://www.freejobalert.com/articles/aiims-nagpur-research-assistant-research-nurse-recruitment-2026-3089409",
-   "detail": false
+   "notification": "https://aiimsnagpur.edu.in/upload/recruitment/Advt_RA_Research_Nurse_POICE_2024_OBGY_04122026.pdf",
+   "detail": true
   },
   {
    "id": "269425a4529d",
@@ -27244,12 +27347,12 @@
    "quals": [],
    "age_min": null,
    "age_max": null,
-   "last_date": null,
+   "last_date": "2026-12-22",
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/ccm-anna-university-recruitment-2026-project-associate-3089406",
-   "notification": "https://www.freejobalert.com/articles/ccm-anna-university-recruitment-2026-project-associate-3089406",
-   "detail": false
+   "notification": "https://www.annauniv.edu/pdf/Project%20Tech%20&amp;%20Assoc%20Advertisement%20TANII%20Project.pdf",
+   "detail": true
   },
   {
    "id": "fe18a434ee01",
@@ -27259,15 +27362,17 @@
    "state": "Kerala",
    "district": "",
    "area": [],
-   "quals": [],
+   "quals": [
+    "B.Tech / BE"
+   ],
    "age_min": null,
-   "age_max": null,
-   "last_date": null,
+   "age_max": 45,
+   "last_date": "2027-01-10",
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/kpesrb-assistant-manager-defence-electronics-recruitment-2026-3089403",
-   "notification": "https://www.freejobalert.com/articles/kpesrb-assistant-manager-defence-electronics-recruitment-2026-3089403",
-   "detail": false
+   "notification": "https://kpesrb.kerala.gov.in/wp-content/uploads/2026/11/043-2026-Assistant-Manager-Defence-Electronics-Kerala-State-Electronics-Development-Corporation-Limited.pdf",
+   "detail": true
   },
   {
    "id": "a20c06396275",
@@ -27286,8 +27391,8 @@
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/aiims-delhi-engineering-manager-recruitment-2026-apply-online-3089401",
-   "notification": "https://www.freejobalert.com/articles/aiims-delhi-engineering-manager-recruitment-2026-apply-online-3089401",
-   "detail": false
+   "notification": "https://www.aiims.edu/images/pdf/recruitment/advertisement/irch-EM-10-12-26.pdf",
+   "detail": true
   },
   {
    "id": "7cacc3b8e47b",
@@ -27300,12 +27405,12 @@
    "quals": [],
    "age_min": null,
    "age_max": null,
-   "last_date": null,
+   "last_date": "2026-12-11",
    "posted": "2026-12-10",
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/nfl-management-trainee-answer-key-2026-3089395",
    "notification": "https://www.freejobalert.com/articles/nfl-management-trainee-answer-key-2026-3089395",
-   "detail": false
+   "detail": true
   },
   {
    "id": "a6b547238021",
@@ -27323,7 +27428,7 @@
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/rssb-ldc-typing-test-admit-card-2026-3089394",
    "notification": "https://www.freejobalert.com/articles/rssb-ldc-typing-test-admit-card-2026-3089394",
-   "detail": false
+   "detail": true
   },
   {
    "id": "6e0ee6ef2670",
@@ -27340,8 +27445,8 @@
    "posted": "2026-12-10",
    "source": "RojgarResult",
    "link": "https://rojgarresult.com/kerala-high-court-assistant-2026/",
-   "notification": "https://rojgarresult.com/kerala-high-court-assistant-2026/",
-   "detail": false
+   "notification": "https://rojgarresult.com/",
+   "detail": true
   },
   {
    "id": "9218bd0b0fe4",
@@ -27358,8 +27463,8 @@
    "posted": "2026-12-10",
    "source": "RojgarResult",
    "link": "https://rojgarresult.com/dsssb-junior-engineer-mts-2026/",
-   "notification": "https://rojgarresult.com/dsssb-junior-engineer-mts-2026/",
-   "detail": false
+   "notification": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advt_06_2026_j_e_electrical_mts.pdf",
+   "detail": true
   },
   {
    "id": "595df8aef802",
@@ -27379,8 +27484,8 @@
    "posted": "2026-12-10",
    "source": "RojgarResult",
    "link": "https://rojgarresult.com/bihar-deled-2027/",
-   "notification": "https://rojgarresult.com/bihar-deled-2027/",
-   "detail": false
+   "notification": "https://deledregistration.cbrt.co.in./DElEd%202027%20Advt%20English.pdf",
+   "detail": true
   },
   {
    "id": "a6f08fd9e80c",
@@ -27397,8 +27502,8 @@
    "posted": "2026-12-10",
    "source": "RojgarResult",
    "link": "https://rojgarresult.com/afcat-01-2027/",
-   "notification": "https://rojgarresult.com/afcat-01-2027/",
-   "detail": false
+   "notification": "https://afcat.edcil.co.in/assets/images/news/Notification%20for%20AFCAT%2001%20of%202027.pdf",
+   "detail": true
   },
   {
    "id": "38539a56b976",
@@ -27414,8 +27519,9 @@
    "posted": "2026-12-09",
    "source": "RojgarResult",
    "link": "https://rojgarresult.com/upbocw-computer-operator-dec-2026/",
-   "notification": "https://rojgarresult.com/upbocw-computer-operator-dec-2026/",
-   "detail": false
+   "notification": "https://doc.sarkariresults.org.in/UPBOCW_ComputerOperator_09122026.pdf",
+   "detail": true,
+   "area": []
   },
   {
    "id": "f3db306253c0",
@@ -27431,8 +27537,9 @@
    "posted": "2026-12-09",
    "source": "RojgarResult",
    "link": "https://rojgarresult.com/manit-bhopal-non-teaching-2026/",
-   "notification": "https://rojgarresult.com/manit-bhopal-non-teaching-2026/",
-   "detail": false
+   "notification": "https://www.manit.ac.in/sites/default/files/documents/Advertisment_for_the_post_of_various_Group_B_and_Group_C_nonteaching_positions.pdf",
+   "detail": true,
+   "area": []
   },
   {
    "id": "213d50e2c6b9",
@@ -27448,8 +27555,9 @@
    "posted": "2026-12-09",
    "source": "RojgarResult",
    "link": "https://rojgarresult.com/sbi-sco-2026-2/",
-   "notification": "https://rojgarresult.com/sbi-sco-2026-2/",
-   "detail": false
+   "notification": "https://rojgarresult.com/",
+   "detail": true,
+   "area": []
   },
   {
    "id": "636144272e9b",
@@ -27465,8 +27573,9 @@
    "posted": "2026-12-09",
    "source": "RojgarResult",
    "link": "https://rojgarresult.com/up-ecce-educator-2026/",
-   "notification": "https://rojgarresult.com/up-ecce-educator-2026/",
-   "detail": false
+   "notification": "https://doc.sarkariresults.org.in/ECCE_Educator_Ghazipur.pdf",
+   "detail": true,
+   "area": []
   },
   {
    "id": "179800d512f5",
@@ -27483,7 +27592,7 @@
    "source": "SarkariNaukriBlog",
    "link": "https://www.sarkarinaukriblog.com/2026/12/national-seeds-corporation-job-vacancy.html",
    "notification": "https://www.sarkarinaukriblog.com/2026/12/national-seeds-corporation-job-vacancy.html",
-   "detail": false
+   "detail": true
   },
   {
    "id": "5b086d8e93d1",
@@ -27492,7 +27601,12 @@
    "level": "Central",
    "state": "",
    "district": "",
-   "quals": [],
+   "quals": [
+    "Diploma",
+    "Graduate",
+    "Post Graduate",
+    "B.Tech / BE"
+   ],
    "age_min": 23,
    "age_max": 33,
    "last_date": null,
@@ -27500,7 +27614,8 @@
    "source": "SarkariNaukriBlog",
    "link": "https://www.sarkarinaukriblog.com/2026/02/bob-various-jobs-vacancy-recruitment.html",
    "notification": "https://www.sarkarinaukriblog.com/2026/02/bob-various-jobs-vacancy-recruitment.html",
-   "detail": false
+   "detail": true,
+   "area": []
   },
   {
    "id": "bde0437c902f",
@@ -27517,7 +27632,7 @@
    "source": "SarkariNaukriBlog",
    "link": "https://www.sarkarinaukriblog.com/2026/02/rbi-officer-manager-vacancy-recruitment.html",
    "notification": "https://www.sarkarinaukriblog.com/2026/02/rbi-officer-manager-vacancy-recruitment.html",
-   "detail": false
+   "detail": true
   },
   {
    "id": "8d916b0a9342",
@@ -27534,7 +27649,7 @@
    "source": "SarkariNaukriBlog",
    "link": "https://www.sarkarinaukriblog.com/2026/12/upsc-combined-defence-services.html",
    "notification": "https://www.sarkarinaukriblog.com/2026/12/upsc-combined-defence-services.html",
-   "detail": false
+   "detail": true
   },
   {
    "id": "749dd313f2f9",
@@ -27551,7 +27666,7 @@
    "source": "SarkariNaukriBlog",
    "link": "https://www.sarkarinaukriblog.com/2026/12/upsc-nda-and-naval-academy-recruitment.html",
    "notification": "https://www.sarkarinaukriblog.com/2026/12/upsc-nda-and-naval-academy-recruitment.html",
-   "detail": false
+   "detail": true
   },
   {
    "id": "1c2244e39aa0",
@@ -27560,7 +27675,11 @@
    "level": "Central",
    "state": "Maharashtra",
    "district": "",
-   "quals": [],
+   "quals": [
+    "Graduate",
+    "Post Graduate",
+    "B.Tech / BE"
+   ],
    "age_min": 21,
    "age_max": 28,
    "last_date": "2026-12-10",
@@ -27568,7 +27687,8 @@
    "source": "SarkariNaukriBlog",
    "link": "https://www.sarkarinaukriblog.com/2026/01/stock-holding-corporation-job-vacancy.html",
    "notification": "https://www.sarkarinaukriblog.com/2026/01/stock-holding-corporation-job-vacancy.html",
-   "detail": false
+   "detail": true,
+   "area": []
   },
   {
    "id": "aa73423b6035",
@@ -27585,7 +27705,8 @@
    "source": "SarkariNaukriBlog",
    "link": "https://www.sarkarinaukriblog.com/2026/12/psb-specialist-officer-vacancy.html",
    "notification": "https://www.sarkarinaukriblog.com/2026/12/psb-specialist-officer-vacancy.html",
-   "detail": false
+   "detail": true,
+   "area": []
   },
   {
    "id": "3b41a999b3e3",
@@ -27602,7 +27723,7 @@
    "source": "SarkariNaukriBlog",
    "link": "https://www.sarkarinaukriblog.com/2026/04/sbi-specialist-officer-vacancy.html",
    "notification": "https://www.sarkarinaukriblog.com/2026/04/sbi-specialist-officer-vacancy.html",
-   "detail": false
+   "detail": true
   },
   {
    "id": "ff2ac297c145",
@@ -27621,7 +27742,7 @@
    "source": "SarkariNaukriBlog",
    "link": "https://www.sarkarinaukriblog.com/2026/05/ntpc-various-job-vacancy-recruitment.html",
    "notification": "https://www.sarkarinaukriblog.com/2026/05/ntpc-various-job-vacancy-recruitment.html",
-   "detail": false
+   "detail": true
   },
   {
    "id": "d8d68d385644",
@@ -27641,7 +27762,8 @@
    "source": "SarkariNaukriBlog",
    "link": "https://www.sarkarinaukriblog.com/2026/11/sidbi-officer-manager-vacancy.html",
    "notification": "https://www.sarkarinaukriblog.com/2026/11/sidbi-officer-manager-vacancy.html",
-   "detail": false
+   "detail": true,
+   "area": []
   },
   {
    "id": "fff3041a733a",
@@ -27658,7 +27780,7 @@
    "source": "SarkariNaukriBlog",
    "link": "https://www.sarkarinaukriblog.com/2026/02/exim-bank-job-vacancy-recruitment-2026.html",
    "notification": "https://www.sarkarinaukriblog.com/2026/02/exim-bank-job-vacancy-recruitment-2026.html",
-   "detail": false
+   "detail": true
   },
   {
    "id": "05700e8569c2",
@@ -27678,7 +27800,8 @@
    "source": "SarkariNaukriBlog",
    "link": "https://www.sarkarinaukriblog.com/2026/11/nlc-india-executive-trainee-recruitment.html",
    "notification": "https://www.sarkarinaukriblog.com/2026/11/nlc-india-executive-trainee-recruitment.html",
-   "detail": false
+   "detail": true,
+   "area": []
   },
   {
    "id": "3bc44f1ea785",
@@ -27698,7 +27821,8 @@
    "source": "SarkariNaukriBlog",
    "link": "https://www.sarkarinaukriblog.com/2026/11/power-grid-engineer-trainee-recruitment.html",
    "notification": "https://www.sarkarinaukriblog.com/2026/11/power-grid-engineer-trainee-recruitment.html",
-   "detail": false
+   "detail": true,
+   "area": []
   },
   {
    "id": "f708e7e45a6c",
@@ -27715,7 +27839,8 @@
    "source": "SarkariNaukriBlog",
    "link": "https://www.sarkarinaukriblog.com/2026/11/indian-air-force-afcat-01-2027-officer.html",
    "notification": "https://www.sarkarinaukriblog.com/2026/11/indian-air-force-afcat-01-2027-officer.html",
-   "detail": false
+   "detail": true,
+   "area": []
   },
   {
    "id": "23a07d7a2a67",
@@ -27732,7 +27857,8 @@
    "source": "SarkariNaukriBlog",
    "link": "https://www.sarkarinaukriblog.com/2026/08/indian-railways-centralised-employment.html",
    "notification": "https://www.sarkarinaukriblog.com/2026/08/indian-railways-centralised-employment.html",
-   "detail": false
+   "detail": true,
+   "area": []
   },
   {
    "id": "636eb38e695c",
@@ -27752,7 +27878,8 @@
    "source": "SarkariNaukriBlog",
    "link": "https://www.sarkarinaukriblog.com/2026/10/indian-army-145-tgc-technical-graduate.html",
    "notification": "https://www.sarkarinaukriblog.com/2026/10/indian-army-145-tgc-technical-graduate.html",
-   "detail": false
+   "detail": true,
+   "area": []
   },
   {
    "id": "ae6d9ed88558",
@@ -27761,7 +27888,12 @@
    "level": "Central",
    "state": "",
    "district": "",
-   "quals": [],
+   "quals": [
+    "10th Pass",
+    "12th Pass",
+    "ITI",
+    "Diploma"
+   ],
    "age_min": null,
    "age_max": null,
    "last_date": null,
@@ -27769,7 +27901,8 @@
    "source": "SarkariNaukriBlog",
    "link": "https://www.sarkarinaukriblog.com/2026/10/coast-guard-navik-yantrik-enrolled.html",
    "notification": "https://www.sarkarinaukriblog.com/2026/10/coast-guard-navik-yantrik-enrolled.html",
-   "detail": false
+   "detail": true,
+   "area": []
   },
   {
    "id": "8487f401e0d5",
@@ -27786,7 +27919,7 @@
    "source": "SarkariNaukriBlog",
    "link": "https://www.sarkarinaukriblog.com/2026/10/nicl-administrative-officer-vacancy.html",
    "notification": "https://www.sarkarinaukriblog.com/2026/10/nicl-administrative-officer-vacancy.html",
-   "detail": false
+   "detail": true
   },
   {
    "id": "29b706ce5d38",
@@ -27803,7 +27936,7 @@
    "source": "SarkariNaukriBlog",
    "link": "https://www.sarkarinaukriblog.com/2026/05/nabard-specialist-on-contract-vacancy.html",
    "notification": "https://www.sarkarinaukriblog.com/2026/05/nabard-specialist-on-contract-vacancy.html",
-   "detail": false
+   "detail": true
   },
   {
    "id": "9bcf4fe414c0",
@@ -27821,7 +27954,7 @@
    "source": "SarkariNaukriBlog",
    "link": "https://www.sarkarinaukriblog.com/2026/10/csir-ampri-job-vacancy-recruitment-2026.html",
    "notification": "https://www.sarkarinaukriblog.com/2026/10/csir-ampri-job-vacancy-recruitment-2026.html",
-   "detail": false
+   "detail": true
   },
   {
    "id": "f2aa79c6ceed",
@@ -27840,8 +27973,8 @@
    "posted": "2026-09-17",
    "source": "SarkariNaukriBlog",
    "link": "https://www.sarkarinaukriblog.com/2026/09/upsc-engineering-services-examination.html",
-   "notification": "https://www.sarkarinaukriblog.com/2026/09/upsc-engineering-services-examination.html",
-   "detail": false
+   "notification": "https://www.upsc.gov.in/sites/default/files/Notif-ESEP-2027-Engl-160926.pdf",
+   "detail": true
   },
   {
    "id": "98496276f984",
@@ -27851,7 +27984,10 @@
    "state": "",
    "district": "",
    "area": [],
-   "quals": [],
+   "quals": [
+    "Graduate",
+    "Post Graduate"
+   ],
    "age_min": 21,
    "age_max": 30,
    "last_date": null,
@@ -27859,7 +27995,7 @@
    "source": "SarkariNaukriBlog",
    "link": "https://www.sarkarinaukriblog.com/2026/09/uiic-administrative-hindi-officer.html",
    "notification": "https://www.sarkarinaukriblog.com/2026/09/uiic-administrative-hindi-officer.html",
-   "detail": false
+   "detail": true
   },
   {
    "id": "bc85faad20e2",
@@ -27877,7 +28013,7 @@
    "source": "SarkariNaukriBlog",
    "link": "https://www.sarkarinaukriblog.com/2026/09/ibps-15-xv-crp-rrb-officer-office.html",
    "notification": "https://www.sarkarinaukriblog.com/2026/09/ibps-15-xv-crp-rrb-officer-office.html",
-   "detail": false
+   "detail": true
   },
   {
    "id": "7c5c6ae0fda8",
@@ -27895,7 +28031,7 @@
    "source": "SarkariNaukriBlog",
    "link": "https://www.sarkarinaukriblog.com/2026/09/ntpc-sail-job-vacancy-recruitment-2026.html",
    "notification": "https://www.sarkarinaukriblog.com/2026/09/ntpc-sail-job-vacancy-recruitment-2026.html",
-   "detail": false
+   "detail": true
   },
   {
    "id": "b3435f2d934d",
@@ -27913,7 +28049,7 @@
    "source": "SarkariNaukriBlog",
    "link": "https://www.sarkarinaukriblog.com/2026/09/nic-scientific-technical-assistant.html",
    "notification": "https://www.sarkarinaukriblog.com/2026/09/nic-scientific-technical-assistant.html",
-   "detail": false
+   "detail": true
   },
   {
    "id": "5fb242110e68",
@@ -27930,8 +28066,8 @@
    "posted": "2026-09-03",
    "source": "SarkariNaukriBlog",
    "link": "https://www.sarkarinaukriblog.com/2026/09/upsc-geo-scientist-recruitment.html",
-   "notification": "https://www.sarkarinaukriblog.com/2026/09/upsc-geo-scientist-recruitment.html",
-   "detail": false
+   "notification": "https://www.upsc.gov.in/sites/default/files/Notif-CGSPE-2027-Engl-020926.pdf",
+   "detail": true
   },
   {
    "id": "76be83c1edb5",
@@ -27951,7 +28087,7 @@
    "source": "SarkariNaukriBlog",
    "link": "https://www.sarkarinaukriblog.com/2026/09/ssc-junior-engineer-recruitment.html",
    "notification": "https://www.sarkarinaukriblog.com/2026/09/ssc-junior-engineer-recruitment.html",
-   "detail": false
+   "detail": true
   },
   {
    "id": "5ed2395ba778",
@@ -27961,15 +28097,19 @@
    "state": "Delhi",
    "district": "",
    "area": [],
-   "quals": [],
+   "quals": [
+    "Diploma",
+    "Graduate",
+    "Law"
+   ],
    "age_min": null,
    "age_max": null,
    "last_date": null,
    "posted": "2026-08-28",
    "source": "SarkariNaukriBlog",
    "link": "https://www.sarkarinaukriblog.com/2026/08/upsc-epfo-fund-commissioner-recruitment.html",
-   "notification": "https://www.sarkarinaukriblog.com/2026/08/upsc-epfo-fund-commissioner-recruitment.html",
-   "detail": false
+   "notification": "https://www.upsc.gov.in/sites/default/files/AdvtNo-52-2026-Special-Engl-210826.pdf",
+   "detail": true
   },
   {
    "id": "e64ea4e0d92c",
@@ -27991,7 +28131,7 @@
    "source": "SarkariNaukriBlog",
    "link": "https://www.sarkarinaukriblog.com/2026/08/engineers-india-experienced.html",
    "notification": "https://www.sarkarinaukriblog.com/2026/08/engineers-india-experienced.html",
-   "detail": false
+   "detail": true
   }
  ]
 }
