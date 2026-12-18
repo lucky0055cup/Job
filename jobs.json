@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T23:30:02+00:00",
+ "updated": "2026-12-18T02:40:45+00:00",
  "sources": [
   {
    "source": "FreeJobAlert",
@@ -8,8 +8,8 @@
   },
   {
    "source": "SarkariResult",
-   "items": 10,
-   "error": null
+   "items": 0,
+   "error": "HTTP Error 403: Forbidden"
   },
   {
    "source": "RojgarResult",
@@ -48,8 +48,8 @@
   },
   {
    "source": "IBPS",
-   "items": 0,
-   "error": "<urlopen error [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1011)>"
+   "items": 9,
+   "error": null
   },
   {
    "source": "UCO Bank",
@@ -59,7 +59,7 @@
   {
    "source": "SBI Careers",
    "items": 0,
-   "error": null
+   "error": "HTTP Error 404: Not Found"
   },
   {
    "source": "KVS",
@@ -138,7 +138,7 @@
   },
   {
    "source": "Hooghly District",
-   "items": 11,
+   "items": 9,
    "error": null
   },
   {
@@ -163,8 +163,8 @@
   },
   {
    "source": "Jobs in Kolkata",
-   "items": 0,
-   "error": "<urlopen error [Errno 101] Network is unreachable>"
+   "items": 49,
+   "error": null
   },
   {
    "source": "FreeJobAlert (home)",
@@ -178,6 +178,398 @@
   }
  ],
  "jobs": [
+  {
+   "id": "612883517d63",
+   "title": "Integrated Child Development Project Mainpat Anganwadi Sahayika Recruitment 2026 – Apply Online",
+   "sector": "Government",
+   "level": "District",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [
+    "8th Pass"
+   ],
+   "age_min": 18,
+   "age_max": 44,
+   "last_date": "2026-12-31",
+   "posted": "2026-12-18",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/integrated-child-development-project-mainpat-recruitment-2026-3091789",
+   "notification": "https://dprcg.gov.in/post/1797520931/%E0%A4%85%E0%A4%AE%E0%A5%8D%E0%A4%AC%E0%A4%BF%E0%A4%95%E0%A4%BE%E0%A4%AA%E0%A5%81%E0%A4%B0-%E0%A4%AE%E0%A5%88%E0%A4%A8%E0%A4%AA%E0%A4%BE%E0%A4%9F-%E0%A4%AE%E0%A5%87%E0%A4%82-%E0%A4%86%E0%A4%82%E0%A4%97%E0%A4%A8%E0%A4%AC%E0%A4%BE%E0%A5%9C%E0%A5%80-%E0%A4%B8%E0%A4%B9%E0%A4%BE%E0%A4%AF%E0%A4%BF%E0%A4%95%E0%A4%BE-%E0%A4%95%E0%A5%87-%E0%A4%B0%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%A4-%E0%A4%AA%E0%A4%A6-%E0%A4%AA%E0%A4%B0-%E0%A4%AD%E0%A4%B0%E0%A5%8D%E0%A4%A4%E0%A5%80-%E0%A4%95%E0%A5%87-%E0%A4%B2%E0%A4%BF%E0%A4%8F-%E0%A4%86%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%A8-%E0%A4%86%",
+   "detail": true
+  },
+  {
+   "id": "b73e8f9445c2",
+   "title": "NIT Jamshedpur Consultant Recruitment 2026 – Walkin",
+   "sector": "Private",
+   "level": "N/A",
+   "state": "Jharkhand",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": 62,
+   "last_date": "2027-01-12",
+   "posted": "2026-12-18",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/nit-jamshedpur-consultant-internal-auditor-recruitment-2026-3091787",
+   "notification": "https://nitjsr.ac.in/backend/uploads/recruitments/27819c77-edc1-4887-b001-243fa3d433be-Walk-in-Interview_for_the_post_of_Consultant__Internal_Auditor___on_Contract.pdf",
+   "detail": true
+  },
+  {
+   "id": "17ad2a1382a7",
+   "title": "NFDC Electrician – Electrical, Plumbing & Basic Civil Maintenance Recruitment 2026 – Apply Online",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [
+    "10th Pass"
+   ],
+   "age_min": null,
+   "age_max": 30,
+   "last_date": "2026-12-27",
+   "posted": "2026-12-18",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/nfdc-electrician-electrical-plumbing-basic-civil-recruitment-2026-3091785",
+   "notification": "https://nfdcindia.com/nfdcapi/apifile/1797513445817_8377291.pdf",
+   "detail": true
+  },
+  {
+   "id": "b3f1cef88978",
+   "title": "KEA Recruitment 2026 – Apply Online for 304 Agriculture Officer, Assistant Agriculture Officer Posts",
+   "sector": "Government",
+   "level": "State",
+   "state": "Karnataka",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": 18,
+   "age_max": 40,
+   "last_date": "2026-12-31",
+   "posted": "2026-12-18",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/kea-recruitment-2026-agriculture-officer-3091783",
+   "notification": "https://cetonline.karnataka.gov.in/keawebentry456/agrikk2026/KKNotificatioAOAAO17122026kannada.pdf",
+   "detail": true
+  },
+  {
+   "id": "190799842442",
+   "title": "CSJMU Project Associate I Recruitment 2026 – Walkin",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [
+    "Graduate",
+    "Post Graduate"
+   ],
+   "age_min": null,
+   "age_max": 28,
+   "last_date": "2026-12-29",
+   "posted": "2026-12-18",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/csjmu-project-associate-i-recruitment-2026-3091781",
+   "notification": "https://csjmu.ac.in/wp-content/uploads/docs/2026/12/DBT-Recruitment-Notice_CSJMU.pdf",
+   "detail": true
+  },
+  {
+   "id": "d69aa6c5dd1c",
+   "title": "ICAR-CIFRI Young Professional Recruitment 2026 – Apply Online",
+   "sector": "Government",
+   "level": "Central",
+   "state": "",
+   "district": "",
+   "area": [
+    "Kolkata"
+   ],
+   "quals": [],
+   "age_min": null,
+   "age_max": 45,
+   "last_date": "2026-12-29",
+   "posted": "2026-12-18",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/icar-cifri-recruitment-2026-young-professional-3091779",
+   "notification": "https://cifri.res.in/walkin/interview/2026/Dec/1_merged.pdf",
+   "detail": true
+  },
+  {
+   "id": "4c59e6f8b096",
+   "title": "New Delhi District Court Law Researcher Recruitment 2026 – Apply Offline",
+   "sector": "Government",
+   "level": "District",
+   "state": "Delhi",
+   "district": "",
+   "area": [],
+   "quals": [
+    "Law"
+   ],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2027-01-30",
+   "posted": "2026-12-18",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/new-delhi-district-court-law-researcher-recruitment-2026-3091777",
+   "notification": "https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2026/12/2026121792.pdf",
+   "detail": true
+  },
+  {
+   "id": "f54c9e5fdb13",
+   "title": "Raichur University Recruitment 2026 – Apply Offline for 76 Guest Lecturer Posts",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2026-12-31",
+   "posted": "2026-12-18",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/raichur-university-recruitment-2026-guest-lecturer-3091775",
+   "notification": "https://raichuruniversity.ac.in/wp-content/uploads/2026/12/Guest-Lecture-2026-27-2027-28.pdf",
+   "detail": true
+  },
+  {
+   "id": "ac4cf7ad7a9e",
+   "title": "ICAR-CIFRI Young Professional II (World Fish Collaborative Project) Recruitment 2026 – Apply Online",
+   "sector": "Government",
+   "level": "Central",
+   "state": "",
+   "district": "",
+   "area": [
+    "Kolkata"
+   ],
+   "quals": [
+    "Post Graduate"
+   ],
+   "age_min": 21,
+   "age_max": 45,
+   "last_date": "2026-12-31",
+   "posted": "2026-12-18",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/icar-cifri-young-professional-ii-yp-ii-recruitment-2026-3091773",
+   "notification": "https://cifri.res.in/walkin/interview/2026/Dec/Scan613.pdf",
+   "detail": true
+  },
+  {
+   "id": "7a3363c2ed50",
+   "title": "NAFCUB Recruitment 2026 – Apply Online for 2 Computer Operator and More Posts",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [
+    "Graduate"
+   ],
+   "age_min": null,
+   "age_max": 30,
+   "last_date": "2026-12-31",
+   "posted": "2026-12-18",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/nafcub-recruitment-2026-computer-operator-for-office-clerical-work-3091771",
+   "notification": "https://nafcub.org/uploads/latest_news/825237602_NAFCUB%20%20Vacancy%20Letter.pdf",
+   "detail": true
+  },
+  {
+   "id": "94e343c48f21",
+   "title": "CDPO Beerwah Recruitment 2026 – Apply Offline for 5 Sangini, Sahayika Posts",
+   "sector": "Government",
+   "level": "District",
+   "state": "Jammu & Kashmir",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": 18,
+   "age_max": 37,
+   "last_date": "2027-01-05",
+   "posted": "2026-12-18",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/cdpo-beerwah-recruitment-2026-anganwadi-worker-anganwadi-helper-3091769",
+   "notification": "https://www.jkicds.com/pdf/beerwahwh1512.pdf",
+   "detail": true
+  },
+  {
+   "id": "0a39ccf23e84",
+   "title": "District Urban Development Cell, Dakshina Kannada Recruitment 2026 – Apply Offline for 71 Poura Karmika Posts",
+   "sector": "Government",
+   "level": "District",
+   "state": "Karnataka",
+   "district": "Urban",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2027-01-15",
+   "posted": "2026-12-18",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/district-urban-development-cell-dakshina-kannada-recruitment-2026-3091767",
+   "notification": "http://ullalcity.mrc.gov.in/sites/ullalcity.mrc.gov.in/files/direct%20payment%20recruitment%20notification.pdf",
+   "detail": true
+  },
+  {
+   "id": "647f3d13df57",
+   "title": "HPRCA Recruitment 2026 – Apply Online for 14 Junior Coach Posts",
+   "sector": "Government",
+   "level": "State",
+   "state": "Himachal Pradesh",
+   "district": "",
+   "area": [],
+   "quals": [
+    "10th Pass",
+    "12th Pass",
+    "Diploma",
+    "Graduate"
+   ],
+   "age_min": 18,
+   "age_max": 45,
+   "last_date": "2027-01-18",
+   "posted": "2026-12-18",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/hprca-recruitment-2026-junior-coach-job-trainee-3091765",
+   "notification": "https://hprca.hp.gov.in/advertisements",
+   "detail": true
+  },
+  {
+   "id": "7c24c8edab46",
+   "title": "CDPO Khag Recruitment 2026 – Apply Offline for 2 Anganwadi Worker, Anganwadi Helper Posts",
+   "sector": "Government",
+   "level": "District",
+   "state": "Jammu & Kashmir",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": 18,
+   "age_max": 37,
+   "last_date": "2027-01-05",
+   "posted": "2026-12-18",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/cdpo-khag-recruitment-2026-anganwadi-worker-anganwadi-helper-3091763",
+   "notification": "https://www.jkicds.com/pdf/khagwh1512.pdf",
+   "detail": true
+  },
+  {
+   "id": "4cb91c185fe2",
+   "title": "Office of the Child Development Project Officer, Khanyar Recruitment 2026 – Apply Offline for 7 Anganwadi Worker and More Posts",
+   "sector": "Government",
+   "level": "District",
+   "state": "Jammu & Kashmir",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": 18,
+   "age_max": 37,
+   "last_date": "2026-12-28",
+   "posted": "2026-12-18",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/office-of-the-child-development-project-officer-recruitment-2026-3091761",
+   "notification": "https://www.jkicds.com/pdf/khan1012.pdf",
+   "detail": true
+  },
+  {
+   "id": "934ac00ca24f",
+   "title": "CDPO Batwara Recruitment 2026 – Apply Offline for 6 Anganwadi Worker, Anganwadi Helper Posts",
+   "sector": "Government",
+   "level": "District",
+   "state": "Jammu & Kashmir",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": 18,
+   "age_max": 37,
+   "last_date": "2026-12-28",
+   "posted": "2026-12-18",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/cdpo-batwara-recruitment-2026-anganwadi-worker-anganwadi-helper-3091759",
+   "notification": "https://www.jkicds.com/pdf/advbat1012.pdf",
+   "detail": true
+  },
+  {
+   "id": "0ea0194fa57d",
+   "title": "Child Development Project Officer, Poshan Project Khansahib Saginis Recruitment 2026 – Apply Offline",
+   "sector": "Government",
+   "level": "District",
+   "state": "Jammu & Kashmir",
+   "district": "",
+   "area": [],
+   "quals": [
+    "12th Pass",
+    "Graduate"
+   ],
+   "age_min": 18,
+   "age_max": 37,
+   "last_date": "2027-01-05",
+   "posted": "2026-12-18",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/child-development-project-officer-poshan-project-recruitment-2026-3091757",
+   "notification": "https://www.jkicds.com/pdf/Khansahibw1512.pdf",
+   "detail": true
+  },
+  {
+   "id": "57714d73c243",
+   "title": "UKMSSB Tutor Recruitment 2026 – Apply Online for 30 Posts",
+   "sector": "Government",
+   "level": "State",
+   "state": "Uttarakhand",
+   "district": "",
+   "area": [],
+   "quals": [
+    "Medical / Nursing"
+   ],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2027-01-12",
+   "posted": "2026-12-18",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/ukmssb-tutor-nursing-recruitment-2026-3091755",
+   "notification": "https://ukmssb.org/wp-content/uploads/2026/12/Tutor-Advertisment.pdf",
+   "detail": true
+  },
+  {
+   "id": "53841bf6bc78",
+   "title": "ABGH Senior Resident Recruitment 2026 – Walkin",
+   "sector": "Government",
+   "level": "State",
+   "state": "Delhi",
+   "district": "",
+   "area": [],
+   "quals": [
+    "Diploma",
+    "Medical / Nursing"
+   ],
+   "age_min": null,
+   "age_max": 45,
+   "last_date": "2026-12-29",
+   "posted": "2026-12-18",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/abgh-recruitment-2026-senior-resident-3091753",
+   "notification": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wabgh_12.pdf",
+   "detail": true
+  },
+  {
+   "id": "0fe78e412ca9",
+   "title": "SKIMS Liaison Officer (Regulatory Coordination and Project Liaison) Recruitment 2026 – Apply Offline",
+   "sector": "Government",
+   "level": "State",
+   "state": "Jammu & Kashmir",
+   "district": "",
+   "area": [],
+   "quals": [
+    "Graduate"
+   ],
+   "age_min": null,
+   "age_max": 40,
+   "last_date": "2026-12-26",
+   "posted": "2026-12-18",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/skims-liaison-officer-regulatory-coordination-recruitment-2026-3091751",
+   "notification": "http://skims.ac.in/images/Notices/2026/EOI_Liasion_Officer.pdf",
+   "detail": true
+  },
   {
    "id": "c29259847bf4",
    "title": "Manipur Jobs",
