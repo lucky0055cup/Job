@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T20:26:54+00:00",
+ "updated": "2026-12-18T23:51:23+00:00",
  "sources": [
   {
    "source": "FreeJobAlert",
@@ -5071,6 +5071,66 @@
    "source": "FreeJobAlert (home)",
    "link": "https://www.freejobalert.com/articles/kea-lecturer-recruitment-2026-3085148",
    "notification": "https://cetonline.karnataka.gov.in/keawebentry456/dsepuerpc2026/PU_RPC_NOTI_26112026kannada.pdf",
+   "detail": true
+  },
+  {
+   "id": "4691abbe3ad6",
+   "title": "ICAR-IARI Recruitment 2026 – Apply Online for 4 Young Professional II, Young Professional I Posts",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [
+    "Diploma"
+   ],
+   "age_min": 21,
+   "age_max": 45,
+   "last_date": "2027-01-06",
+   "posted": "2026-12-18",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/icar-iari-recruitment-2026-young-professional-ii-young-professional-i-3092175",
+   "notification": "https://iari.res.in/files/jobs/Kumar_durgesh_18122026.pdf",
+   "detail": true
+  },
+  {
+   "id": "5d84c5fbe6ba",
+   "title": "ICAR-IASRI Recruitment 2026 – Apply Online for 4 IT Professional, Young Professional Posts",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [
+    "Graduate",
+    "Post Graduate",
+    "B.Tech / BE"
+   ],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2027-01-02",
+   "posted": "2026-12-18",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/icar-iasri-recruitment-2026-young-professional-it-professional-3092173",
+   "notification": "https://iasri.res.in/API/Content/UploadContent/639332364796892572.pdf",
+   "detail": true
+  },
+  {
+   "id": "ec46d51c8e3c",
+   "title": "Sikkim Jobs",
+   "sector": "Government",
+   "level": "State",
+   "state": "Sikkim",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": null,
+   "posted": "2026-12-18",
+   "source": "India Government Jobs",
+   "link": "https://www.indgovtjobs.in/search/label/Sikkim%20Jobs",
+   "notification": "https://www.indgovtjobs.in/search/label/Sikkim%20Jobs",
    "detail": true
   },
   {
