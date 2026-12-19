@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T19:39:35+00:00",
+ "updated": "2026-12-19T22:53:24+00:00",
  "sources": [
   {
    "source": "FreeJobAlert",
@@ -48,8 +48,8 @@
   },
   {
    "source": "IBPS",
-   "items": 0,
-   "error": "<urlopen error [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1011)>"
+   "items": 8,
+   "error": null
   },
   {
    "source": "UCO Bank",
@@ -173,8 +173,8 @@
   },
   {
    "source": "India Government Jobs",
-   "items": 0,
-   "error": "HTTP Error 429: Too Many Requests"
+   "items": 120,
+   "error": null
   }
  ],
  "jobs": [
@@ -3053,6 +3053,44 @@
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/abvmu-recruitment-2026-professor-associate-professor-3092346",
    "notification": "https://abvmuup.edu.in/downloads/4292-Dt-19-12-2026.pdf",
+   "detail": true
+  },
+  {
+   "id": "4fafe63d1145",
+   "title": "Vikram Dev University Ombudsperson Recruitment 2026 – Apply Offline",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": 70,
+   "last_date": "2026-12-31",
+   "posted": "2026-12-19",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/vikram-dev-university-ombudsperson-recruitment-2026-3092356",
+   "notification": "https://vikramdevuniversity.ac.in/API//writable/uploads/20261219/1797674018_41be21929358c65d0f0c.pdf",
+   "detail": true
+  },
+  {
+   "id": "7c90ffdfda23",
+   "title": "LHMC Recruitment 2026 – Apply Offline for 183 Senior Resident Posts",
+   "sector": "Government",
+   "level": "State",
+   "state": "Delhi",
+   "district": "",
+   "area": [],
+   "quals": [
+    "Medical / Nursing"
+   ],
+   "age_min": null,
+   "age_max": 45,
+   "last_date": "2027-01-05",
+   "posted": "2026-12-19",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/lhmc-recruitment-2026-senior-resident-3092354",
+   "notification": "https://lhmc-hosp.gov.in/WriteReadData/l892s/519182966868181081226.pdf",
    "detail": true
   },
   {
