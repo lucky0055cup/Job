@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T15:45:26+00:00",
+ "updated": "2026-12-19T19:39:35+00:00",
  "sources": [
   {
    "source": "FreeJobAlert",
@@ -48,8 +48,8 @@
   },
   {
    "source": "IBPS",
-   "items": 8,
-   "error": null
+   "items": 0,
+   "error": "<urlopen error [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1011)>"
   },
   {
    "source": "UCO Bank",
@@ -59,7 +59,7 @@
   {
    "source": "SBI Careers",
    "items": 0,
-   "error": "<urlopen error [Errno 101] Network is unreachable>"
+   "error": "HTTP Error 404: Not Found"
   },
   {
    "source": "KVS",
@@ -168,7 +168,7 @@
   },
   {
    "source": "FreeJobAlert (home)",
-   "items": 104,
+   "items": 103,
    "error": null
   },
   {
@@ -2976,6 +2976,83 @@
    "source": "RojgarResult",
    "link": "https://rojgarresult.com/ecil-various-post-2026/",
    "notification": "https://www.ecil.co.in/jobs/Advt_13_2026.pdf",
+   "detail": true
+  },
+  {
+   "id": "69c05fa4ec2f",
+   "title": "GMC Office Assistant Recruitment 2026 – Apply Online for 15 Posts",
+   "sector": "Government",
+   "level": "District",
+   "state": "Assam",
+   "district": "",
+   "area": [],
+   "quals": [
+    "Diploma",
+    "Graduate"
+   ],
+   "age_min": 26,
+   "age_max": 37,
+   "last_date": "2027-01-11",
+   "posted": "2026-12-19",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/gmc-office-assistant-recruitment-2026-3092352",
+   "notification": "https://gmc.assam.gov.in/sites/default/files/public_utility/Adv%20for%20OA%20GMC.pdf",
+   "detail": true
+  },
+  {
+   "id": "252363863b92",
+   "title": "GMC Multi Purpose Assistant Recruitment 2026 – Apply Online for 12 Posts",
+   "sector": "Government",
+   "level": "District",
+   "state": "Assam",
+   "district": "",
+   "area": [],
+   "quals": [
+    "Graduate"
+   ],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2027-01-11",
+   "posted": "2026-12-19",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/gmc-multi-purpose-assistant-recruitment-2026-3092350",
+   "notification": "https://gmc.assam.gov.in/sites/default/files/public_utility/Advertizement%20for%20MPA.pdf",
+   "detail": true
+  },
+  {
+   "id": "b0d54395c3a1",
+   "title": "AIC STPINEXT Chief Operating Officer Recruitment 2026 – Apply Online",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": 45,
+   "last_date": "2027-01-10",
+   "posted": "2026-12-19",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/aic-stpinext-chief-operating-officer-coo-recruitment-2026-3092348",
+   "notification": "https://gandhinagar.stpi.in/sites/default/files/career-documents/notice201226.pdf",
+   "detail": true
+  },
+  {
+   "id": "94275592fe0d",
+   "title": "ABVMU Recruitment 2026 – Apply Online for 9 Professor, Associate Professor and More Posts",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2026-12-31",
+   "posted": "2026-12-19",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/abvmu-recruitment-2026-professor-associate-professor-3092346",
+   "notification": "https://abvmuup.edu.in/downloads/4292-Dt-19-12-2026.pdf",
    "detail": true
   },
   {
