@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T14:13:47+00:00",
+ "updated": "2026-12-20T18:45:02+00:00",
  "sources": [
   {
    "source": "FreeJobAlert",
@@ -48,12 +48,12 @@
   },
   {
    "source": "IBPS",
-   "items": 0,
-   "error": "<urlopen error [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1011)>"
+   "items": 8,
+   "error": null
   },
   {
    "source": "UCO Bank",
-   "items": 18,
+   "items": 0,
    "error": null
   },
   {
@@ -128,7 +128,7 @@
   },
   {
    "source": "WBSEDCL",
-   "items": 0,
+   "items": 16,
    "error": null
   },
   {
@@ -168,13 +168,13 @@
   },
   {
    "source": "FreeJobAlert (home)",
-   "items": 103,
+   "items": 102,
    "error": null
   },
   {
    "source": "India Government Jobs",
-   "items": 115,
-   "error": null
+   "items": 0,
+   "error": "HTTP Error 429: Too Many Requests"
   }
  ],
  "jobs": [
@@ -422,6 +422,42 @@
    "source": "India Government Jobs",
    "link": "https://www.indgovtjobs.in/search?updated-max=2026-12-19T10:11:00%2B05:30&max-results=10",
    "notification": "https://careers.bhel.in/et_st_2027/ET%20Detailed%20AD%202026.pdf",
+   "detail": true
+  },
+  {
+   "id": "bfcd078f4d75",
+   "title": "Sub-Divisional Magistrate Office, Pachora Police Patil Recruitment 2026 – Apply Online for 35 Posts",
+   "sector": "Government",
+   "level": "District",
+   "state": "",
+   "district": "Jalgaon",
+   "area": [],
+   "quals": [],
+   "age_min": 25,
+   "age_max": 45,
+   "last_date": "2027-01-04",
+   "posted": "2026-12-20",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/sub-divisional-magistrate-office-pachora-police-patil-recruitment-2026-3092373",
+   "notification": "https://cdn.s3waas.gov.in/s3013d407166ec4fa56eb1e1f8cbe183b9/uploads/2026/12/17977796727513.pdf",
+   "detail": true
+  },
+  {
+   "id": "aa1e82f51d88",
+   "title": "VSSUT-ASSIST Chief Executive Officer Recruitment 2026 – Apply Offline",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": 65,
+   "last_date": "2027-01-07",
+   "posted": "2026-12-20",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/vssut-assist-chief-executive-officer-ceo-recruitment-2026-3092371",
+   "notification": "https://www.vssut.ac.in/images/documents/doc_1797754996.pdf",
    "detail": true
   },
   {
