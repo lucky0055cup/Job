@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T22:53:24+00:00",
+ "updated": "2026-12-20T01:45:50+00:00",
  "sources": [
   {
    "source": "FreeJobAlert",
@@ -40924,28 +40924,6 @@
    "source": "SarkariNaukriBlog",
    "link": "https://www.sarkarinaukriblog.com/2026/08/upsc-epfo-fund-commissioner-recruitment.html",
    "notification": "https://www.upsc.gov.in/sites/default/files/AdvtNo-52-2026-Special-Engl-210826.pdf",
-   "detail": true
-  },
-  {
-   "id": "e64ea4e0d92c",
-   "title": "Engineers India Experienced Professionals Recruitment 2026",
-   "sector": "Government",
-   "level": "State",
-   "state": "Delhi",
-   "district": "",
-   "area": [
-    "Kolkata"
-   ],
-   "quals": [
-    "B.Tech / BE"
-   ],
-   "age_min": null,
-   "age_max": null,
-   "last_date": null,
-   "posted": "2026-08-21",
-   "source": "SarkariNaukriBlog",
-   "link": "https://www.sarkarinaukriblog.com/2026/08/engineers-india-experienced.html",
-   "notification": "https://www.sarkarinaukriblog.com/2026/08/engineers-india-experienced.html",
    "detail": true
   }
  ]
