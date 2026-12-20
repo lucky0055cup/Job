@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T18:45:02+00:00",
+ "updated": "2026-12-20T22:13:38+00:00",
  "sources": [
   {
    "source": "FreeJobAlert",
@@ -48,12 +48,12 @@
   },
   {
    "source": "IBPS",
-   "items": 8,
+   "items": 6,
    "error": null
   },
   {
    "source": "UCO Bank",
-   "items": 0,
+   "items": 18,
    "error": null
   },
   {
@@ -173,8 +173,8 @@
   },
   {
    "source": "India Government Jobs",
-   "items": 0,
-   "error": "HTTP Error 429: Too Many Requests"
+   "items": 113,
+   "error": null
   }
  ],
  "jobs": [
@@ -458,6 +458,158 @@
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/vssut-assist-chief-executive-officer-ceo-recruitment-2026-3092371",
    "notification": "https://www.vssut.ac.in/images/documents/doc_1797754996.pdf",
+   "detail": true
+  },
+  {
+   "id": "e783f551bff4",
+   "title": "RCFL Recruitment 2026",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2026-12-21",
+   "posted": "2026-12-20",
+   "source": "India Government Jobs",
+   "link": "https://www.indgovtjobs.in/2026/12/rcfl-technician-attendant-recruitment.html",
+   "notification": "https://www.rcfltd.com/files/Revised%20Detailed%20Advertisement%2004%2012%202026(1).pdf",
+   "detail": true
+  },
+  {
+   "id": "d1a3dc6345ae",
+   "title": "IIM Udaipur Faculty Recruitment 2026",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2026-12-21",
+   "posted": "2026-12-20",
+   "source": "India Government Jobs",
+   "link": "https://www.indgovtjobs.in/2026/12/iim-udaipur-faculty-recruitment.html",
+   "notification": "https://faculty.iimu.ac.in/special-recruitment-drive/",
+   "detail": true
+  },
+  {
+   "id": "e3fcb73ad8fd",
+   "title": "BRIC NABI Recruitment 2026",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": 30,
+   "age_max": 35,
+   "last_date": "2026-12-21",
+   "posted": "2026-12-20",
+   "source": "India Government Jobs",
+   "link": "https://www.indgovtjobs.in/2026/11/bric-nabi-recruitment.html",
+   "notification": "https://thsti.res.in/public/upload/news/1794888820img.pdf",
+   "detail": true
+  },
+  {
+   "id": "b9d18b9afbe3",
+   "title": "UPSC Advertisement No. 15/2026 Detailed Notification PDF",
+   "sector": "Government",
+   "level": "Central",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": null,
+   "posted": "2026-12-20",
+   "source": "India Government Jobs",
+   "link": "https://drive.google.com/file/d/1EGQx8LhQFnpMvHJE9iVl8g9VjI4z8s9M/view?usp=sharing",
+   "notification": "https://drive.google.com/file/d/1EGQx8LhQFnpMvHJE9iVl8g9VjI4z8s9M/view?usp=sharing",
+   "detail": true
+  },
+  {
+   "id": "c0a2b18709db",
+   "title": "RITES Assistant Manager Electrical Recruitment 2026 - Apply Online for 20 Posts | Last Date 22-12-2026",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [
+    "Graduate",
+    "B.Tech / BE"
+   ],
+   "age_min": null,
+   "age_max": 32,
+   "last_date": "2026-12-22",
+   "posted": "2026-12-20",
+   "source": "India Government Jobs",
+   "link": "https://www.indgovtjobs.in/2026/12/rites-assistant-manager-electrical.html",
+   "notification": "https://rites.com/Upload/Career/Final_Advertisement_-_AM_Elect_(1)_pdf-2026-Nov-26-16-0-59.pdf",
+   "detail": true
+  },
+  {
+   "id": "8b7f8eb69439",
+   "title": "RITES Assistant Manager Electrical Recruitment 2026 Detailed Notification PDF",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": null,
+   "posted": "2026-12-20",
+   "source": "India Government Jobs",
+   "link": "https://rites.com/Upload/Career/Final_Advertisement_-_AM_Elect_(1)_pdf-2026-Nov-26-16-0-59.pdf",
+   "notification": "https://rites.com/Upload/Career/Final_Advertisement_-_AM_Elect_(1)_pdf-2026-Nov-26-16-0-59.pdf",
+   "detail": true
+  },
+  {
+   "id": "8c6df7b55dfb",
+   "title": "UPSC CDS I 2027 Notification PDF",
+   "sector": "Government",
+   "level": "Central",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": null,
+   "posted": "2026-12-20",
+   "source": "India Government Jobs",
+   "link": "https://drive.google.com/file/d/1CAZVWs4j7HNV36kOVzbncSQ3aPXYDvtA/view?usp=sharing",
+   "notification": "https://drive.google.com/file/d/1CAZVWs4j7HNV36kOVzbncSQ3aPXYDvtA/view?usp=sharing",
+   "detail": true
+  },
+  {
+   "id": "e8dc6f2631d9",
+   "title": "Older Posts",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [
+    "8th Pass",
+    "10th Pass",
+    "12th Pass",
+    "ITI"
+   ],
+   "age_min": 25,
+   "age_max": 35,
+   "last_date": "2026-12-21",
+   "posted": "2026-12-20",
+   "source": "India Government Jobs",
+   "link": "https://www.indgovtjobs.in/search?updated-max=2026-12-20T17:02:00%2B05:30&max-results=10",
+   "notification": "https://www.csir.res.in/sites/default/files/2026-11/combined_advt.pdf",
    "detail": true
   },
   {
