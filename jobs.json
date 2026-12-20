@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T01:45:50+00:00",
+ "updated": "2026-12-20T07:49:21+00:00",
  "sources": [
   {
    "source": "FreeJobAlert",
@@ -48,8 +48,8 @@
   },
   {
    "source": "IBPS",
-   "items": 8,
-   "error": null
+   "items": 0,
+   "error": "<urlopen error [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1011)>"
   },
   {
    "source": "UCO Bank",
@@ -173,11 +173,49 @@
   },
   {
    "source": "India Government Jobs",
-   "items": 120,
-   "error": null
+   "items": 0,
+   "error": "HTTP Error 429: Too Many Requests"
   }
  ],
  "jobs": [
+  {
+   "id": "29529ca06937",
+   "title": "PU Project Associate I Recruitment 2026 – Walkin",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2026-12-31",
+   "posted": "2026-12-20",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/pu-project-associate-i-recruitment-2026-3092360",
+   "notification": "https://www.pondiuni.edu.in/wp-content/uploads/2026/12/Walkinterview-ANRFPAIR20122026.pdf",
+   "detail": true
+  },
+  {
+   "id": "631859ae0d7b",
+   "title": "NCPCR Recruitment 2026 – Apply Offline for 6 Young Professional, Junior Consultant and More Posts",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [
+    "B.Tech / BE"
+   ],
+   "age_min": null,
+   "age_max": 50,
+   "last_date": "2027-01-01",
+   "posted": "2026-12-20",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/ncpcr-recruitment-2026-young-professional-junior-consultant-3092358",
+   "notification": "https://ncpcr.gov.in/public/viewPdf/17977356436b2744db1f114_vacancy-circular-consultant-ncpcr.pdf",
+   "detail": true
+  },
   {
    "id": "0b9625ddecc6",
    "title": "SSC MTS Result 2026 Out - Download Multi Tasking Staff & Havaldar FRTA and Cut Off PDF",
