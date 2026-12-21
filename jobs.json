@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T22:13:38+00:00",
+ "updated": "2026-12-21T01:31:00+00:00",
  "sources": [
   {
    "source": "FreeJobAlert",
@@ -59,7 +59,7 @@
   {
    "source": "SBI Careers",
    "items": 0,
-   "error": "HTTP Error 404: Not Found"
+   "error": "<urlopen error [Errno 101] Network is unreachable>"
   },
   {
    "source": "KVS",
@@ -128,7 +128,7 @@
   },
   {
    "source": "WBSEDCL",
-   "items": 16,
+   "items": 0,
    "error": null
   },
   {
@@ -173,8 +173,8 @@
   },
   {
    "source": "India Government Jobs",
-   "items": 113,
-   "error": null
+   "items": 0,
+   "error": "HTTP Error 429: Too Many Requests"
   }
  ],
  "jobs": [
@@ -7613,24 +7613,6 @@
    "detail": true
   },
   {
-   "id": "daca4b9db0eb",
-   "title": "ISRO URSC Technician and Driver Exam City Details 2026 for 61 Post",
-   "sector": "Government",
-   "level": "Central",
-   "state": "",
-   "district": "",
-   "area": [],
-   "quals": [],
-   "age_min": null,
-   "age_max": null,
-   "last_date": "2026-11-20",
-   "posted": "2026-12-18",
-   "source": "SarkariResult",
-   "link": "https://www.sarkariresult.com/2026/isro-ursc-technician-driver-04-26/",
-   "notification": "https://www.isro.gov.in/media_isro/pdf/recruitmentNotice/2026/Dec/NoticeforCBT_17122026.pdf",
-   "detail": true
-  },
-  {
    "id": "c259eaf0db7f",
    "title": "Delhi AIIMS Junior Resident Online Form 2026 for 220 Post",
    "sector": "Government",
@@ -10159,24 +10141,6 @@
    "source": "RojgarResult",
    "link": "https://rojgarresult.com/gssc-various-post-2026/",
    "notification": "https://rojgarresult.com/",
-   "detail": true
-  },
-  {
-   "id": "3c7eacb78646",
-   "title": "ISRO URSC Technician B, Driver Exam Date 2026",
-   "sector": "Government",
-   "level": "Central",
-   "state": "",
-   "district": "",
-   "area": [],
-   "quals": [],
-   "age_min": null,
-   "age_max": null,
-   "last_date": "2026-11-20",
-   "posted": "2026-12-17",
-   "source": "RojgarResult",
-   "link": "https://rojgarresult.com/isro-ursc-technician-b-driver-2026/",
-   "notification": "https://www.isro.gov.in/media_isro/pdf/recruitmentNotice/2026/Dec/NoticeforCBT_17122026.pdf",
    "detail": true
   },
   {
