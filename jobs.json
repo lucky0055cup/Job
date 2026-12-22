@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T17:45:58+00:00",
+ "updated": "2026-12-22T00:18:44+00:00",
  "sources": [
   {
    "source": "FreeJobAlert",
@@ -48,13 +48,13 @@
   },
   {
    "source": "IBPS",
-   "items": 6,
-   "error": null
+   "items": 0,
+   "error": "<urlopen error [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1011)>"
   },
   {
    "source": "UCO Bank",
-   "items": 18,
-   "error": null
+   "items": 0,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "SBI Careers",
@@ -128,7 +128,7 @@
   },
   {
    "source": "WBSEDCL",
-   "items": 0,
+   "items": 16,
    "error": null
   },
   {
@@ -148,7 +148,7 @@
   },
   {
    "source": "Paschim Medinipur District",
-   "items": 5,
+   "items": 6,
    "error": null
   },
   {
@@ -168,7 +168,7 @@
   },
   {
    "source": "FreeJobAlert (home)",
-   "items": 100,
+   "items": 101,
    "error": null
   },
   {
@@ -2943,8 +2943,8 @@
    "posted": "2026-12-21",
    "source": "India Government Jobs",
    "link": "https://www.indgovtjobs.in/2026/12/nlc-apprentice-recruitment-2027.html",
-   "notification": "https://www.indgovtjobs.in/2026/12/nlc-apprentice-recruitment-2027.html",
-   "detail": false
+   "notification": "https://drive.google.com/file/d/1Tht9fz-YXIgn6X0jHDuyP-lNw7dl2ece/view?usp=sharing",
+   "detail": true
   },
   {
    "id": "c8bbbf4f2adb",
@@ -2962,7 +2962,7 @@
    "source": "India Government Jobs",
    "link": "https://drive.google.com/file/d/1Tht9fz-YXIgn6X0jHDuyP-lNw7dl2ece/view?usp=sharing",
    "notification": "https://drive.google.com/file/d/1Tht9fz-YXIgn6X0jHDuyP-lNw7dl2ece/view?usp=sharing",
-   "detail": false
+   "detail": true
   },
   {
    "id": "94569a98a6f7",
@@ -2980,7 +2980,7 @@
    "source": "India Government Jobs",
    "link": "https://www.nlcindia.in/website/en/careers/trainees_apprentices.html",
    "notification": "https://www.nlcindia.in/website/en/careers/trainees_apprentices.html",
-   "detail": false
+   "detail": true
   },
   {
    "id": "2f72f1428255",
@@ -2992,13 +2992,13 @@
    "area": [],
    "quals": [],
    "age_min": null,
-   "age_max": null,
+   "age_max": 50,
    "last_date": "2026-12-31",
    "posted": "2026-12-21",
    "source": "India Government Jobs",
    "link": "https://www.indgovtjobs.in/2026/12/sbi-dgm-recruitment.html",
-   "notification": "https://www.indgovtjobs.in/2026/12/sbi-dgm-recruitment.html",
-   "detail": false
+   "notification": "https://sbi.bank.in/documents/77530/57941334/FINAL++ADVT+SCO+35++%281%29.pdf/7d8f73bd-bdec-6ff8-e50d-9dfea328a33e?t=1796884969238",
+   "detail": true
   },
   {
    "id": "4e7250f84a31",
@@ -3016,7 +3016,7 @@
    "source": "India Government Jobs",
    "link": "https://sbi.bank.in/documents/77530/57941334/FINAL++ADVT+SCO+35++%281%29.pdf/7d8f73bd-bdec-6ff8-e50d-9dfea328a33e?t=1796884969238",
    "notification": "https://sbi.bank.in/documents/77530/57941334/FINAL++ADVT+SCO+35++%281%29.pdf/7d8f73bd-bdec-6ff8-e50d-9dfea328a33e?t=1796884969238",
-   "detail": false
+   "detail": true
   },
   {
    "id": "18c5ddef40e6",
@@ -3034,7 +3034,7 @@
    "source": "India Government Jobs",
    "link": "https://sbi.bank.in/web/careers/current-openings",
    "notification": "https://sbi.bank.in/web/careers/current-openings",
-   "detail": false
+   "detail": true
   },
   {
    "id": "d3d1def89889",
@@ -3046,13 +3046,13 @@
    "area": [],
    "quals": [],
    "age_min": null,
-   "age_max": null,
+   "age_max": 60,
    "last_date": "2026-12-31",
    "posted": "2026-12-21",
    "source": "India Government Jobs",
    "link": "https://www.indgovtjobs.in/2026/12/sbi-cdba-circle-advisor-recruitment.html",
-   "notification": "https://www.indgovtjobs.in/2026/12/sbi-cdba-circle-advisor-recruitment.html",
-   "detail": false
+   "notification": "https://sbi.bank.in/documents/77530/57941334/ADV_CRPD_SCO_2026_27_33.pdf/4f1d2a03-0204-ed57-1ec6-ecc9730c0e6f?t=1796896090090",
+   "detail": true
   },
   {
    "id": "bff7a07eba04",
@@ -3070,7 +3070,7 @@
    "source": "India Government Jobs",
    "link": "https://sbi.bank.in/documents/77530/57941334/ADV_CRPD_SCO_2026_27_33.pdf/4f1d2a03-0204-ed57-1ec6-ecc9730c0e6f?t=1796896090090",
    "notification": "https://sbi.bank.in/documents/77530/57941334/ADV_CRPD_SCO_2026_27_33.pdf/4f1d2a03-0204-ed57-1ec6-ecc9730c0e6f?t=1796896090090",
-   "detail": false
+   "detail": true
   },
   {
    "id": "76598fcff3b2",
@@ -3080,15 +3080,105 @@
    "state": "",
    "district": "",
    "area": [],
-   "quals": [],
-   "age_min": null,
-   "age_max": null,
-   "last_date": null,
+   "quals": [
+    "10th Pass",
+    "12th Pass",
+    "ITI",
+    "Diploma",
+    "Graduate",
+    "Post Graduate",
+    "B.Tech / BE"
+   ],
+   "age_min": 23,
+   "age_max": 32,
+   "last_date": "2026-12-30",
    "posted": "2026-12-21",
    "source": "India Government Jobs",
    "link": "https://www.indgovtjobs.in/search?updated-max=2026-12-21T19:13:00%2B05:30&max-results=10",
-   "notification": "https://www.indgovtjobs.in/search?updated-max=2026-12-21T19:13:00%2B05:30&max-results=10",
-   "detail": false
+   "notification": "https://www.nationalfertilizers.com/wp-content/uploads/2026/11/ADVT-02Cont.-2026-Doctor-dated-27.11.2026.pdf",
+   "detail": true
+  },
+  {
+   "id": "8ae3b027db68",
+   "title": "BOB MD & CEO Recruitment 2026 – Apply Online",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2027-01-11",
+   "posted": "2026-12-21",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/bob-md-ceo-recruitment-2026-3092783",
+   "notification": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-12/Advertisement-MDCEO-BSTL-21-21.pdf",
+   "detail": true
+  },
+  {
+   "id": "eb30cbe65273",
+   "title": "DHFWS Howrah Recruitment 2026 – Apply Online for 10 Ayush Doctor, Multipurpose Worker Posts",
+   "sector": "Government",
+   "level": "District",
+   "state": "",
+   "district": "",
+   "area": [
+    "Howrah"
+   ],
+   "quals": [
+    "Medical / Nursing"
+   ],
+   "age_min": 21,
+   "age_max": 50,
+   "last_date": "2027-01-06",
+   "posted": "2026-12-21",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/dhfws-howrah-recruitment-2026-multipurpose-worker-ayush-doctor-3092781",
+   "notification": "https://hr.wbhealth.gov.in/Files/Recruitment_AYUSH_December_2026.pdf",
+   "detail": true
+  },
+  {
+   "id": "64662c891f14",
+   "title": "DHFWS Recruitment 2026 – Apply Online for 8 Pharmacist, Laboratory Technician and More Posts",
+   "sector": "Government",
+   "level": "District",
+   "state": "",
+   "district": "",
+   "area": [
+    "Howrah"
+   ],
+   "quals": [
+    "Medical / Nursing"
+   ],
+   "age_min": null,
+   "age_max": 70,
+   "last_date": "2027-01-06",
+   "posted": "2026-12-21",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/dhfws-recruitment-2026-pharmacist-laboratory-technician-3092779",
+   "notification": "https://hr.wbhealth.gov.in/Files/Recruitment_NACP_December_2026.pdf",
+   "detail": true
+  },
+  {
+   "id": "861cc3b3296d",
+   "title": "IDBI Bank Internal Ombudsman, designated as Chief Customer Service Officer Recruitment 2026 – Apply Online",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [
+    "Graduate"
+   ],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2027-01-03",
+   "posted": "2026-12-21",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/idbi-bank-internal-ombudsman-io-designated-as-chief-recruitment-2026-3092777",
+   "notification": "https://www.idbi.bank.in/pdf/careers/Detailed-Advertisement-Internal-Ombudsman.pdf",
+   "detail": true
   },
   {
    "id": "29529ca06937",
@@ -26884,24 +26974,6 @@
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/nhpc-recruitment-2026-stenographer-computer-operator-3090323",
    "notification": "https://www.nhpcindia.com/assests/pzi_public/job/details_1797243920_8498.pdf",
-   "detail": true
-  },
-  {
-   "id": "65adb3eeb84c",
-   "title": "ARCI Hyderabad Admit Card 2026 Out – Download CBT Hall Ticket at @ arci.res.in",
-   "sector": "Government",
-   "level": "Other",
-   "state": "",
-   "district": "",
-   "area": [],
-   "quals": [],
-   "age_min": null,
-   "age_max": null,
-   "last_date": "2026-11-21",
-   "posted": "2026-12-14",
-   "source": "FreeJobAlert",
-   "link": "https://www.freejobalert.com/articles/arci-admit-card-2026-3090352",
-   "notification": "https://arci.res.in/sites/default/files/2026-12/Shortlisted%20Candidates%20list%20for%20Scientist%20B%202026.PDF",
    "detail": true
   },
   {
