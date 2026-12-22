@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T14:56:08+00:00",
+ "updated": "2026-12-22T20:45:52+00:00",
  "sources": [
   {
    "source": "FreeJobAlert",
@@ -8,13 +8,13 @@
   },
   {
    "source": "SarkariResult",
-   "items": 10,
-   "error": null
+   "items": 0,
+   "error": "HTTP Error 403: Forbidden"
   },
   {
    "source": "RojgarResult",
-   "items": 0,
-   "error": "HTTP Error 403: Forbidden"
+   "items": 10,
+   "error": null
   },
   {
    "source": "SarkariNaukriBlog",
@@ -84,7 +84,7 @@
   {
    "source": "Eastern Railway RRC",
    "items": 0,
-   "error": null
+   "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>"
   },
   {
    "source": "RRB Kolkata",
@@ -163,18 +163,18 @@
   },
   {
    "source": "Jobs in Kolkata",
-   "items": 0,
-   "error": "<urlopen error [Errno 101] Network is unreachable>"
+   "items": 46,
+   "error": null
   },
   {
    "source": "FreeJobAlert (home)",
-   "items": 107,
+   "items": 105,
    "error": null
   },
   {
    "source": "India Government Jobs",
-   "items": 103,
-   "error": null
+   "items": 0,
+   "error": "HTTP Error 429: Too Many Requests"
   }
  ],
  "jobs": [
@@ -3415,13 +3415,13 @@
    "area": [],
    "quals": [],
    "age_min": null,
-   "age_max": null,
-   "last_date": null,
+   "age_max": 52,
+   "last_date": "2027-01-08",
    "posted": "2026-12-22",
    "source": "FreeJobAlert (home)",
    "link": "https://www.freejobalert.com/articles/gndu-recruitment-2026-clerk-cum-junior-data-entry-operator-3093065",
-   "notification": "https://www.freejobalert.com/articles/gndu-recruitment-2026-clerk-cum-junior-data-entry-operator-3093065",
-   "detail": false
+   "notification": "https://digital.gndu.ac.in/pdf/news/Advt._No._15(2026)_Final_20261222141640526.pdf",
+   "detail": true
   },
   {
    "id": "1d93ef0a7da1",
@@ -3433,13 +3433,13 @@
    "area": [],
    "quals": [],
    "age_min": null,
-   "age_max": null,
-   "last_date": null,
+   "age_max": 45,
+   "last_date": "2027-01-04",
    "posted": "2026-12-22",
    "source": "FreeJobAlert (home)",
    "link": "https://www.freejobalert.com/articles/jipmer-recruitment-2026-senior-resident-3092977",
-   "notification": "https://www.freejobalert.com/articles/jipmer-recruitment-2026-senior-resident-3092977",
-   "detail": false
+   "notification": "https://jipmer.edu.in/sites/default/files/Rolling%20Advertisement%20DECEMBER%20-%202026.pdf",
+   "detail": true
   },
   {
    "id": "52422e21e480",
@@ -3452,12 +3452,12 @@
    "quals": [],
    "age_min": null,
    "age_max": null,
-   "last_date": null,
+   "last_date": "2027-01-31",
    "posted": "2026-12-22",
    "source": "FreeJobAlert (home)",
    "link": "https://www.freejobalert.com/articles/ri-bhoi-district-recruitment-2026-driver-deo-stenographer-3092890",
-   "notification": "https://www.freejobalert.com/articles/ri-bhoi-district-recruitment-2026-driver-deo-stenographer-3092890",
-   "detail": false
+   "notification": "https://cdn.s3waas.gov.in/s3fe8c15fed5f808006ce95eddb7366e35/uploads/2026/12/17979203403223.pdf",
+   "detail": true
   },
   {
    "id": "aa33bf8793cf",
@@ -3468,14 +3468,14 @@
    "district": "",
    "area": [],
    "quals": [],
-   "age_min": null,
-   "age_max": null,
-   "last_date": null,
+   "age_min": 18,
+   "age_max": 25,
+   "last_date": "2027-01-07",
    "posted": "2026-12-22",
    "source": "FreeJobAlert (home)",
    "link": "https://www.freejobalert.com/articles/ucil-recruitment-2026-mining-operations-supervising-intern-3092906",
-   "notification": "https://www.freejobalert.com/articles/ucil-recruitment-2026-mining-operations-supervising-intern-3092906",
-   "detail": false
+   "notification": "https://uraniumcorp.in/public/uploads/recruitment_notifications/recruitment_2026-12-22-12-18-55.pdf",
+   "detail": true
   },
   {
    "id": "8033c5eafeef",
@@ -3484,16 +3484,18 @@
    "level": "Other",
    "state": "",
    "district": "",
-   "area": [],
+   "area": [
+    "Kolkata"
+   ],
    "quals": [],
    "age_min": null,
-   "age_max": null,
-   "last_date": null,
+   "age_max": 56,
+   "last_date": "2027-02-18",
    "posted": "2026-12-22",
    "source": "FreeJobAlert (home)",
    "link": "https://www.freejobalert.com/articles/sfio-recruitment-2026-deputy-director-3092919",
-   "notification": "https://www.freejobalert.com/articles/sfio-recruitment-2026-deputy-director-3092919",
-   "detail": false
+   "notification": "https://cdnbbsr.s3waas.gov.in/s3d51b416788b6ee70eb0c381c06efc9f1/uploads/2026/11/202612221437363532.pdf",
+   "detail": true
   },
   {
    "id": "1d3f0cfc6960",
@@ -3507,13 +3509,13 @@
    ],
    "quals": [],
    "age_min": null,
-   "age_max": null,
-   "last_date": null,
+   "age_max": 40,
+   "last_date": "2027-01-06",
    "posted": "2026-12-22",
    "source": "FreeJobAlert (home)",
    "link": "https://www.freejobalert.com/articles/dhfws-howrah-recruitment-2026-pharmacist-public-health-manager-3092911",
-   "notification": "https://www.freejobalert.com/articles/dhfws-howrah-recruitment-2026-pharmacist-public-health-manager-3092911",
-   "detail": false
+   "notification": "https://hr.wbhealth.gov.in/Files/Recruitment%20Notice16.12.26%20(NHM).pdf",
+   "detail": true
   },
   {
    "id": "4ca65981e146",
@@ -3531,7 +3533,7 @@
    "source": "India Government Jobs",
    "link": "https://www.indgovtjobs.in/2026/12/university-of-delhi-non-teaching.html",
    "notification": "https://www.indgovtjobs.in/2026/12/university-of-delhi-non-teaching.html",
-   "detail": false
+   "detail": true
   },
   {
    "id": "962818d514df",
@@ -3549,7 +3551,7 @@
    "source": "India Government Jobs",
    "link": "https://drive.google.com/file/d/1UX2qJZO5WYfBZozFItTsjpSmMN3I4NRe/view?usp=sharing",
    "notification": "https://drive.google.com/file/d/1UX2qJZO5WYfBZozFItTsjpSmMN3I4NRe/view?usp=sharing",
-   "detail": false
+   "detail": true
   },
   {
    "id": "d38e1f3cddbf",
@@ -3567,7 +3569,7 @@
    "source": "India Government Jobs",
    "link": "https://dunt.uod.ac.in/",
    "notification": "https://dunt.uod.ac.in/",
-   "detail": false
+   "detail": true
   },
   {
    "id": "a6ea40be275e",
@@ -3585,7 +3587,7 @@
    "source": "India Government Jobs",
    "link": "https://gbpihed.gov.in/PDF/Recruitment/Rec_Doc17969090661796907298_Advt_GBPI_1_26.pdf",
    "notification": "https://gbpihed.gov.in/PDF/Recruitment/Rec_Doc17969090661796907298_Advt_GBPI_1_26.pdf",
-   "detail": false
+   "detail": true
   },
   {
    "id": "e62143d62968",
@@ -3603,7 +3605,7 @@
    "source": "India Government Jobs",
    "link": "https://recruitment.gbpnihe.org.in/",
    "notification": "https://recruitment.gbpnihe.org.in/",
-   "detail": false
+   "detail": true
   },
   {
    "id": "dfa7d279ab53",
@@ -3621,7 +3623,7 @@
    "source": "India Government Jobs",
    "link": "https://www.indgovtjobs.in/2026/12/cihts-non-teaching-recruitment.html",
    "notification": "https://www.indgovtjobs.in/2026/12/cihts-non-teaching-recruitment.html",
-   "detail": false
+   "detail": true
   },
   {
    "id": "7a733333d2bd",
@@ -3639,7 +3641,7 @@
    "source": "India Government Jobs",
    "link": "https://cihts.ac.in/wp-content/uploads/2026/12/Advertisement-03_2026.pdf",
    "notification": "https://cihts.ac.in/wp-content/uploads/2026/12/Advertisement-03_2026.pdf",
-   "detail": false
+   "detail": true
   },
   {
    "id": "69e58502c99e",
@@ -3657,7 +3659,7 @@
    "source": "India Government Jobs",
    "link": "https://cihtsnt.samarth.edu.in/index.php/site/login",
    "notification": "https://cihtsnt.samarth.edu.in/index.php/site/login",
-   "detail": false
+   "detail": true
   },
   {
    "id": "423868c0965b",
@@ -3675,7 +3677,7 @@
    "source": "India Government Jobs",
    "link": "https://www.indgovtjobs.in/2026/12/uksssc-constable-fireman-jail-warder.html",
    "notification": "https://www.indgovtjobs.in/2026/12/uksssc-constable-fireman-jail-warder.html",
-   "detail": false
+   "detail": true
   },
   {
    "id": "87e609c9dbfa",
@@ -3693,7 +3695,7 @@
    "source": "India Government Jobs",
    "link": "https://drive.google.com/file/d/1Kcpqt9fBRy3Hl5_eLm1r7y0SnBQUledz/view?usp=sharing",
    "notification": "https://drive.google.com/file/d/1Kcpqt9fBRy3Hl5_eLm1r7y0SnBQUledz/view?usp=sharing",
-   "detail": false
+   "detail": true
   },
   {
    "id": "7c950e370571",
@@ -3711,7 +3713,7 @@
    "source": "India Government Jobs",
    "link": "https://drive.google.com/file/d/1oQDvsqq3Be8ZtvqRak3HaHvo5fsM56V8/view?usp=sharing",
    "notification": "https://drive.google.com/file/d/1oQDvsqq3Be8ZtvqRak3HaHvo5fsM56V8/view?usp=sharing",
-   "detail": false
+   "detail": true
   },
   {
    "id": "90ad12e147a4",
@@ -3729,7 +3731,7 @@
    "source": "India Government Jobs",
    "link": "https://ukssscrecruitment.in/",
    "notification": "https://ukssscrecruitment.in/",
-   "detail": false
+   "detail": true
   },
   {
    "id": "c885bb75c986",
@@ -3747,7 +3749,885 @@
    "source": "India Government Jobs",
    "link": "https://www.indgovtjobs.in/search?updated-max=2026-12-22T18:17:00%2B05:30&max-results=10",
    "notification": "https://www.indgovtjobs.in/search?updated-max=2026-12-22T18:17:00%2B05:30&max-results=10",
-   "detail": false
+   "detail": true
+  },
+  {
+   "id": "3f71e7bf7ed8",
+   "title": "LBSNAA Administrative Officer Recruitment 2026 – Apply Offline",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": 56,
+   "last_date": "2027-02-20",
+   "posted": "2026-12-22",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/lbsnaa-administrative-officer-accounts-recruitment-2026-3093307",
+   "notification": "https://www.lbsnaa.gov.in/storage/uploads/vacancy/nIO2CbG8UI07ubNyR8wCyxhaGgc4iUQQ5CZKmPgD.pdf",
+   "detail": true
+  },
+  {
+   "id": "5c97c9165efd",
+   "title": "AU Jodhpur Recruitment 2026 – Walkin for 2 Senior Research Fellow, Field Assistant Posts",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": 35,
+   "last_date": "2027-01-05",
+   "posted": "2026-12-22",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/au-jodhpur-recruitment-2026-field-assistant-senior-research-fellow-3093305",
+   "notification": "https://www.aujodhpur.ac.in/public/pdf/20261222-Advert-SRF-FA-RKVY%20projects%2030.12.2026.pdf",
+   "detail": true
+  },
+  {
+   "id": "7045014a60a4",
+   "title": "ICAR-CMFRI Young Professional I (Modelling) Recruitment 2026 – Apply Online",
+   "sector": "Government",
+   "level": "Central",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [
+    "Graduate"
+   ],
+   "age_min": null,
+   "age_max": 45,
+   "last_date": "2027-01-05",
+   "posted": "2026-12-22",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/icar-cmfri-young-professional-i-modelling-recruitment-2026-3093303",
+   "notification": "https://cmfri.org.in/uploads/jobs/career_6b2a9b0829e71.pdf",
+   "detail": true
+  },
+  {
+   "id": "50723e6ef7be",
+   "title": "IIT Kanpur Deputy Project Manager (Electrical Engineering) Recruitment 2026 – Apply Online",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [
+    "B.Tech / BE"
+   ],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2027-01-15",
+   "posted": "2026-12-22",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/iit-kanpur-deputy-project-manager-electrical-recruitment-2026-3093301",
+   "notification": "https://www.iitk.ac.in/dord/project/ee-dpm-22-12-26.html",
+   "detail": true
+  },
+  {
+   "id": "6480fdaf0ed6",
+   "title": "Lucknow University Subject Expert of History Recruitment 2026 – Walkin",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [
+    "Law"
+   ],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2026-12-28",
+   "posted": "2026-12-22",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/lucknow-university-subject-expert-of-history-recruitment-2026-3093299",
+   "notification": "https://lkouniv.ac.in/site/writereaddata/siteContent/202612221814273366896_221226.pdf",
+   "detail": true
+  },
+  {
+   "id": "d24e3438c70f",
+   "title": "Lucknow University Subject Expert (Business Administration) Recruitment 2026 – Walkin",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [
+    "Law"
+   ],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2026-12-28",
+   "posted": "2026-12-22",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/lucknow-university-subject-expert-business-recruitment-2026-3093297",
+   "notification": "https://lkouniv.ac.in/site/writereaddata/siteContent/202612221814273366897_221226.pdf",
+   "detail": true
+  },
+  {
+   "id": "1b0cf40378a4",
+   "title": "University of Lucknow Subject Experts of Computer Recruitment 2026 – Walkin",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [
+    "Law"
+   ],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2026-12-28",
+   "posted": "2026-12-22",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/university-of-lucknow-subject-experts-of-computer-recruitment-2026-3093295",
+   "notification": "https://lkouniv.ac.in/site/writereaddata/siteContent/202612221814273366898_221226.pdf",
+   "detail": true
+  },
+  {
+   "id": "b968e723e8d9",
+   "title": "IIT Delhi Junior Research Fellow (Textile & Fibre Engineering) Recruitment 2026 – Apply Online",
+   "sector": "Government",
+   "level": "State",
+   "state": "Delhi",
+   "district": "",
+   "area": [],
+   "quals": [
+    "B.Tech / BE"
+   ],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2027-01-05",
+   "posted": "2026-12-22",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/iit-delhi-junior-research-fellow-textile-fibre-recruitment-2026-3093293",
+   "notification": "https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1797931516207_w4vhxen-33d03834.pdf",
+   "detail": true
+  },
+  {
+   "id": "514a1cca9f45",
+   "title": "PNGRB Recruitment 2026 – Apply Offline for 4 Private Secretary, Group and More Posts",
+   "sector": "Private",
+   "level": "N/A",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": 56,
+   "last_date": "2027-01-05",
+   "posted": "2026-12-22",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/pngrb-recruitment-2026-assistant-cum-data-entry-operator-group-3093291",
+   "notification": "https://pngrb.gov.in/pdf/public-notice/20261222_PN_PS_PA.pdf",
+   "detail": true
+  },
+  {
+   "id": "c61950e349c1",
+   "title": "Janpad Panchayat Narayanpur Employment Assistant Recruitment 2026 – Apply Offline for 37 Posts",
+   "sector": "Government",
+   "level": "District",
+   "state": "Chhattisgarh",
+   "district": "Narayanpur",
+   "area": [],
+   "quals": [
+    "8th Pass",
+    "10th Pass",
+    "12th Pass"
+   ],
+   "age_min": 21,
+   "age_max": 40,
+   "last_date": "2027-01-05",
+   "posted": "2026-12-22",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/janpad-panchayat-narayanpur-employment-assistant-recruitment-2026-3093289",
+   "notification": "https://cdn.s3waas.gov.in/s32afe4567e1bf64d32a5527244d104cea/uploads/2026/12/17979507039660.pdf",
+   "detail": true
+  },
+  {
+   "id": "cec1a9ce81bf",
+   "title": "Cuddalore Forest Division Recruitment 2026 – Apply Online for Interns / Naturalists Posts",
+   "sector": "Government",
+   "level": "District",
+   "state": "",
+   "district": "Cuddalore",
+   "area": [],
+   "quals": [
+    "Post Graduate"
+   ],
+   "age_min": null,
+   "age_max": 30,
+   "last_date": "2026-12-28",
+   "posted": "2026-12-22",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/cuddalore-forest-division-interns-naturalists-recruitment-2026-3093287",
+   "notification": "https://cdn.s3waas.gov.in/s3a96b65a721e561e1e3de768ac819ffbb/uploads/2026/12/17979441385424.pdf",
+   "detail": true
+  },
+  {
+   "id": "db96ad8b9e33",
+   "title": "NHM Sindhudurg Recruitment 2026 – Apply Offline for 21 Store Keeper / Clerk, Medical Officer and More Posts",
+   "sector": "Government",
+   "level": "District",
+   "state": "",
+   "district": "Integrated",
+   "area": [],
+   "quals": [
+    "Medical / Nursing"
+   ],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2027-01-05",
+   "posted": "2026-12-22",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/nhm-sindhudurg-recruitment-2026-store-keeper-clerk-3093285",
+   "notification": "https://cdn.s3waas.gov.in/s3fae0b27c451c728867a567e8c1bb4e53/uploads/2026/12/17979403155830.pdf",
+   "detail": true
+  },
+  {
+   "id": "b9bf822cc59e",
+   "title": "IIITDM Kurnool Adjunct Professor Recruitment 2026 – Apply Online",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2026-12-30",
+   "posted": "2026-12-22",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/iiitdm-kurnool-adjunct-professor-recruitment-2026-3093283",
+   "notification": "https://files.iiitk.ac.in/uploads/recruitment/2026/Contract/IIITDMK_Fac_Rec_AdjunctVisiting_Dec26_Updated.pdf",
+   "detail": true
+  },
+  {
+   "id": "bdfb44931770",
+   "title": "DLSA Banka Para Legal Volunteer Recruitment 2026 – Apply Offline for 100 Posts",
+   "sector": "Government",
+   "level": "District",
+   "state": "",
+   "district": "Legal",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2027-01-20",
+   "posted": "2026-12-22",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/dlsa-banka-para-legal-volunteer-plv-recruitment-2026-3093281",
+   "notification": "https://cdnbbsr.s3waas.gov.in/s3ec059627c45df543c816a3ddf2d8ea68/uploads/2026/12/2026122214.pdf",
+   "detail": true
+  },
+  {
+   "id": "d880e72d7bd2",
+   "title": "DLSA Baghpat Para-Legal Volunteer Recruitment 2026 – Apply Offline for 25 Posts",
+   "sector": "Government",
+   "level": "District",
+   "state": "",
+   "district": "Legal",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2027-01-07",
+   "posted": "2026-12-22",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/dlsa-baghpat-para-legal-volunteer-recruitment-2026-3093279",
+   "notification": "https://cdnbbsr.s3waas.gov.in/s3ec054cf33e18ede11b79827bc78b7f20/uploads/2026/12/2026122231.pdf",
+   "detail": true
+  },
+  {
+   "id": "63e3dd2593cc",
+   "title": "CBMR Senior Research Fellow Recruitment 2026 – Apply Online",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2026-12-28",
+   "posted": "2026-12-22",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/cbmr-senior-research-fellow-srf-recruitment-2026-3093277",
+   "notification": "http://cbmr.res.in/images/notice_circular/notice-circular-pdf-4957099.pdf",
+   "detail": true
+  },
+  {
+   "id": "ac71e9df2b11",
+   "title": "GSVM Medical College Senior Project Assistant Recruitment 2026 – Walkin",
+   "sector": "Private",
+   "level": "N/A",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [
+    "Graduate",
+    "Post Graduate"
+   ],
+   "age_min": null,
+   "age_max": 40,
+   "last_date": "2027-01-07",
+   "posted": "2026-12-22",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/gsvm-medical-college-senior-project-assistant-recruitment-2026-3093275",
+   "notification": "https://gsvmmedicalcollege.com/wp-content/uploads/2026/12/New-Doc-12-22-2026-10.08.pdf",
+   "detail": true
+  },
+  {
+   "id": "acb8f465d3fc",
+   "title": "BU Assistant Offset Printer Recruitment 2026 – Apply Offline",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [
+    "ITI",
+    "Diploma"
+   ],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2026-12-31",
+   "posted": "2026-12-22",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/bu-assistant-offset-printer-recruitment-2026-3093273",
+   "notification": "https://bangaloreuniversity.karnataka.gov.in/uploads/media_to_upload1797937338.pdf",
+   "detail": true
+  },
+  {
+   "id": "6d75cdb2e304",
+   "title": "SBI Recruitment 2026 – Apply Online for 4 Market Research Analyst, Process Analyst Posts",
+   "sector": "Government",
+   "level": "Central",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": 35,
+   "last_date": "2027-01-11",
+   "posted": "2026-12-22",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/sbi-recruitment-2026-market-research-analyst-process-analyst-3093271",
+   "notification": "https://sbi.bank.in/documents/77530/57941334/22122026_DRAFT+ADVT+_SCO+_37.pdf/56b7f3dc-3371-9845-cd5b-1315ed4ba13b?t=1797933817281",
+   "detail": true
+  },
+  {
+   "id": "c432350c1db5",
+   "title": "GSVM Kanpur Senior Medical Officer Recruitment 2026 – Walkin",
+   "sector": "Private",
+   "level": "N/A",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [
+    "Medical / Nursing"
+   ],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2026-12-23",
+   "posted": "2026-12-22",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/gsvm-kanpur-senior-medical-officer-recruitment-2026-3093269",
+   "notification": "https://gsvmmedicalcollege.com/wp-content/uploads/2026/12/New-Doc-12-22-2026-17.09.pdf",
+   "detail": true
+  },
+  {
+   "id": "228570c175e4",
+   "title": "Directorate of Health Services Tripura Recruitment 2026 – Apply Offline for 2 Accountant and More Posts",
+   "sector": "Government",
+   "level": "State",
+   "state": "Tripura",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": 40,
+   "last_date": "2027-01-05",
+   "posted": "2026-12-22",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/directorate-of-health-services-tripura-recruitment-2026-accountant-3093267",
+   "notification": "https://health.tripura.gov.in/sites/default/files/Notification%20for%20engagement%20of%20Contractual%20staff._0.pdf",
+   "detail": true
+  },
+  {
+   "id": "d440c9429148",
+   "title": "AIIMS Nagpur Recruitment 2026 – Apply Online for 4 Project Research Scientist, Project Nurse and More Posts",
+   "sector": "Government",
+   "level": "Central",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2027-01-02",
+   "posted": "2026-12-22",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/aiims-nagpur-recruitment-2026-project-research-scientist-3093265",
+   "notification": "https://aiimsnagpur.edu.in/upload/recruitment/Advt_M_LATTICE_Trial_Radiation_Oncology_21122026.pdf",
+   "detail": true
+  },
+  {
+   "id": "21a7a1740b4d",
+   "title": "NIMS Clinical Research Coordinator (Nephrology) Recruitment 2026 – Apply Offline",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": 25,
+   "age_max": 28,
+   "last_date": "2027-01-01",
+   "posted": "2026-12-22",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/nims-clinical-research-coordinator-nephrology-recruitment-2026-3093261",
+   "notification": "https://nims.edu.in/NIMSWP/upload/recruitment_uploads/2026-12-22/SRCAC3790r.pdf",
+   "detail": true
+  },
+  {
+   "id": "0f2e4be3871e",
+   "title": "IISER Thiruvananthapuram Junior Research Fellow (JRF) Recruitment 2026 – Apply Online",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2026-12-31",
+   "posted": "2026-12-22",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/iiser-thiruvananthapuram-junior-research-fellow-jrf-recruitment-2026-3093259",
+   "notification": "https://www.iisertvm.ac.in/files/read/opening-proj-jrf-dr-laltu-2026-12-22",
+   "detail": true
+  },
+  {
+   "id": "78627ef4b2a2",
+   "title": "IIT Bhilai Junior Research Fellow (Mechatronics) Recruitment 2026 – Apply Online",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2027-01-09",
+   "posted": "2026-12-22",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/iit-bhilai-junior-research-fellow-mechatronics-recruitment-2026-3093257",
+   "notification": "https://iitbhilai.ac.in/index.php?pid=adv_dec26_22_1",
+   "detail": true
+  },
+  {
+   "id": "cf5fa9bbe1c6",
+   "title": "NERIST Junior Research Fellow Recruitment 2026 – Apply Online",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": 30,
+   "last_date": "2027-01-10",
+   "posted": "2026-12-22",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/nerist-junior-research-fellow-jrf-recruitment-2026-3093255",
+   "notification": "https://nerist.ac.in/wp-content/uploads/2026/12/Advertisement-JRF_CE.pdf",
+   "detail": true
+  },
+  {
+   "id": "6cc6645de8a2",
+   "title": "TESIS Insurance Medical Officer Recruitment 2026 – Walkin",
+   "sector": "Private",
+   "level": "N/A",
+   "state": "Tripura",
+   "district": "",
+   "area": [],
+   "quals": [
+    "Medical / Nursing"
+   ],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2027-01-05",
+   "posted": "2026-12-22",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/tesis-insurance-medical-officer-ur-recruitment-2026-3093253",
+   "notification": "https://labour.tripura.gov.in/sites/default/files/2026-12/Notice%20for%20walk-in-interview%20for%20IMO%20under%20ESIC.pdf",
+   "detail": true
+  },
+  {
+   "id": "3315d0d1675d",
+   "title": "ICMR-NIRDH Recruitment 2026 – Apply Online for 2 Consultant Posts",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": 35,
+   "age_max": 70,
+   "last_date": "2027-01-05",
+   "posted": "2026-12-22",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/icmr-nirdh-recruitment-2026-consultant-3093251",
+   "notification": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1797941519_nirdh_posts1.pdf",
+   "detail": true
+  },
+  {
+   "id": "b1ed7e514671",
+   "title": "SLSA, U.T., Chandigarh General Counsellor Recruitment 2026 – Apply Offline",
+   "sector": "Government",
+   "level": "State",
+   "state": "Chandigarh",
+   "district": "",
+   "area": [],
+   "quals": [
+    "Graduate",
+    "Post Graduate",
+    "Law"
+   ],
+   "age_min": null,
+   "age_max": 62,
+   "last_date": "2027-01-15",
+   "posted": "2026-12-22",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/slsa-u-t-chandigarh-general-counsellor-recruitment-2026-3093249",
+   "notification": "https://cdnbbsr.s3waas.gov.in/s3a1e926947e6e1f41bee96af62f1cf811/uploads/2026/12/2026122287286738.pdf",
+   "detail": true
+  },
+  {
+   "id": "3bcc38e0910a",
+   "title": "UP TET Online Form 2026 Teacher Eligibility Test | February 2027 Exam",
+   "sector": "Government",
+   "level": "State",
+   "state": "Uttar Pradesh",
+   "district": "",
+   "area": [],
+   "quals": [
+    "Teaching (B.Ed/TET)"
+   ],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2026-12-23",
+   "posted": "2026-12-22",
+   "source": "RojgarResult",
+   "link": "https://rojgarresult.com/up-tet-feb-2027/",
+   "notification": "https://rojgarresult.com/up-tet-feb-2027/",
+   "detail": true
+  },
+  {
+   "id": "e04df4b1bf9c",
+   "title": "CRPF Para Medical Staff Online Form 2027 for 502 Post",
+   "sector": "Government",
+   "level": "Central",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": 23,
+   "age_max": 30,
+   "last_date": "2027-01-30",
+   "posted": "2026-12-22",
+   "source": "RojgarResult",
+   "link": "https://rojgarresult.com/crpf-para-medical-staff-2027/",
+   "notification": "https://rect.crpf.gov.in/Upload/Recruitment/NOTICE_FOR_RECRUITMENT_OF_PARA_MEDICAL_STAFF_IN_CRPF_340122026-630.pdf",
+   "detail": true
+  },
+  {
+   "id": "02abbaeb6d71",
+   "title": "SCI Junior Court Attendant Admit Card 2026 for 130 Post",
+   "sector": "Government",
+   "level": "Central",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2026-11-25",
+   "posted": "2026-12-22",
+   "source": "RojgarResult",
+   "link": "https://rojgarresult.com/sci-junior-court-attendant-2026/",
+   "notification": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/10/2026101560.pdf",
+   "detail": true
+  },
+  {
+   "id": "e32b1cb40df5",
+   "title": "BPSC District Art and Culture Officer Online Form 2026",
+   "sector": "Government",
+   "level": "District",
+   "state": "Bihar",
+   "district": "Art",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2027-01-21",
+   "posted": "2026-12-22",
+   "source": "RojgarResult",
+   "link": "https://rojgarresult.com/bpsc-district-art-culture-officer-2026/",
+   "notification": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Advertisement-262026-District-Art-Culture-Officer-Art-Culture-Dept_BPSC-20261207-t6ar0e.pdf",
+   "detail": true
+  },
+  {
+   "id": "d03f1520791e",
+   "title": "Fresher Jobs Explore Jobs →",
+   "sector": "Government",
+   "level": "Other",
+   "state": "West Bengal",
+   "district": "",
+   "area": [
+    "Hooghly",
+    "Howrah",
+    "Kolkata",
+    "Paschim Medinipur",
+    "Purba Medinipur"
+   ],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": null,
+   "posted": "2026-12-22",
+   "source": "Jobs in Kolkata",
+   "link": "https://jobsinkolkata.in/category/fresher-jobs/",
+   "notification": "https://jobsinkolkata.in/category/fresher-jobs/",
+   "detail": true
+  },
+  {
+   "id": "ef93c111db64",
+   "title": "GNM Nursing Explore Jobs →",
+   "sector": "Government",
+   "level": "Other",
+   "state": "West Bengal",
+   "district": "",
+   "area": [
+    "Kolkata"
+   ],
+   "quals": [
+    "Medical / Nursing"
+   ],
+   "age_min": null,
+   "age_max": null,
+   "last_date": null,
+   "posted": "2026-12-22",
+   "source": "Jobs in Kolkata",
+   "link": "https://jobsinkolkata.in/qualification/gnm-nursing/",
+   "notification": "https://jobsinkolkata.in/qualification/gnm-nursing/",
+   "detail": true
+  },
+  {
+   "id": "8fb18221fcf4",
+   "title": "Graduate Explore Jobs →",
+   "sector": "Government",
+   "level": "Other",
+   "state": "West Bengal",
+   "district": "",
+   "area": [
+    "Kolkata"
+   ],
+   "quals": [
+    "Graduate"
+   ],
+   "age_min": null,
+   "age_max": null,
+   "last_date": null,
+   "posted": "2026-12-22",
+   "source": "Jobs in Kolkata",
+   "link": "https://jobsinkolkata.in/qualification/graduate/",
+   "notification": "https://jobsinkolkata.in/qualification/graduate/",
+   "detail": true
+  },
+  {
+   "id": "262be4cdbefb",
+   "title": "Full Time Check availability 13 Nov 2026 Kolkata Wipro Recruitment 2026 – Customer Support Associate Jobs in Kolkata | 15 Vacancies | Freshers | ₹12,000–₹18,000 Salary Wipro Limited ₹12,000 – ₹18,000 Per Month | Full-Time, Permanent Employment",
+   "sector": "Government",
+   "level": "Other",
+   "state": "West Bengal",
+   "district": "",
+   "area": [
+    "Kolkata"
+   ],
+   "quals": [
+    "10th Pass",
+    "12th Pass",
+    "Graduate"
+   ],
+   "age_min": null,
+   "age_max": null,
+   "last_date": null,
+   "posted": "2026-12-22",
+   "source": "Jobs in Kolkata",
+   "link": "https://jobsinkolkata.in/job/wipro-customer-support-associate-recruitment-kolkata-2026/",
+   "notification": "https://jobsinkolkata.in/job/wipro-customer-support-associate-recruitment-kolkata-2026/",
+   "detail": true
+  },
+  {
+   "id": "c428c2ed7dd8",
+   "title": "Full Time Check availability 13 Nov 2026 Kolkata TCS SCM Delivery Lead Recruitment 2026 – Supply Chain & Procurement Jobs in Kolkata | 15–18 Years Experience Tata Consultancy Services Not Disclosed – Compensation to Be Confirmed with TCS",
+   "sector": "Government",
+   "level": "Other",
+   "state": "West Bengal",
+   "district": "",
+   "area": [
+    "Kolkata"
+   ],
+   "quals": [
+    "Graduate",
+    "Post Graduate",
+    "B.Tech / BE"
+   ],
+   "age_min": null,
+   "age_max": null,
+   "last_date": null,
+   "posted": "2026-12-22",
+   "source": "Jobs in Kolkata",
+   "link": "https://jobsinkolkata.in/job/tcs-scm-delivery-lead-recruitment-kolkata-2026/",
+   "notification": "https://jobsinkolkata.in/job/tcs-scm-delivery-lead-recruitment-kolkata-2026/",
+   "detail": true
+  },
+  {
+   "id": "b3792d90ed60",
+   "title": "Full Time Check availability 13 Nov 2026 Kolkata TCS Full Stack Engineer Recruitment 2026 – React, Node.js & Gen AI Jobs in Kolkata Tata Consultancy Services Not Disclosed – Compensation Details to Be Confirmed with TCS",
+   "sector": "Government",
+   "level": "Other",
+   "state": "West Bengal",
+   "district": "",
+   "area": [
+    "Kolkata"
+   ],
+   "quals": [
+    "B.Tech / BE"
+   ],
+   "age_min": null,
+   "age_max": null,
+   "last_date": null,
+   "posted": "2026-12-22",
+   "source": "Jobs in Kolkata",
+   "link": "https://jobsinkolkata.in/job/tcs-full-stack-engineer-recruitment-kolkata-2026/",
+   "notification": "https://jobsinkolkata.in/job/tcs-full-stack-engineer-recruitment-kolkata-2026/",
+   "detail": true
+  },
+  {
+   "id": "b36e3846a891",
+   "title": "WBPSC Livestock Development Assistant Recruitment 2026 – 270 Permanent Government Vacancies in West Bengal | Madhyamik Pass with Training Certificate Public Service Commission, West Bengal (WBPSC) · Last date 2026-12-27",
+   "sector": "Government",
+   "level": "State",
+   "state": "West Bengal",
+   "district": "",
+   "area": [
+    "Kolkata"
+   ],
+   "quals": [],
+   "age_min": 18,
+   "age_max": 45,
+   "last_date": "2027-12-26",
+   "posted": "2026-12-22",
+   "source": "Jobs in Kolkata",
+   "link": "https://jobsinkolkata.in/job/wbpsc-livestock-development-assistant-recruitment-2026/",
+   "notification": "https://www.exambangla.com/wp-content/uploads/2026/11/Ad_20261130150624_Detailed_Advt_Livestock_Development_Assistant-23_2024.pdf",
+   "detail": true
+  },
+  {
+   "id": "63eb49e349dc",
+   "title": "NHPC Trainee Engineer Recruitment 2026 – Apply Online for 205 Civil, Electrical & Mechanical Engineering Posts NHPC Limited & NHDC Limited · Last date 2026-12-26",
+   "sector": "Government",
+   "level": "Other",
+   "state": "West Bengal",
+   "district": "",
+   "area": [
+    "Kolkata"
+   ],
+   "quals": [
+    "B.Tech / BE"
+   ],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2026-12-26",
+   "posted": "2026-12-22",
+   "source": "Jobs in Kolkata",
+   "link": "https://jobsinkolkata.in/job/nhpc-trainee-engineer-recruitment-2026-205-posts/",
+   "notification": "https://www.nhpcindia.com/assests/pzi_public/job/details_1795520940_9576.pdf",
+   "detail": true
+  },
+  {
+   "id": "2a9c214a3849",
+   "title": "BHEL Recruitment 2027 – Apply Online for 415 Engineer, Executive & Supervisor Trainee Posts Bharat Heavy Electricals Limited (BHEL) · Last date 2026-12-28",
+   "sector": "Government",
+   "level": "Central",
+   "state": "West Bengal",
+   "district": "",
+   "area": [
+    "Kolkata"
+   ],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2028-12-26",
+   "posted": "2026-12-22",
+   "source": "Jobs in Kolkata",
+   "link": "https://jobsinkolkata.in/job/bhel-recruitment-2027-engineer-executive-supervisor-trainee-415-posts/",
+   "notification": "https://careers.bhel.in/et_st_2027/ET%20Detailed%20AD%202026.pdf",
+   "detail": true
+  },
+  {
+   "id": "e90fa5f9b116",
+   "title": "Durgapur Jobs",
+   "sector": "Government",
+   "level": "Other",
+   "state": "West Bengal",
+   "district": "",
+   "area": [
+    "Hooghly",
+    "Howrah",
+    "Kolkata",
+    "Paschim Medinipur",
+    "Purba Medinipur"
+   ],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": null,
+   "posted": "2026-12-22",
+   "source": "Jobs in Kolkata",
+   "link": "https://jobsinkolkata.in/district/durgapur/",
+   "notification": "https://jobsinkolkata.in/district/durgapur/",
+   "detail": true
+  },
+  {
+   "id": "b12a5044a4d1",
+   "title": "Kolkata Jobs",
+   "sector": "Government",
+   "level": "Other",
+   "state": "West Bengal",
+   "district": "",
+   "area": [
+    "Hooghly",
+    "Howrah",
+    "Kolkata",
+    "Paschim Medinipur",
+    "Purba Medinipur"
+   ],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": null,
+   "posted": "2026-12-22",
+   "source": "Jobs in Kolkata",
+   "link": "https://jobsinkolkata.in/district/kolkata/",
+   "notification": "https://jobsinkolkata.in/district/kolkata/",
+   "detail": true
   },
   {
    "id": "ca18ffc60914",
