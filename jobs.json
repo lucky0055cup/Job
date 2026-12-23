@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T20:45:52+00:00",
+ "updated": "2026-12-23T01:11:17+00:00",
  "sources": [
   {
    "source": "FreeJobAlert",
@@ -48,8 +48,8 @@
   },
   {
    "source": "IBPS",
-   "items": 6,
-   "error": null
+   "items": 0,
+   "error": "<urlopen error [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1011)>"
   },
   {
    "source": "UCO Bank",
@@ -84,7 +84,7 @@
   {
    "source": "Eastern Railway RRC",
    "items": 0,
-   "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>"
+   "error": null
   },
   {
    "source": "RRB Kolkata",
@@ -178,6 +178,24 @@
   }
  ],
  "jobs": [
+  {
+   "id": "767475b0b914",
+   "title": "USO/PRL Junior Research Fellow Recruitment 2026 – Walkin",
+   "sector": "Private",
+   "level": "N/A",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": 26,
+   "last_date": "2026-12-30",
+   "posted": "2026-12-23",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/uso-prl-junior-research-fellow-jrf-recruitment-2026-3093309",
+   "notification": "https://www.prl.res.in/~notices/websitedocs/2026/12/21/ADVT.NO._192026_JRF,_USO,_UDAIPUR__UNDER_ANRF_PROJECT-21-12-2026-15-43-33.pdf",
+   "detail": true
+  },
   {
    "id": "6d759bf833bf",
    "title": "Raigarh PMAY-G Eligible/Ineligible List 2026 Out - Download Block Coordinator & Data Entry Operator PDF",
@@ -12181,26 +12199,6 @@
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/kmb-registering-authority-recruitment-2026-3091858",
    "notification": "https://cmd.kerala.gov.in/wp-content/uploads/2026/12/KERALA-MARITIME-BOARD-notification.pdf",
-   "detail": true
-  },
-  {
-   "id": "8bc1f5c1d377",
-   "title": "JEE Mains Registration 2027 Closed - Apply Online for Session 1, Last Date, Fees and Eligibility",
-   "sector": "Government",
-   "level": "Central",
-   "state": "",
-   "district": "",
-   "area": [],
-   "quals": [
-    "B.Tech / BE"
-   ],
-   "age_min": null,
-   "age_max": null,
-   "last_date": "2026-11-22",
-   "posted": "2026-12-18",
-   "source": "FreeJobAlert",
-   "link": "https://www.freejobalert.com/articles/jee-mains-registration-2027-3077117",
-   "notification": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/202610241890224107.pdf",
    "detail": true
   },
   {
@@ -33948,24 +33946,6 @@
    "detail": true
   },
   {
-   "id": "27756554c5ba",
-   "title": "UPESSC UP Principal Admit Card 2027 for 1475 Post",
-   "sector": "Government",
-   "level": "Central",
-   "state": "Uttar Pradesh",
-   "district": "",
-   "area": [],
-   "quals": [],
-   "age_min": null,
-   "age_max": null,
-   "last_date": "2026-11-22",
-   "posted": "2026-12-12",
-   "source": "RojgarResult",
-   "link": "https://rojgarresult.com/upessc-up-principal-2026/",
-   "notification": "https://doc.sarkariresults.org.in/UPESSC_Principal_Notification_2026.pdf",
-   "detail": true
-  },
-  {
    "id": "ac71b2bfa702",
    "title": "Employment News Pdf Download: 12 to 18 December 2026 Week Job Notifications",
    "sector": "Government",
@@ -45813,32 +45793,6 @@
    "source": "India Government Jobs",
    "link": "https://www.indgovtjobs.in/search/label/Delhi%20Jobs",
    "notification": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advt_06_2026_j_e_electrical_mts_1.pdf",
-   "detail": true
-  },
-  {
-   "id": "1bbf05e1cd5c",
-   "title": "Goa Jobs",
-   "sector": "Government",
-   "level": "State",
-   "state": "Goa",
-   "district": "",
-   "area": [],
-   "quals": [
-    "10th Pass",
-    "12th Pass",
-    "ITI",
-    "Diploma",
-    "Graduate",
-    "Post Graduate",
-    "B.Tech / BE"
-   ],
-   "age_min": null,
-   "age_max": 45,
-   "last_date": "2026-11-22",
-   "posted": "2026-12-10",
-   "source": "India Government Jobs",
-   "link": "https://www.indgovtjobs.in/search/label/Goa%20Jobs",
-   "notification": "https://www.nitgoa.ac.in/uploads/faculty_recruitment2026/Advt_Faculty%20_%20Recruitment%2031august2026.pdf",
    "detail": true
   },
   {
