@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T21:10:51+00:00",
+ "updated": "2026-12-24T01:46:14+00:00",
  "sources": [
   {
    "source": "FreeJobAlert",
@@ -8,13 +8,13 @@
   },
   {
    "source": "SarkariResult",
-   "items": 0,
-   "error": "HTTP Error 403: Forbidden"
+   "items": 10,
+   "error": null
   },
   {
    "source": "RojgarResult",
-   "items": 10,
-   "error": null
+   "items": 0,
+   "error": "HTTP Error 403: Forbidden"
   },
   {
    "source": "SarkariNaukriBlog",
@@ -48,8 +48,8 @@
   },
   {
    "source": "IBPS",
-   "items": 0,
-   "error": "<urlopen error [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1011)>"
+   "items": 13,
+   "error": null
   },
   {
    "source": "UCO Bank",
@@ -163,8 +163,8 @@
   },
   {
    "source": "Jobs in Kolkata",
-   "items": 46,
-   "error": null
+   "items": 0,
+   "error": "<urlopen error [Errno 101] Network is unreachable>"
   },
   {
    "source": "FreeJobAlert (home)",
@@ -173,11 +173,47 @@
   },
   {
    "source": "India Government Jobs",
-   "items": 98,
-   "error": null
+   "items": 0,
+   "error": "HTTP Error 429: Too Many Requests"
   }
  ],
  "jobs": [
+  {
+   "id": "78165f90ed38",
+   "title": "AIIMS Delhi Project Technical Support III (Radiology) Recruitment 2026 – Apply Online",
+   "sector": "Government",
+   "level": "Central",
+   "state": "Delhi",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2027-01-04",
+   "posted": "2026-12-24",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/aiims-delhi-project-technical-support-iii-radiology-recruitment-2026-3093747",
+   "notification": "https://www.aiims.edu/images/pdf/recruitment/advertisement/irch-23-12-26.pdf",
+   "detail": true
+  },
+  {
+   "id": "d3ee9207e42c",
+   "title": "AIIMS Project Research Scientist III (Obstetrics and Gynaecology) Recruitment 2026 – Apply Online",
+   "sector": "Government",
+   "level": "Central",
+   "state": "Delhi",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2027-01-06",
+   "posted": "2026-12-24",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/aiims-project-research-scientist-iii-non-medical-recruitment-2026-3093745",
+   "notification": "https://www.aiims.edu/images/pdf/recruitment/advertisement/gyne-23-12-26.pdf",
+   "detail": true
+  },
   {
    "id": "767475b0b914",
    "title": "USO/PRL Junior Research Fellow Recruitment 2026 – Walkin",
@@ -4804,6 +4840,62 @@
    "source": "India Government Jobs",
    "link": "https://www.indgovtjobs.in/search?updated-max=2026-12-23T17:59:00%2B05:30&max-results=10",
    "notification": "https://nitw.ac.in/media/media_library/2026/12/Advt._No._04_of_2026.pdf",
+   "detail": true
+  },
+  {
+   "id": "1ab11aa84077",
+   "title": "IIIT Pune Recruitment 2026 – Apply Online for 5 Intern, Junior Research Fellow and More Posts",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2027-01-05",
+   "posted": "2026-12-23",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/iiit-pune-recruitment-2026-intern-junior-research-fellow-3093743",
+   "notification": "https://cms.iiitp.ac.in/uploads/careers/documents/9080ce49f56dda22_CS_Meity_project_manpower_advertisement_23122026.pdf",
+   "detail": true
+  },
+  {
+   "id": "743fbc717f40",
+   "title": "UPESSC UPTET Online Form 2026 for February 2027 Exam",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2026-12-30",
+   "posted": "2026-12-23",
+   "source": "SarkariResult",
+   "link": "https://www.sarkariresult.com/2026/uptet-10-2026-feb27exam/",
+   "notification": "https://upessc.up.gov.in/Notice/3b60-2875-44ae-ea9b-0d5f.pdf",
+   "detail": true
+  },
+  {
+   "id": "fca98727590d",
+   "title": "BSEB Bihar DELED Admission Online Form 2027 | Extended",
+   "sector": "Government",
+   "level": "State",
+   "state": "Bihar",
+   "district": "",
+   "area": [],
+   "quals": [
+    "Teaching (B.Ed/TET)"
+   ],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2026-12-31",
+   "posted": "2026-12-23",
+   "source": "SarkariResult",
+   "link": "https://www.sarkariresult.com/2027/bihar-bseb-deled-dec27/",
+   "notification": "https://deledregistration.cbrt.co.in./DElEd%202027%20Advt%20English.pdf",
    "detail": true
   },
   {
