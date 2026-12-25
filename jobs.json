@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T21:25:39+00:00",
+ "updated": "2026-12-25T01:39:23+00:00",
  "sources": [
   {
    "source": "FreeJobAlert",
@@ -48,8 +48,8 @@
   },
   {
    "source": "IBPS",
-   "items": 0,
-   "error": "<urlopen error [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1011)>"
+   "items": 12,
+   "error": null
   },
   {
    "source": "UCO Bank",
@@ -173,11 +173,29 @@
   },
   {
    "source": "India Government Jobs",
-   "items": 99,
-   "error": null
+   "items": 0,
+   "error": "HTTP Error 429: Too Many Requests"
   }
  ],
  "jobs": [
+  {
+   "id": "124bf2bc9ff1",
+   "title": "AIIMS Deoghar Recruitment 2026 – Walkin for 4 Research Associate, Field Investigator Posts",
+   "sector": "Private",
+   "level": "N/A",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2027-01-08",
+   "posted": "2026-12-25",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/aiims-deoghar-recruitment-2026-field-investigator-research-associate-3094214",
+   "notification": "https://www.aiimsdeoghar.edu.in/Content/resources/document/Recruitment/bridge_abpmjay_recruitment_notification_24122026045749877.pdf",
+   "detail": true
+  },
   {
    "id": "78165f90ed38",
    "title": "AIIMS Delhi Project Technical Support III (Radiology) Recruitment 2026 – Apply Online",
@@ -5015,6 +5033,100 @@
    "detail": true
   },
   {
+   "id": "d1fefe282f4a",
+   "title": "MPPSC State Service Examination 2027 Recruitment 2026 – Apply Online for 361 Posts",
+   "sector": "Government",
+   "level": "State",
+   "state": "Madhya Pradesh",
+   "district": "",
+   "area": [],
+   "quals": [
+    "Graduate"
+   ],
+   "age_min": 21,
+   "age_max": 40,
+   "last_date": "2027-01-08",
+   "posted": "2026-12-24",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/mppsc-state-service-examination-2027-recruitment-2026-3094212",
+   "notification": "https://mppsc.mp.gov.in/uploads/advertisement/Advt_State_Service_Exam_2027_Dated_24_12_2026.pdf",
+   "detail": true
+  },
+  {
+   "id": "fc680786db72",
+   "title": "MPPSC Recruitment 2026 – Apply Online for 36 Assistant Conservator of Forest, Forest Ranger Posts",
+   "sector": "Government",
+   "level": "State",
+   "state": "Madhya Pradesh",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2027-01-08",
+   "posted": "2026-12-24",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/mppsc-recruitment-2026-assistant-conservator-of-forest-ranger-3094210",
+   "notification": "https://mppsc.mp.gov.in/uploads/advertisement/Advt_State_Forest_Service_Examination_2027_Dated_24_12_2026.pdf",
+   "detail": true
+  },
+  {
+   "id": "7484157ade00",
+   "title": "IIT Jammu Junior Research Fellow (JRF) (Electrical Engineering) Recruitment 2026 – Apply Online",
+   "sector": "Government",
+   "level": "State",
+   "state": "Jammu & Kashmir",
+   "district": "",
+   "area": [],
+   "quals": [
+    "B.Tech / BE"
+   ],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2027-01-16",
+   "posted": "2026-12-24",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/iit-jammu-junior-research-fellow-jrf-electrical-recruitment-2026-3094208",
+   "notification": "https://www.iitjammu.ac.in/Advertisements/Contract/2026/IITJMURP-100405A-73.pdf",
+   "detail": true
+  },
+  {
+   "id": "4e4c60ae9785",
+   "title": "IIIT Naya Raipur Project Assistant Recruitment 2026 – Walkin",
+   "sector": "Private",
+   "level": "N/A",
+   "state": "Chhattisgarh",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2027-01-08",
+   "posted": "2026-12-24",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/iiit-naya-raipur-project-assistant-accounts-recruitment-2026-3094206",
+   "notification": "https://www.iiitnr.ac.in/sites/default/files/employment_documents/Project_Assistant_Accounts_Walk_in_Interview.pdf",
+   "detail": true
+  },
+  {
+   "id": "ff47e996fbc1",
+   "title": "WMD Uttarakhand Recruitment 2026 – Apply Online for 5 Consultant, Hydro-Geologist and More Posts",
+   "sector": "Government",
+   "level": "State",
+   "state": "Uttarakhand",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2027-01-08",
+   "posted": "2026-12-24",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/wmd-uttarakhand-recruitment-2026-consultant-hydro-geologist-3094204",
+   "notification": "https://wmduk.gov.in/TOR/UCRRFP/Dec2026/advt_ucrrfpdec_2026.pdf",
+   "detail": true
+  },
+  {
    "id": "767475b0b914",
    "title": "USO/PRL Junior Research Fellow Recruitment 2026 – Walkin",
    "sector": "Private",
@@ -5300,24 +5412,6 @@
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/jnu-senior-research-fellow-recruitment-2026-3093407",
    "notification": "https://jnu.ac.in/sites/default/files/career/ApplicationForm-SRF-AKSarkar-Dec%2026.pdf",
-   "detail": true
-  },
-  {
-   "id": "86fb26840138",
-   "title": "KEA Prison Department Score List 2026 Out - Download Warder and Instructor Marks List PDF",
-   "sector": "Government",
-   "level": "State",
-   "state": "Karnataka",
-   "district": "",
-   "area": [],
-   "quals": [],
-   "age_min": null,
-   "age_max": null,
-   "last_date": "2026-11-24",
-   "posted": "2026-12-23",
-   "source": "FreeJobAlert",
-   "link": "https://www.freejobalert.com/articles/kea-prison-department-score-list-2026-3093405",
-   "notification": "https://cetonline.karnataka.gov.in/keawebentry456/pdrrpc2026/ProvisionalRPC_Warder_ScoreList22122026english.pdf",
    "detail": true
   },
   {
@@ -24548,24 +24642,6 @@
    "detail": true
   },
   {
-   "id": "9c525b4c5b5c",
-   "title": "Supreme Court of India SCI Court Assistant Technical Admit Card 2026",
-   "sector": "Government",
-   "level": "Other",
-   "state": "",
-   "district": "",
-   "area": [],
-   "quals": [],
-   "age_min": null,
-   "age_max": null,
-   "last_date": "2026-11-24",
-   "posted": "2026-12-18",
-   "source": "SarkariResult",
-   "link": "https://www.sarkariresult.com/2026/supreme-court-of-india-cat-nov26/",
-   "notification": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026121880.pdf",
-   "detail": true
-  },
-  {
    "id": "5be75847a6e3",
    "title": "UP Saharanpur ECCE Educator Online Form 2026",
    "sector": "Government",
@@ -26409,24 +26485,6 @@
    "detail": true
   },
   {
-   "id": "225e95bfd3ba",
-   "title": "RSSB Computer Instructor DV Notice 2026 Released - Check Candidates List & Physical DV Date",
-   "sector": "Government",
-   "level": "State",
-   "state": "Rajasthan",
-   "district": "",
-   "area": [],
-   "quals": [],
-   "age_min": null,
-   "age_max": null,
-   "last_date": "2026-11-24",
-   "posted": "2026-12-17",
-   "source": "FreeJobAlert",
-   "link": "https://www.freejobalert.com/articles/rssb-computer-instructor-dv-notice-2026-3086864",
-   "notification": "https://rssb.rajasthan.gov.in/storage/news_item/1797422080.pdf",
-   "detail": true
-  },
-  {
    "id": "d0a7bfbad26f",
    "title": "PAU Chowkidar Syllabus 2026 Out - Download Punjabi Qualifying Test Pattern PDF",
    "sector": "Government",
@@ -27954,26 +28012,6 @@
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/jk-anganwadi-sangini-anganwadi-worker-recruitment-2026-3091634",
    "notification": "https://cdn.s3waas.gov.in/s3884d247c6f65a96a7da4d1105d584ddd/uploads/2026/12/17974889515103.pdf",
-   "detail": true
-  },
-  {
-   "id": "e4caf6613420",
-   "title": "AILET 2027 Result Out - Download BA LLB & LLM Scorecard, All India Rank at nationallawuniversitydelhi.in",
-   "sector": "Government",
-   "level": "Central",
-   "state": "",
-   "district": "",
-   "area": [],
-   "quals": [
-    "Law"
-   ],
-   "age_min": null,
-   "age_max": null,
-   "last_date": "2026-11-24",
-   "posted": "2026-12-17",
-   "source": "FreeJobAlert",
-   "link": "https://www.freejobalert.com/articles/ailet-2027-result-3091632",
-   "notification": "https://nationallawuniversitydelhi.in/notification/Final%20Answer%20Keys%20%E2%80%93%20All%20India%20Law%20Entrance%20Test%20%28AILET%29%202027.pdf",
    "detail": true
   },
   {
