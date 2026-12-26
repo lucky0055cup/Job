@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T21:29:41+00:00",
+ "updated": "2026-12-26T01:40:50+00:00",
  "sources": [
   {
    "source": "FreeJobAlert",
@@ -8,13 +8,13 @@
   },
   {
    "source": "SarkariResult",
-   "items": 0,
-   "error": "HTTP Error 403: Forbidden"
+   "items": 10,
+   "error": null
   },
   {
    "source": "RojgarResult",
-   "items": 10,
-   "error": null
+   "items": 0,
+   "error": "HTTP Error 403: Forbidden"
   },
   {
    "source": "SarkariNaukriBlog",
@@ -48,8 +48,8 @@
   },
   {
    "source": "IBPS",
-   "items": 0,
-   "error": "<urlopen error [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1011)>"
+   "items": 12,
+   "error": null
   },
   {
    "source": "UCO Bank",
@@ -163,8 +163,8 @@
   },
   {
    "source": "Jobs in Kolkata",
-   "items": 47,
-   "error": null
+   "items": 0,
+   "error": "<urlopen error [Errno 101] Network is unreachable>"
   },
   {
    "source": "FreeJobAlert (home)",
@@ -768,6 +768,62 @@
    "source": "India Government Jobs",
    "link": "https://www.indgovtjobs.in/search/label/Goa%20Jobs",
    "notification": "https://www.indgovtjobs.in/search/label/Goa%20Jobs",
+   "detail": true
+  },
+  {
+   "id": "1b7c07420b91",
+   "title": "VAMNICOM Consultant Recruitment 2026 – Apply Offline",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2027-01-12",
+   "posted": "2026-12-25",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/vamnicom-consultant-recruitment-2026-3094246",
+   "notification": "https://vamnicom.gov.in/uploads/pdf/44700d698aff47e7a09f4c04b05d37b0.pdf",
+   "detail": true
+  },
+  {
+   "id": "f21606dcd7b0",
+   "title": "Kasturba Gandhi Balika School KGBV Deoria Various Post Recruitment 2026",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2027-01-08",
+   "posted": "2026-12-25",
+   "source": "SarkariResult",
+   "link": "https://www.sarkariresult.com/2026/kgbv-deoria-dec26/",
+   "notification": "https://rojgarresult.com/wp-content/uploads/2026/12/kgbv-deoria-form-2027.pdf",
+   "detail": true
+  },
+  {
+   "id": "85113c7f34da",
+   "title": "AWES Army Public School CET Admission Online Form 2027",
+   "sector": "Government",
+   "level": "Central",
+   "state": "",
+   "district": "",
+   "area": [
+    "Kolkata"
+   ],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2027-01-20",
+   "posted": "2026-12-25",
+   "source": "SarkariResult",
+   "link": "https://www.sarkariresult.com/2027/awes-army-public-school-cet-jan27/",
+   "notification": "https://www.sarkariresult.com/",
    "detail": true
   },
   {
@@ -5701,6 +5757,60 @@
    "detail": true
   },
   {
+   "id": "62cca9101e26",
+   "title": "Kendriya Vidyalaya KVS Class 1 Admissions Online Form 2027",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2027-01-23",
+   "posted": "2026-12-24",
+   "source": "SarkariResult",
+   "link": "https://www.sarkariresult.com/2027/kvs-class-1-admissions-2027/",
+   "notification": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122418.pdf",
+   "detail": true
+  },
+  {
+   "id": "3d9130aefdc3",
+   "title": "UPSRTC Bus Conductor Online Form 2027 for 4087 Post",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2027-01-08",
+   "posted": "2026-12-24",
+   "source": "SarkariResult",
+   "link": "https://www.sarkariresult.com/2027/upsrtc-conductor-all-district/",
+   "notification": "https://upsrtc.up.gov.in/site/writereaddata/UploadNews/corrigendum/pdf/C_202612241646559255.pdf",
+   "detail": true
+  },
+  {
+   "id": "1c2d9ec39fbc",
+   "title": "IIM Sambalpur Various Post Online Form 2026",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": 30,
+   "age_max": 55,
+   "last_date": "2027-01-11",
+   "posted": "2026-12-24",
+   "source": "SarkariResult",
+   "link": "https://www.sarkariresult.com/2026/iim-sambalpur-various-dec-2026/",
+   "notification": "https://iimsambalpur.ac.in/uploads/documents/20261218055755_08dedc48fae70446.pdf",
+   "detail": true
+  },
+  {
    "id": "767475b0b914",
    "title": "USO/PRL Junior Research Fellow Recruitment 2026 – Walkin",
    "sector": "Private",
@@ -10577,24 +10687,6 @@
    "detail": true
   },
   {
-   "id": "4e8803b320e6",
-   "title": "KEA KREIS Answer Key 2026 Out - Download Provisional Answer Key PDF and Raise Objections",
-   "sector": "Government",
-   "level": "Other",
-   "state": "",
-   "district": "",
-   "area": [],
-   "quals": [],
-   "age_min": null,
-   "age_max": null,
-   "last_date": "2026-11-25",
-   "posted": "2026-12-22",
-   "source": "FreeJobAlert",
-   "link": "https://www.freejobalert.com/articles/kea-kreis-answer-key-2026-3083704",
-   "notification": "https://cetonline.karnataka.gov.in/keawebentry456/kreiskk2026/20261221221604_KKkannada.pdf",
-   "detail": true
-  },
-  {
    "id": "2521409a5e13",
    "title": "MNNIT Allahabad Field Investigator Recruitment 2026 – Apply Online",
    "sector": "Government",
@@ -13326,24 +13418,6 @@
    "detail": true
   },
   {
-   "id": "42a9c0946b49",
-   "title": "Supreme Court of India Junior Court Attendant Admit Card 2026",
-   "sector": "Government",
-   "level": "Other",
-   "state": "",
-   "district": "",
-   "area": [],
-   "quals": [],
-   "age_min": null,
-   "age_max": null,
-   "last_date": "2026-11-25",
-   "posted": "2026-12-22",
-   "source": "SarkariResult",
-   "link": "https://www.sarkariresult.com/2026/supreme-court-of-india-jca-oct26/",
-   "notification": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026122297.pdf",
-   "detail": true
-  },
-  {
    "id": "925f99931e9b",
    "title": "APSC Assistant Accounts Officer Online Form 2026",
    "sector": "Government",
@@ -14531,24 +14605,6 @@
    "source": "RojgarResult",
    "link": "https://rojgarresult.com/crpf-para-medical-staff-2027/",
    "notification": "https://rect.crpf.gov.in/Upload/Recruitment/NOTICE_FOR_RECRUITMENT_OF_PARA_MEDICAL_STAFF_IN_CRPF_340122026-630.pdf",
-   "detail": true
-  },
-  {
-   "id": "02abbaeb6d71",
-   "title": "SCI Junior Court Attendant Admit Card 2026 for 130 Post",
-   "sector": "Government",
-   "level": "Central",
-   "state": "",
-   "district": "",
-   "area": [],
-   "quals": [],
-   "age_min": null,
-   "age_max": null,
-   "last_date": "2026-11-25",
-   "posted": "2026-12-22",
-   "source": "RojgarResult",
-   "link": "https://rojgarresult.com/sci-junior-court-attendant-2026/",
-   "notification": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/10/2026101560.pdf",
    "detail": true
   },
   {
@@ -26780,26 +26836,6 @@
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/aiims-delhi-junior-resident-recruitment-2026-3091403",
    "notification": "https://rrpdocuments.aiimsexams.ac.in/1797432885157-761401498.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAVRUVRLXWMSLVSAP7%2F20261217%2Fap-south-1%2Fs3%2Faws4_request&amp;X-Amz-Date=20261217T063034Z&amp;X-Amz-Expires=604800&amp;X-Amz-Signature=7504e6716958562be51b8cab7f92cef49cc3c19d12eebe82bbda6e3db32a64f6&amp;X-Amz-SignedHeaders=host&amp;response-content-type=application%2Fpdf",
-   "detail": true
-  },
-  {
-   "id": "1df3706e13e0",
-   "title": "RRB Station Master Exam Date 2026 Out - Download CBT Tentative Schedule Notice PDF (CEN 08/2026)",
-   "sector": "Government",
-   "level": "Central",
-   "state": "",
-   "district": "",
-   "area": [],
-   "quals": [
-    "Post Graduate"
-   ],
-   "age_min": 20,
-   "age_max": 33,
-   "last_date": "2026-11-25",
-   "posted": "2026-12-17",
-   "source": "FreeJobAlert",
-   "link": "https://www.freejobalert.com/articles/rrb-station-master-exam-date-2026-3091389",
-   "notification": "https://www.freejobalert.com/articles/htet-special-teacher-notification-2027-3091358",
    "detail": true
   },
   {
