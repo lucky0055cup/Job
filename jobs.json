@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T19:38:54+00:00",
+ "updated": "2026-12-26T23:29:51+00:00",
  "sources": [
   {
    "source": "FreeJobAlert",
@@ -8,13 +8,13 @@
   },
   {
    "source": "SarkariResult",
-   "items": 10,
-   "error": null
+   "items": 0,
+   "error": "HTTP Error 403: Forbidden"
   },
   {
    "source": "RojgarResult",
-   "items": 0,
-   "error": "HTTP Error 403: Forbidden"
+   "items": 10,
+   "error": null
   },
   {
    "source": "SarkariNaukriBlog",
@@ -48,8 +48,8 @@
   },
   {
    "source": "IBPS",
-   "items": 12,
-   "error": null
+   "items": 0,
+   "error": "<urlopen error [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1011)>"
   },
   {
    "source": "UCO Bank",
@@ -163,8 +163,8 @@
   },
   {
    "source": "Jobs in Kolkata",
-   "items": 0,
-   "error": "<urlopen error [Errno 101] Network is unreachable>"
+   "items": 50,
+   "error": null
   },
   {
    "source": "FreeJobAlert (home)",
@@ -173,8 +173,8 @@
   },
   {
    "source": "India Government Jobs",
-   "items": 119,
-   "error": null
+   "items": 0,
+   "error": "HTTP Error 429: Too Many Requests"
   }
  ],
  "jobs": [
@@ -3034,6 +3034,152 @@
    "source": "India Government Jobs",
    "link": "https://www.indgovtjobs.in/search?updated-max=2026-12-26T10:42:00%2B05:30&max-results=10",
    "notification": "https://drive.google.com/file/d/1vioiQX5C63RJNiCMPbWkFRfY45mUgNkk/view?usp=sharing",
+   "detail": true
+  },
+  {
+   "id": "486743d4b557",
+   "title": "Deshbandhu College Assistant Professor Recruitment 2026 – Walkin",
+   "sector": "Government",
+   "level": "State",
+   "state": "Delhi",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2027-01-15",
+   "posted": "2026-12-26",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/deshbandhu-college-recruitment-2026-assistant-professor-guest-faculty-3094407",
+   "notification": "https://www.deshbandhucollege.ac.in/pdf/Walk-in-interview%20for%20appointment%20of%20guest%20faculty%20advetisement.pdf",
+   "detail": true
+  },
+  {
+   "id": "98e38d054954",
+   "title": "SVIMS Faculty Recruitment 2026 – Apply Offline for 76 Professor, Associate & Assistant Professor Posts",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": 58,
+   "last_date": "2027-01-20",
+   "posted": "2026-12-26",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/svims-recruitment-2026-assistant-professor-3094405",
+   "notification": "https://svimstpt.ap.nic.in/jobs_files/facultynoti-27122026.pdf",
+   "detail": true
+  },
+  {
+   "id": "c0b551663fb6",
+   "title": "MHC Recruitment 2026 – Apply Online for 143 Photocopier Operator, Junior Transcriptor and More Posts",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2027-01-27",
+   "posted": "2026-12-26",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/mhc-recruitment-2026-photocopier-operator-junior-transcriptor-3094403",
+   "notification": "https://www.mhc.tn.gov.in/recruitment/docs/NOTIFICATION%20for%20Junior%20Transcriptor,%20Bearer,%20Transport%20Assistant%20-2026.pdf",
+   "detail": true
+  },
+  {
+   "id": "43c28a60b995",
+   "title": "Sahara Refund Portal Online Registration Claim Form 2026",
+   "sector": "Government",
+   "level": "State",
+   "state": "Uttar Pradesh",
+   "district": "",
+   "area": [
+    "Kolkata"
+   ],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": null,
+   "posted": "2026-12-26",
+   "source": "RojgarResult",
+   "link": "https://rojgarresult.com/sahara-refund-portal/",
+   "notification": "https://mocrefund.crcs.gov.in/uploads/SC%20Order%20dated%2029th%20March2023.pdf",
+   "detail": true
+  },
+  {
+   "id": "dc79aeedb55a",
+   "title": "CIHTS Sarnath Non Teaching Posts Online Form 2026",
+   "sector": "Government",
+   "level": "Central",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": 30,
+   "age_max": 40,
+   "last_date": "2026-12-28",
+   "posted": "2026-12-26",
+   "source": "RojgarResult",
+   "link": "https://rojgarresult.com/cihts-sarnath-non-teaching-2026/",
+   "notification": "https://cihts.ac.in/wp-content/uploads/2026/11/Advertisement-02_2026.pdf",
+   "detail": true
+  },
+  {
+   "id": "d23b35aa78c9",
+   "title": "BOB Manager and Company Secretariat Online Form 2026 for 105 Post",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": 23,
+   "age_max": 25,
+   "last_date": "2026-12-28",
+   "posted": "2026-12-26",
+   "source": "RojgarResult",
+   "link": "https://rojgarresult.com/bob-manager-company-secretariat-2026/",
+   "notification": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-12/Detailed-Advertisement-07-26.pdf",
+   "detail": true
+  },
+  {
+   "id": "bf377db20d64",
+   "title": "BOB Various Post Online Form 2026 For 138 Post",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": 25,
+   "age_max": 33,
+   "last_date": "2026-12-28",
+   "posted": "2026-12-26",
+   "source": "RojgarResult",
+   "link": "https://rojgarresult.com/bob-various-post-2026/",
+   "notification": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-12/Detailed-Advertisement-07-25.pdf",
+   "detail": true
+  },
+  {
+   "id": "0a3624a88a70",
+   "title": "NPC Technical Assistant Online Form 2026",
+   "sector": "Government",
+   "level": "Central",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2026-12-28",
+   "posted": "2026-12-26",
+   "source": "RojgarResult",
+   "link": "https://rojgarresult.com/npc-technical-assistant-2026/",
+   "notification": "https://npcindia.gov.in/api/v1/careers/files/career_20261130063322_c35ee6eeeb0747b6b780383e9ebc8805.pdf",
    "detail": true
   },
   {
