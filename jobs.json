@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T16:55:16+00:00",
+ "updated": "2026-12-27T21:20:17+00:00",
  "sources": [
   {
    "source": "FreeJobAlert",
@@ -48,8 +48,8 @@
   },
   {
    "source": "IBPS",
-   "items": 12,
-   "error": null
+   "items": 0,
+   "error": "<urlopen error [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1011)>"
   },
   {
    "source": "UCO Bank",
@@ -84,7 +84,7 @@
   {
    "source": "Eastern Railway RRC",
    "items": 0,
-   "error": null
+   "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>"
   },
   {
    "source": "RRB Kolkata",
@@ -168,13 +168,13 @@
   },
   {
    "source": "FreeJobAlert (home)",
-   "items": 116,
+   "items": 114,
    "error": null
   },
   {
    "source": "India Government Jobs",
-   "items": 110,
-   "error": null
+   "items": 0,
+   "error": "HTTP Error 429: Too Many Requests"
   }
  ],
  "jobs": [
@@ -397,6 +397,42 @@
    "source": "India Government Jobs",
    "link": "https://www.indgovtjobs.in/search?updated-max=2026-12-27T19:35:00%2B05:30&max-results=10",
    "notification": "https://cetonline.karnataka.gov.in/keawebentry456/dsepuerpc2026/PU_RPC_NOTI_26112026kannada.pdf",
+   "detail": true
+  },
+  {
+   "id": "46877c3e3bb4",
+   "title": "Punjab and Haryana High Court Additional District & Sessions Judge Recruitment 2026 – Apply Online for 32 Posts",
+   "sector": "Government",
+   "level": "District",
+   "state": "Haryana",
+   "district": "Additional",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2027-01-31",
+   "posted": "2026-12-27",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/punjab-and-haryana-high-court-additional-district-recruitment-2026-3094423",
+   "notification": "https://highcourtchd.gov.in/sub_pages/left_menu/recruitments/judicialofficers/openings/advts_hsjs_28122026_ae710.pdf",
+   "detail": true
+  },
+  {
+   "id": "3f4a67ed9e0d",
+   "title": "Fr. Agnel College of Arts & Commerce Lower Divisional Clerk Recruitment 2026 – Apply Offline",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2027-01-27",
+   "posted": "2026-12-27",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/fr-agnel-college-of-arts-commerce-lower-divisional-recruitment-2026-3094421",
+   "notification": "https://www.fragnelcollege.edu.in/wp-content/uploads/2026/12/LDC-Vacancy-Examination.pdf?189db0=&amp;189db0=",
    "detail": true
   },
   {
