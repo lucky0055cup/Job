@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T02:48:44+00:00",
+ "updated": "2026-12-27T09:59:26+00:00",
  "sources": [
   {
    "source": "FreeJobAlert",
@@ -53,7 +53,7 @@
   },
   {
    "source": "UCO Bank",
-   "items": 19,
+   "items": 0,
    "error": null
   },
   {
@@ -128,7 +128,7 @@
   },
   {
    "source": "WBSEDCL",
-   "items": 0,
+   "items": 16,
    "error": null
   },
   {
@@ -178,6 +178,44 @@
   }
  ],
  "jobs": [
+  {
+   "id": "dafca1aebab6",
+   "title": "APCRDA Recruitment 2026 – Apply Online for 10 Principal Planner, Senior Planner and More Posts",
+   "sector": "Government",
+   "level": "State",
+   "state": "Andhra Pradesh",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2027-01-09",
+   "posted": "2026-12-27",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/apcrda-recruitment-2026-principal-planner-senior-planner-3094409",
+   "notification": "https://crda.ap.gov.in/apcrdacommuni/Media/APCRDADOCS/Careers/Notifications/ce7dbad1a05f41e49fc724086b71af5e.pdf",
+   "detail": true
+  },
+  {
+   "id": "15b406aa08c0",
+   "title": "JTET Answer Key 2026 Out - Download Jharkhand TET Paper 1 and 2 PDF",
+   "sector": "Government",
+   "level": "State",
+   "state": "Jharkhand",
+   "district": "",
+   "area": [],
+   "quals": [
+    "Teaching (B.Ed/TET)"
+   ],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2027-01-11",
+   "posted": "2026-12-27",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/jtet-answer-key-2026-3093515",
+   "notification": "https://www.freejobalert.com/articles/jtet-answer-key-2026-3093515",
+   "detail": true
+  },
   {
    "id": "5f4dc0523b0f",
    "title": "UP TGT Answer Key 2026 Out - Download Answer Key and Raise Objections at upessc.up.gov.in",
