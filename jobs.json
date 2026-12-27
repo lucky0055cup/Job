@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T23:29:51+00:00",
+ "updated": "2026-12-27T02:48:44+00:00",
  "sources": [
   {
    "source": "FreeJobAlert",
@@ -48,8 +48,8 @@
   },
   {
    "source": "IBPS",
-   "items": 0,
-   "error": "<urlopen error [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1011)>"
+   "items": 12,
+   "error": null
   },
   {
    "source": "UCO Bank",
@@ -128,7 +128,7 @@
   },
   {
    "source": "WBSEDCL",
-   "items": 16,
+   "items": 0,
    "error": null
   },
   {
@@ -61861,28 +61861,6 @@
    "source": "SarkariNaukriBlog",
    "link": "https://www.sarkarinaukriblog.com/2026/09/ssc-junior-engineer-recruitment.html",
    "notification": "https://www.sarkarinaukriblog.com/2026/09/ssc-junior-engineer-recruitment.html",
-   "detail": true
-  },
-  {
-   "id": "5ed2395ba778",
-   "title": "UPSC EPFO Fund Commissioner Recruitment Advt. No. 52/2026",
-   "sector": "Government",
-   "level": "Central",
-   "state": "Delhi",
-   "district": "",
-   "area": [],
-   "quals": [
-    "Diploma",
-    "Graduate",
-    "Law"
-   ],
-   "age_min": null,
-   "age_max": null,
-   "last_date": null,
-   "posted": "2026-08-28",
-   "source": "SarkariNaukriBlog",
-   "link": "https://www.sarkarinaukriblog.com/2026/08/upsc-epfo-fund-commissioner-recruitment.html",
-   "notification": "https://www.upsc.gov.in/sites/default/files/AdvtNo-52-2026-Special-Engl-210826.pdf",
    "detail": true
   }
  ]
