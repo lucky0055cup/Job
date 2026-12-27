@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T09:59:26+00:00",
+ "updated": "2026-12-27T16:55:16+00:00",
  "sources": [
   {
    "source": "FreeJobAlert",
@@ -53,7 +53,7 @@
   },
   {
    "source": "UCO Bank",
-   "items": 0,
+   "items": 19,
    "error": null
   },
   {
@@ -173,8 +173,8 @@
   },
   {
    "source": "India Government Jobs",
-   "items": 0,
-   "error": "HTTP Error 429: Too Many Requests"
+   "items": 110,
+   "error": null
   }
  ],
  "jobs": [
@@ -214,6 +214,189 @@
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/jtet-answer-key-2026-3093515",
    "notification": "https://www.freejobalert.com/articles/jtet-answer-key-2026-3093515",
+   "detail": true
+  },
+  {
+   "id": "eaba255995d9",
+   "title": "QISCET Recruitment 2026 – Walkin for 4 Professor, Associate Professor and More Posts",
+   "sector": "Private",
+   "level": "N/A",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [
+    "B.Tech / BE"
+   ],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2027-01-14",
+   "posted": "2026-12-27",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/qiscet-recruitment-2026-professor-associate-professor-3094419",
+   "notification": "https://qiscet.edu.in/qiscet/careers.php?job=assistant-professor&amp;apply=1",
+   "detail": true
+  },
+  {
+   "id": "2deaf9c27871",
+   "title": "Ludhiana District Court Recruitment 2026 – Apply Offline for 23 Peon, Process Server Posts",
+   "sector": "Government",
+   "level": "District",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2027-01-11",
+   "posted": "2026-12-27",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/ludhiana-district-court-recruitment-2026-peon-process-server-3094417",
+   "notification": "https://cdnbbsr.s3waas.gov.in/s3ec03cfcce0621b49c983991ead4c3d4d/uploads/2026/12/2026122787.pdf",
+   "detail": true
+  },
+  {
+   "id": "e4038cb090a0",
+   "title": "District and Sessions Judge, Ludhiana Process Server Recruitment 2026 – Apply Offline",
+   "sector": "Government",
+   "level": "District",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": 18,
+   "age_max": 35,
+   "last_date": "2027-01-11",
+   "posted": "2026-12-27",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/district-and-sessions-judge-ludhiana-process-server-recruitment-2026-3094415",
+   "notification": "https://cdnbbsr.s3waas.gov.in/s3ec03cfcce0621b49c983991ead4c3d4d/uploads/2026/12/2026122798.pdf",
+   "detail": true
+  },
+  {
+   "id": "d85ef05f0cbf",
+   "title": "IIT Kharagpur Junior Research Fellow (JRF) - Research Recruitment 2026 – Apply Online",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [
+    "Kharagpur"
+   ],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2027-01-10",
+   "posted": "2026-12-27",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/iit-kharagpur-junior-research-fellow-jrf-research-recruitment-2026-3094413",
+   "notification": "https://erp.iitkgp.ac.in/SricWeb/showAdvtFilePdf.htm?ref_no=IIT/SRIC/R/PWC/2026/107",
+   "detail": true
+  },
+  {
+   "id": "cb40a4b183e0",
+   "title": "Shri Hublal Adarsh Sanskrit Mahavidyalaya Teacher Modern Recruitment 2026 – Apply Offline",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [
+    "Teaching (B.Ed/TET)"
+   ],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2027-01-14",
+   "posted": "2026-12-27",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/shri-hublal-adarsh-sanskrit-mahavidyalaya-teacher-recruitment-2026-3094411",
+   "notification": "https://www.ssvv.ac.in/download/advt/advt-2026/hublal_smv_advt.pdf",
+   "detail": true
+  },
+  {
+   "id": "e5a16e9d0bdc",
+   "title": "India Seeds Recruitment 2026 - Apply Online for 177 Various Posts | Last Date 08-01-2027",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [
+    "8th Pass",
+    "10th Pass",
+    "Diploma",
+    "Graduate",
+    "Post Graduate"
+   ],
+   "age_min": 18,
+   "age_max": 30,
+   "last_date": "2027-01-08",
+   "posted": "2026-12-27",
+   "source": "India Government Jobs",
+   "link": "https://www.indgovtjobs.in/2026/12/india-seeds-recruitment.html",
+   "notification": "https://www.indiaseeds.com/career/2026Rec/RecAdv2026.pdf",
+   "detail": true
+  },
+  {
+   "id": "5007cadef9a6",
+   "title": "National Seeds Corporation Recruitment 2026 Detailed Notification PDF",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": null,
+   "posted": "2026-12-27",
+   "source": "India Government Jobs",
+   "link": "https://www.indiaseeds.com/career/2026Rec/RecAdv2026.pdf",
+   "notification": "https://www.indiaseeds.com/career/2026Rec/RecAdv2026.pdf",
+   "detail": true
+  },
+  {
+   "id": "2f758bffdfff",
+   "title": "Download Notification",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": null,
+   "posted": "2026-12-27",
+   "source": "India Government Jobs",
+   "link": "https://drive.google.com/file/d/1kjGDVfHGtbEmcWcWBCfqPXsxKHjRc9Sx/view?usp=sharing",
+   "notification": "https://drive.google.com/file/d/1kjGDVfHGtbEmcWcWBCfqPXsxKHjRc9Sx/view?usp=sharing",
+   "detail": true
+  },
+  {
+   "id": "280113a770fe",
+   "title": "Older Posts",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [
+    "8th Pass",
+    "10th Pass",
+    "12th Pass",
+    "Graduate",
+    "Post Graduate",
+    "B.Tech / BE",
+    "Teaching (B.Ed/TET)",
+    "Law"
+   ],
+   "age_min": 20,
+   "age_max": 30,
+   "last_date": "2026-12-31",
+   "posted": "2026-12-27",
+   "source": "India Government Jobs",
+   "link": "https://www.indgovtjobs.in/search?updated-max=2026-12-27T19:35:00%2B05:30&max-results=10",
+   "notification": "https://cetonline.karnataka.gov.in/keawebentry456/dsepuerpc2026/PU_RPC_NOTI_26112026kannada.pdf",
    "detail": true
   },
   {
