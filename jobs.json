@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T21:20:17+00:00",
+ "updated": "2026-12-28T01:32:46+00:00",
  "sources": [
   {
    "source": "FreeJobAlert",
@@ -84,7 +84,7 @@
   {
    "source": "Eastern Railway RRC",
    "items": 0,
-   "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>"
+   "error": null
   },
   {
    "source": "RRB Kolkata",
@@ -433,6 +433,28 @@
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/fr-agnel-college-of-arts-commerce-lower-divisional-recruitment-2026-3094421",
    "notification": "https://www.fragnelcollege.edu.in/wp-content/uploads/2026/12/LDC-Vacancy-Examination.pdf?189db0=&amp;189db0=",
+   "detail": true
+  },
+  {
+   "id": "4cf5dd117ff8",
+   "title": "IIT Tirupati Junior Research Fellow Recruitment 2026 – Apply Online",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [
+    "Graduate",
+    "Post Graduate",
+    "B.Tech / BE"
+   ],
+   "age_min": null,
+   "age_max": 30,
+   "last_date": "2027-01-07",
+   "posted": "2026-12-27",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/iit-tirupati-junior-research-fellow-jrf-recruitment-2026-3094425",
+   "notification": "https://files.iittp.ac.in/2027/recruitment/project/AdvtIITTCSRC26-2717.pdf",
    "detail": true
   },
   {
@@ -23351,26 +23373,6 @@
    "detail": true
   },
   {
-   "id": "2136a989830b",
-   "title": "HTET Admit Card 2026 | Teacher Eligibility Test",
-   "sector": "Government",
-   "level": "State",
-   "state": "Haryana",
-   "district": "",
-   "area": [],
-   "quals": [
-    "Teaching (B.Ed/TET)"
-   ],
-   "age_min": null,
-   "age_max": null,
-   "last_date": "2026-11-27",
-   "posted": "2026-12-19",
-   "source": "RojgarResult",
-   "link": "https://rojgarresult.com/htet-2026/",
-   "notification": "https://bseh.org.in/uploads/files/b15973f37f27f95289237266da1a1898.pdf",
-   "detail": true
-  },
-  {
    "id": "cc86fdd85a98",
    "title": "UPSRTC Driver Recruitment 2026",
    "sector": "Government",
@@ -42081,27 +42083,6 @@
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/tmc-senior-resident-palliative-medicine-recruitment-2026-3081892",
    "notification": "https://www.freejobalert.com/articles/tmc-senior-resident-palliative-medicine-recruitment-2026-3081892",
-   "detail": true
-  },
-  {
-   "id": "02e25d3ab029",
-   "title": "ISI Recruitment 2026 – Apply Offline for 4 Specialist Doctor, Part Time Contractual Specialist Doctor Posts",
-   "sector": "Government",
-   "level": "Other",
-   "state": "",
-   "district": "",
-   "area": [],
-   "quals": [
-    "Post Graduate",
-    "Medical / Nursing"
-   ],
-   "age_min": null,
-   "age_max": null,
-   "last_date": "2026-11-27",
-   "posted": "2026-12-14",
-   "source": "FreeJobAlert",
-   "link": "https://www.freejobalert.com/articles/isi-recruitment-2026-specialist-doctor-psychological-counsellor-3081850",
-   "notification": "https://www.isical.ac.in/isical_web/admin/uploads/jobs/20261116_182352_7699f0_Detailed%20Advertisement-Final.pdf",
    "detail": true
   },
   {
