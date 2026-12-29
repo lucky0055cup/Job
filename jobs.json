@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T20:42:32+00:00",
+ "updated": "2026-12-29T03:33:24+00:00",
  "sources": [
   {
    "source": "FreeJobAlert",
@@ -69,7 +69,7 @@
   {
    "source": "NVS",
    "items": 0,
-   "error": "<urlopen error [Errno 101] Network is unreachable>"
+   "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
   },
   {
    "source": "IIEST Shibpur",
@@ -51768,26 +51768,6 @@
    "detail": true
   },
   {
-   "id": "07ade9e9687a",
-   "title": "UPESSC UP TGT Teacher Exam City Details 2026 for 17735 Post",
-   "sector": "Government",
-   "level": "Other",
-   "state": "",
-   "district": "",
-   "area": [],
-   "quals": [
-    "Teaching (B.Ed/TET)"
-   ],
-   "age_min": null,
-   "age_max": null,
-   "last_date": "2026-11-28",
-   "posted": "2026-12-12",
-   "source": "SarkariResult",
-   "link": "https://www.sarkariresult.com/2026/upessc-up-tgt-07-2026/",
-   "notification": "https://upessc.up.gov.in/Notice/47ad-baf9-4893-45ef-1f16.pdf",
-   "detail": true
-  },
-  {
    "id": "ae4a79c310d3",
    "title": "Sainik Bank Junior Officer Online Form 2026 for 43 Post",
    "sector": "Government",
@@ -54184,27 +54164,6 @@
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/iiser-kolkata-research-associate-ii-recruitment-2026-3089793",
    "notification": "https://www.iiserkol.ac.in/web/assets/advertisements/1796984802_adv_pbhadury_ra_dec_2026.pdf",
-   "detail": true
-  },
-  {
-   "id": "e851f41f0b37",
-   "title": "UPESSC UP TGT Exam City 2026 for 17735 Post",
-   "sector": "Government",
-   "level": "State",
-   "state": "Uttar Pradesh",
-   "district": "",
-   "area": [],
-   "quals": [
-    "Graduate",
-    "Teaching (B.Ed/TET)"
-   ],
-   "age_min": null,
-   "age_max": null,
-   "last_date": "2026-11-28",
-   "posted": "2026-12-11",
-   "source": "RojgarResult",
-   "link": "https://rojgarresult.com/upessc-up-tgt-2026/",
-   "notification": "https://upessc.up.gov.in/Notice/47ad-baf9-4893-45ef-1f16.pdf",
    "detail": true
   },
   {
