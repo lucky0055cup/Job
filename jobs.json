@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T20:21:04+00:00",
+ "updated": "2026-12-30T01:29:57+00:00",
  "sources": [
   {
    "source": "FreeJobAlert",
@@ -48,8 +48,8 @@
   },
   {
    "source": "IBPS",
-   "items": 0,
-   "error": "<urlopen error [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1011)>"
+   "items": 12,
+   "error": null
   },
   {
    "source": "UCO Bank",
@@ -128,7 +128,7 @@
   },
   {
    "source": "WBSEDCL",
-   "items": 16,
+   "items": 0,
    "error": null
   },
   {
@@ -178,6 +178,78 @@
   }
  ],
  "jobs": [
+  {
+   "id": "3a8588f380fc",
+   "title": "Nainital Bank Advisor - IT Recruitment 2026 – Apply Offline",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": 65,
+   "last_date": "2027-01-16",
+   "posted": "2026-12-30",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/nainital-bank-advisor-it-on-contract-recruitment-2026-3095049",
+   "notification": "https://www.nainitalbank.bank.in/admin/Uploads/Careers/Attachements/baefe4ae8f4a45929e2b4cb7d508c6a0.pdf",
+   "detail": true
+  },
+  {
+   "id": "ee8252166646",
+   "title": "AIIMS New Delhi Project Research Scientist I (Radiation Oncology) Recruitment 2026 – Apply Online",
+   "sector": "Government",
+   "level": "Central",
+   "state": "Delhi",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2027-01-13",
+   "posted": "2026-12-30",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/aiims-new-delhi-project-research-scientist-i-medical-recruitment-2026-3095047",
+   "notification": "https://www.aiims.edu/images/pdf/recruitment/advertisement/RADIATION%20-29-12-26.pdf",
+   "detail": true
+  },
+  {
+   "id": "be08832d5e4d",
+   "title": "Nainital Bank Advisor - STC Recruitment 2026 – Apply Offline",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": 65,
+   "last_date": "2027-01-16",
+   "posted": "2026-12-30",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/nainital-bank-advisor-stc-on-contract-recruitment-2026-3095045",
+   "notification": "https://www.nainitalbank.bank.in/admin/Uploads/Careers/Attachements/bc02db2a14954b92848d436f1213affb.pdf",
+   "detail": true
+  },
+  {
+   "id": "c13dc7a6c24f",
+   "title": "Nainital Bank HR Advisor Recruitment 2026 – Apply Offline",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": 65,
+   "last_date": "2027-01-16",
+   "posted": "2026-12-30",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/nainital-bank-hr-advisor-on-contract-recruitment-2026-3095043",
+   "notification": "https://www.nainitalbank.bank.in/admin/Uploads/Careers/Attachements/21a81b10bd8744e5b0a7b3c07f2d5342.pdf",
+   "detail": true
+  },
   {
    "id": "ac06b375143e",
    "title": "JKSSB Exam Date 2026 Postponed - Check Constable (Photographer) & Constable (Telecommunication) Notice",
@@ -3515,6 +3587,24 @@
    "source": "RojgarResult",
    "link": "https://rojgarresult.com/upsc-cds-result/",
    "notification": "https://doc.sarkariresults.org.in/CDS_I_2026_OTA_FR_Eng_29122026.pdf",
+   "detail": true
+  },
+  {
+   "id": "65e5d90bf77c",
+   "title": "KRCL Chief Operations Manager Recruitment 2026 – Apply Online",
+   "sector": "Government",
+   "level": "Central",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2027-01-12",
+   "posted": "2026-12-29",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/krcl-chief-operations-manager-com-recruitment-2026-3095041",
+   "notification": "https://konkanrailway.com/sites/default/files/2026-12/COM%20notification.pdf",
    "detail": true
   },
   {
@@ -9522,24 +9612,6 @@
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/gmc-nalgonda-recruitment-2026-associate-professor-3094303",
    "notification": "https://api.mularemote.in/files/files/notifications/GMC-NLG-%20Contract%20Faculty%20Notification%2028.12.2026.pdf",
-   "detail": true
-  },
-  {
-   "id": "239fb7159546",
-   "title": "ONGC Apprentice Recruitment 2026 – Apply Online for 3047 Posts",
-   "sector": "Government",
-   "level": "Central",
-   "state": "",
-   "district": "",
-   "area": [],
-   "quals": [],
-   "age_min": 18,
-   "age_max": 24,
-   "last_date": "2026-11-29",
-   "posted": "2026-12-26",
-   "source": "FreeJobAlert",
-   "link": "https://www.freejobalert.com/articles/ongc-apprentice-recruitment-2026-3077536",
-   "notification": "https://ongcindia.com/documents/77751/2660534/Advertisement-engagement-Apprentices2026-27.pdf/e926a825-c08b-6403-60f1-ea0232bcaab8",
    "detail": true
   },
   {
@@ -27675,24 +27747,6 @@
    "source": "RojgarResult",
    "link": "https://rojgarresult.com/sbi-sco-rajbhasha-adhikar-2026/",
    "notification": "https://rojgarresult.com/",
-   "detail": true
-  },
-  {
-   "id": "f2c1d7961648",
-   "title": "NTA NIFTEE Admission 2027 Exam City Details",
-   "sector": "Government",
-   "level": "Central",
-   "state": "",
-   "district": "",
-   "area": [],
-   "quals": [],
-   "age_min": null,
-   "age_max": null,
-   "last_date": "2026-11-29",
-   "posted": "2026-12-21",
-   "source": "RojgarResult",
-   "link": "https://rojgarresult.com/nta-niftee-admission-2027/",
-   "notification": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/12/202612211000987241.pdf",
    "detail": true
   },
   {
