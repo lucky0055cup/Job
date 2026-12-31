@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:44:10+00:00",
+ "updated": "2026-12-31T03:31:33+00:00",
  "sources": [
   {
    "source": "FreeJobAlert",
@@ -8,13 +8,13 @@
   },
   {
    "source": "SarkariResult",
-   "items": 10,
-   "error": null
+   "items": 0,
+   "error": "HTTP Error 403: Forbidden"
   },
   {
    "source": "RojgarResult",
-   "items": 0,
-   "error": "HTTP Error 403: Forbidden"
+   "items": 10,
+   "error": null
   },
   {
    "source": "SarkariNaukriBlog",
@@ -104,7 +104,7 @@
   {
    "source": "WBSSC",
    "items": 0,
-   "error": "<urlopen error timed out>"
+   "error": "<urlopen error [Errno -5] No address associated with hostname>"
   },
   {
    "source": "WBHRB Health Recruitment",
@@ -128,7 +128,7 @@
   },
   {
    "source": "WBSEDCL",
-   "items": 0,
+   "items": 16,
    "error": null
   },
   {
@@ -163,8 +163,8 @@
   },
   {
    "source": "Jobs in Kolkata",
-   "items": 0,
-   "error": "<urlopen error [Errno 101] Network is unreachable>"
+   "items": 48,
+   "error": null
   },
   {
    "source": "FreeJobAlert (home)",
@@ -173,8 +173,8 @@
   },
   {
    "source": "India Government Jobs",
-   "items": 118,
-   "error": null
+   "items": 0,
+   "error": "HTTP Error 429: Too Many Requests"
   }
  ],
  "jobs": [
@@ -11382,24 +11382,6 @@
    "detail": true
   },
   {
-   "id": "b5fcd81e05af",
-   "title": "NTA SHRESTHA (NETS) Admission 2027 Exam City Details",
-   "sector": "Government",
-   "level": "Central",
-   "state": "",
-   "district": "",
-   "area": [],
-   "quals": [],
-   "age_min": null,
-   "age_max": null,
-   "last_date": "2026-11-30",
-   "posted": "2026-12-28",
-   "source": "RojgarResult",
-   "link": "https://rojgarresult.com/nta-shrestha-nets-admission-2027/",
-   "notification": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/12/20261220645683577.pdf",
-   "detail": true
-  },
-  {
    "id": "17743c039fff",
    "title": "Notice Inviting Online Tender (E-Tender) for Printing and supply of Souvenir for Haldia Fair, 2027 at Sanhati Maidan, Satish Samanta Trade Centre, Ranichak, Haldia, Purba Medinipur.",
    "sector": "Government",
@@ -16669,24 +16651,6 @@
    "source": "FreeJobAlert",
    "link": "https://www.freejobalert.com/articles/upsssc-junior-subordinate-service-mains-exam-date-2026-3093789",
    "notification": "https://www.freejobalert.com/articles/rrb-section-controller-exam-date-advt-03-2026-3093768",
-   "detail": true
-  },
-  {
-   "id": "675ec3057f34",
-   "title": "OPSC ASO Exam Date 2026 Out - Download Schedule PDF",
-   "sector": "Government",
-   "level": "State",
-   "state": "Odisha",
-   "district": "",
-   "area": [],
-   "quals": [],
-   "age_min": null,
-   "age_max": null,
-   "last_date": "2026-11-30",
-   "posted": "2026-12-24",
-   "source": "FreeJobAlert",
-   "link": "https://www.freejobalert.com/articles/opsc-aso-exam-date-2026-3093788",
-   "notification": "https://opsc.gov.in/wp-content/uploads/2026/12/152627_ASO_Programme_Notice.pdf",
    "detail": true
   },
   {
@@ -70613,30 +70577,6 @@
    "source": "India Government Jobs",
    "link": "https://www.indgovtjobs.in/search/label/Odisha%20Jobs",
    "notification": "https://www.indiancoastguard.gov.in/sites/default/files/English%20advertisement%20for%20FOS_0.pdf",
-   "detail": true
-  },
-  {
-   "id": "6ef1cfa2ca27",
-   "title": "Punjab Jobs",
-   "sector": "Government",
-   "level": "State",
-   "state": "Punjab",
-   "district": "",
-   "area": [],
-   "quals": [
-    "10th Pass",
-    "ITI",
-    "Graduate",
-    "Post Graduate",
-    "Teaching (B.Ed/TET)"
-   ],
-   "age_min": 18,
-   "age_max": 35,
-   "last_date": "2026-11-30",
-   "posted": "2026-12-10",
-   "source": "India Government Jobs",
-   "link": "https://www.indgovtjobs.in/search/label/Punjab%20Jobs",
-   "notification": "https://g03.tcsion.com//per/g03/pub/726/EForms/image/ImageDocUpload/71161/7/9701461930.pdf",
    "detail": true
   },
   {
