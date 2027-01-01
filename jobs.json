@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T20:06:59+00:00",
+ "updated": "2027-01-01T01:33:47+00:00",
  "sources": [
   {
    "source": "FreeJobAlert",
@@ -48,7 +48,7 @@
   },
   {
    "source": "IBPS",
-   "items": 14,
+   "items": 15,
    "error": null
   },
   {
@@ -59,7 +59,7 @@
   {
    "source": "SBI Careers",
    "items": 0,
-   "error": "HTTP Error 404: Not Found"
+   "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>"
   },
   {
    "source": "KVS",
@@ -138,12 +138,12 @@
   },
   {
    "source": "Hooghly District",
-   "items": 10,
+   "items": 8,
    "error": null
   },
   {
    "source": "Purba Medinipur District",
-   "items": 9,
+   "items": 8,
    "error": null
   },
   {
@@ -173,11 +173,155 @@
   },
   {
    "source": "India Government Jobs",
-   "items": 0,
-   "error": "HTTP Error 429: Too Many Requests"
+   "items": 108,
+   "error": null
   }
  ],
  "jobs": [
+  {
+   "id": "6d6e13781ebe",
+   "title": "Advertisement",
+   "sector": "Government",
+   "level": "Central",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": null,
+   "posted": "2027-01-01",
+   "source": "IBPS",
+   "link": "https://www.ibps.in/wp-content/uploads/1.ADVERTISEMENT_FOR_PROFESSOR_AND_DM-AI_APPLICATION_DEVELOPER.pdf",
+   "notification": "https://www.ibps.in/wp-content/uploads/1.ADVERTISEMENT_FOR_PROFESSOR_AND_DM-AI_APPLICATION_DEVELOPER.pdf",
+   "detail": true
+  },
+  {
+   "id": "b92e558bdcd7",
+   "title": "Advertisement",
+   "sector": "Government",
+   "level": "Central",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": null,
+   "posted": "2027-01-01",
+   "source": "IBPS",
+   "link": "https://www.ibps.in/wp-content/uploads/ADVERTISEMENT_FOR_EXEC_SECT__CH_HINDI_OFFICER_ON_CONTRACT_2.pdf",
+   "notification": "https://www.ibps.in/wp-content/uploads/ADVERTISEMENT_FOR_EXEC_SECT__CH_HINDI_OFFICER_ON_CONTRACT_2.pdf",
+   "detail": true
+  },
+  {
+   "id": "cb7868d796f4",
+   "title": "IBPS Careers",
+   "sector": "Government",
+   "level": "Central",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2027-01-29",
+   "posted": "2027-01-01",
+   "source": "IBPS",
+   "link": "https://ibpsreg.ibps.in/ibpsvapdec26/",
+   "notification": "https://ibpsreg.ibps.in/ibpsvapdec26/",
+   "detail": true
+  },
+  {
+   "id": "588099ffae28",
+   "title": "BSNL Jobs List",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": null,
+   "posted": "2027-01-01",
+   "source": "India Government Jobs",
+   "link": "https://www.indgovtjobs.in/2015/08/BSNL-Recruitment.html",
+   "notification": "https://www.indgovtjobs.in/2015/08/BSNL-Recruitment.html",
+   "detail": true
+  },
+  {
+   "id": "2c2858eb4486",
+   "title": "High Court of Madras Recruitment 2027 - Apply Online for 143 Various Posts | Last Date 27-01-2027",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2027-01-27",
+   "posted": "2027-01-01",
+   "source": "India Government Jobs",
+   "link": "https://www.indgovtjobs.in/2026/12/high-court-of-madras-recruitment-2027.html",
+   "notification": "https://www.indgovtjobs.in/2026/12/high-court-of-madras-recruitment-2027.html",
+   "detail": true
+  },
+  {
+   "id": "d35acb034d41",
+   "title": "Madras High Court Recruitment Detailed Notification PDF",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": null,
+   "posted": "2027-01-01",
+   "source": "India Government Jobs",
+   "link": "https://drive.google.com/file/d/1pSUHSIA-QcyN-3Ox8FM9EtTWlLuszy4w/view?usp=sharing",
+   "notification": "https://drive.google.com/file/d/1pSUHSIA-QcyN-3Ox8FM9EtTWlLuszy4w/view?usp=sharing",
+   "detail": true
+  },
+  {
+   "id": "b2d530dbfc1e",
+   "title": "Madras High Court Apply Online Link",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": null,
+   "posted": "2027-01-01",
+   "source": "India Government Jobs",
+   "link": "https://www.mhc.tn.gov.in/recruitment/login",
+   "notification": "https://www.mhc.tn.gov.in/recruitment/login",
+   "detail": true
+  },
+  {
+   "id": "ff057224a978",
+   "title": "Older Posts",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": null,
+   "posted": "2027-01-01",
+   "source": "India Government Jobs",
+   "link": "https://www.indgovtjobs.in/search?updated-max=2026-12-31T22:28:00%2B05:30&max-results=10",
+   "notification": "https://www.indgovtjobs.in/search?updated-max=2026-12-31T22:28:00%2B05:30&max-results=10",
+   "detail": true
+  },
   {
    "id": "d418aaca5a04",
    "title": "Panjab University B.A. Sem-IV Distance Education, B.Sc. Human Genetics Sem-IV and P.G. Diploma Punjabi Sem-II Result 2026 Out - Check Online",
@@ -3342,6 +3486,81 @@
    "source": "FreeJobAlert (home)",
    "link": "https://www.freejobalert.com/articles/tnpsc-recruitment-2027-assistant-engineer-and-chemist-3087596",
    "notification": "https://tnpsc.gov.in/document/english/CTS%20-Non%20Interview-II%20English.pdf",
+   "detail": true
+  },
+  {
+   "id": "d39863bf34c0",
+   "title": "MPPSC Assistant Director Industrial Health and Safety Recruitment 2026 – Apply Online",
+   "sector": "Government",
+   "level": "State",
+   "state": "Madhya Pradesh",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": 45,
+   "last_date": "2027-05-14",
+   "posted": "2026-12-31",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/mppsc-assistant-director-industrial-health-and-safety-recruitment-2026-3095733",
+   "notification": "https://mppsc.mp.gov.in/uploads/advertisement/Advt_Ass_Director_Industrial_Health_and_Safety_(Inspector_of_Factories)-_2027_Dated_31_12_2026.pdf",
+   "detail": true
+  },
+  {
+   "id": "873a09648d2e",
+   "title": "HSSC Group C Posts Recruitment 2027 – Apply Online",
+   "sector": "Government",
+   "level": "State",
+   "state": "Haryana",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": 27,
+   "age_max": 35,
+   "last_date": "2027-01-23",
+   "posted": "2026-12-31",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/hssc-group-c-posts-cet-phase-ii-recruitment-2027-3095731",
+   "notification": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-cde0490a004a/advertisements",
+   "detail": true
+  },
+  {
+   "id": "48e872660bd0",
+   "title": "District Health Society, Tiruvannamalai Recruitment 2027 – Apply Offline for 31 Nursing Therapist / Therapeutic Assistant and More Posts",
+   "sector": "Government",
+   "level": "District",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [
+    "B.Tech / BE",
+    "Medical / Nursing"
+   ],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2027-01-13",
+   "posted": "2026-12-31",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/district-health-society-tiruvannamalai-recruitment-2027-nursing-3095729",
+   "notification": "https://cdn.s3waas.gov.in/s318997733ec258a9fcaf239cc55d53363/uploads/2026/12/17987268989682.pdf",
+   "detail": true
+  },
+  {
+   "id": "2985817c9c64",
+   "title": "ISRO SDSC SHAR 2025 Result 2026 for 141 Post",
+   "sector": "Government",
+   "level": "Central",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": null,
+   "posted": "2026-12-31",
+   "source": "RojgarResult",
+   "link": "https://rojgarresult.com/isro-sdsc-shar-2025/",
+   "notification": "https://apps.shar.gov.in/sdscshar/downloadpdf/01_2025/NoticeforExamdate.pdf",
    "detail": true
   },
   {
@@ -26969,26 +27188,6 @@
    "source": "RojgarResult",
    "link": "https://rojgarresult.com/ssc-jht-result/",
    "notification": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_CHTE_2025_23122026.pdf",
-   "detail": true
-  },
-  {
-   "id": "41d113e8f309",
-   "title": "UPSSSC Lower PCS 10+2 Exam Date 2026 for 1784 Post",
-   "sector": "Government",
-   "level": "State",
-   "state": "Uttar Pradesh",
-   "district": "",
-   "area": [],
-   "quals": [
-    "12th Pass"
-   ],
-   "age_min": null,
-   "age_max": null,
-   "last_date": "2026-12-01",
-   "posted": "2026-12-23",
-   "source": "RojgarResult",
-   "link": "https://rojgarresult.com/upsssc-lower-pcs-inter-2026/",
-   "notification": "https://doc.sarkariresults.org.in/upsssc-26exam-2026-notification.pdf",
    "detail": true
   },
   {
