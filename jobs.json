@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T18:00:52+00:00",
+ "updated": "2027-01-01T23:30:29+00:00",
  "sources": [
   {
    "source": "FreeJobAlert",
@@ -8,8 +8,8 @@
   },
   {
    "source": "SarkariResult",
-   "items": 0,
-   "error": "HTTP Error 403: Forbidden"
+   "items": 10,
+   "error": null
   },
   {
    "source": "RojgarResult",
@@ -53,8 +53,8 @@
   },
   {
    "source": "UCO Bank",
-   "items": 17,
-   "error": null
+   "items": 0,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "SBI Careers",
@@ -168,13 +168,13 @@
   },
   {
    "source": "FreeJobAlert (home)",
-   "items": 117,
+   "items": 116,
    "error": null
   },
   {
    "source": "India Government Jobs",
-   "items": 0,
-   "error": "HTTP Error 429: Too Many Requests"
+   "items": 108,
+   "error": null
   }
  ],
  "jobs": [
@@ -2816,6 +2816,158 @@
    "source": "RojgarResult",
    "link": "https://rojgarresult.com/uksssc-iti-instructor-2027/",
    "notification": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/20261231556416573.pdf",
+   "detail": true
+  },
+  {
+   "id": "c77e748209e0",
+   "title": "VBSPU Recruitment 2027 – Walkin for 7 Guest Lecturer Posts",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2027-01-05",
+   "posted": "2027-01-01",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/vbspu-recruitment-2027-guest-lecturer-3095975",
+   "notification": "https://vbspu.ac.in/site/writereaddata/UploadNews/pdf/C_202701012202588820.pdf",
+   "detail": true
+  },
+  {
+   "id": "dc685c427d64",
+   "title": "UPSC CPF CAPF 2025 Allocated Force Details 2027",
+   "sector": "Government",
+   "level": "Central",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": 20,
+   "age_max": 25,
+   "last_date": null,
+   "posted": "2027-01-01",
+   "source": "SarkariResult",
+   "link": "https://www.sarkariresult.com/upsc/upsc-cpf-ac-capf-2025/",
+   "notification": "https://doc.sarkariresults.org.in/UPSC_CPF_AC_2025_Notification_SarkariResult_Com.pdf",
+   "detail": true
+  },
+  {
+   "id": "0ae5686fb491",
+   "title": "CPCL Executive Admit Card 2026 for 41 Post",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2026-12-10",
+   "posted": "2027-01-01",
+   "source": "SarkariResult",
+   "link": "https://www.sarkariresult.com/2026/cpcl-executive-advt-2-2026/",
+   "notification": "https://www.cpcl.co.in/wp-content/uploads/2026/12/Notification-of-Exam-Date-and-Test-City-for-CBT.pdf",
+   "detail": true
+  },
+  {
+   "id": "ad5dc99624db",
+   "title": "CISF Constable / Driver 2024 Result 2026 for 1124 Post",
+   "sector": "Government",
+   "level": "Central",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": null,
+   "posted": "2027-01-01",
+   "source": "SarkariResult",
+   "link": "https://www.sarkariresult.com/force/cisf-constable-driver-feb25/",
+   "notification": "https://doc.sarkariresults.org.in/CISF_Constable_Fire_Driver_Notification_2025.pdf",
+   "detail": true
+  },
+  {
+   "id": "48ace0ac088e",
+   "title": "Indian Airforce Agniveervayu Intake 01/2028 Online Form 2027",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [
+    "12th Pass"
+   ],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2027-02-01",
+   "posted": "2027-01-01",
+   "source": "SarkariResult",
+   "link": "https://www.sarkariresult.com/force/indian-airforce-agniveervayu-01-2028/",
+   "notification": "https://iafrecruitment.edcil.co.in/agniveervayu/pdffiles/Final%20Advt%20Agniveervayu%2001%20of%2028.pdf",
+   "detail": true
+  },
+  {
+   "id": "6eb5c81c1e2f",
+   "title": "HPRCA Assistant Craft Instructor Online Form 2027 for 105 Post",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2027-01-23",
+   "posted": "2027-01-01",
+   "source": "SarkariResult",
+   "link": "https://www.sarkariresult.com/2026/hprca-assistant-craft-instructor-dce26/",
+   "notification": "https://www.sarkariresult.com/wp-content/uploads/2027/01/HPRCA.pdf",
+   "detail": true
+  },
+  {
+   "id": "925a521c1fbe",
+   "title": "RRB Level 1 Official Short Notification Pdf",
+   "sector": "Government",
+   "level": "Central",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": null,
+   "posted": "2027-01-01",
+   "source": "India Government Jobs",
+   "link": "https://drive.google.com/file/d/1XIzYr37BJ1xg5VO_bnTN7Bu6W7qNeWR_/view?usp=sharing",
+   "notification": "https://drive.google.com/file/d/1XIzYr37BJ1xg5VO_bnTN7Bu6W7qNeWR_/view?usp=sharing",
+   "detail": true
+  },
+  {
+   "id": "7ab2de0738ae",
+   "title": "Older Posts",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [
+    "12th Pass",
+    "Graduate",
+    "Post Graduate",
+    "B.Tech / BE",
+    "Law"
+   ],
+   "age_min": null,
+   "age_max": 56,
+   "last_date": null,
+   "posted": "2027-01-01",
+   "source": "India Government Jobs",
+   "link": "https://www.indgovtjobs.in/search?updated-max=2027-01-01T18:39:00%2B05:30&max-results=10",
+   "notification": "https://www.indgovtjobs.in/2017/04/Employment-News.html",
    "detail": true
   },
   {
