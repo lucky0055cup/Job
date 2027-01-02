@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T23:30:29+00:00",
+ "updated": "2027-01-02T03:41:28+00:00",
  "sources": [
   {
    "source": "FreeJobAlert",
@@ -13,8 +13,8 @@
   },
   {
    "source": "RojgarResult",
-   "items": 10,
-   "error": null
+   "items": 0,
+   "error": "HTTP Error 403: Forbidden"
   },
   {
    "source": "SarkariNaukriBlog",
@@ -53,8 +53,8 @@
   },
   {
    "source": "UCO Bank",
-   "items": 0,
-   "error": "HTTP Error 503: Service Unavailable"
+   "items": 8,
+   "error": null
   },
   {
    "source": "SBI Careers",
@@ -163,8 +163,8 @@
   },
   {
    "source": "Jobs in Kolkata",
-   "items": 48,
-   "error": null
+   "items": 0,
+   "error": "<urlopen error [Errno 101] Network is unreachable>"
   },
   {
    "source": "FreeJobAlert (home)",
@@ -173,11 +173,176 @@
   },
   {
    "source": "India Government Jobs",
-   "items": 108,
+   "items": 92,
    "error": null
   }
  ],
  "jobs": [
+  {
+   "id": "a9b4176d2a86",
+   "title": "TGPRB SCT PC Civil Answer Key 2027 Out - Download PWT Preliminary Key PDF",
+   "sector": "Government",
+   "level": "State",
+   "state": "Telangana",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": "2027-01-04",
+   "posted": "2027-01-02",
+   "source": "FreeJobAlert",
+   "link": "https://www.freejobalert.com/articles/tgprb-sct-pc-civil-sct-pcs-or-equivalent-answer-key-2027-3095976",
+   "notification": "https://www.tgprb.in/SI_PC_2026/PC%20PWT%20Preliminary%20Key.pdf",
+   "detail": true
+  },
+  {
+   "id": "720ca5ed2c54",
+   "title": "BRIC NABI Scientist Recruitment 2027 – Apply Online for 05 Scientist Posts",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": 40,
+   "last_date": "2027-02-01",
+   "posted": "2027-01-02",
+   "source": "India Government Jobs",
+   "link": "https://www.indgovtjobs.in/2027/01/bric-nabi-scientist-recruitment-2027.html",
+   "notification": "https://nabi.res.in/backend/web/img/jobs/jobs-684-Scientist%20Advertisement%202027.pdf",
+   "detail": true
+  },
+  {
+   "id": "d90d9f9e7acd",
+   "title": "Download PDF",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": null,
+   "posted": "2027-01-02",
+   "source": "India Government Jobs",
+   "link": "https://nabi.res.in/backend/web/img/jobs/jobs-684-Scientist%20Advertisement%202027.pdf",
+   "notification": "https://nabi.res.in/backend/web/img/jobs/jobs-684-Scientist%20Advertisement%202027.pdf",
+   "detail": true
+  },
+  {
+   "id": "24f1f9f04e2c",
+   "title": "View Details",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": null,
+   "posted": "2027-01-02",
+   "source": "India Government Jobs",
+   "link": "https://nabi.res.in/backend/web/img/jobs/addendum/jobs-651-pay%20fees.pdf",
+   "notification": "https://nabi.res.in/backend/web/img/jobs/addendum/jobs-651-pay%20fees.pdf",
+   "detail": true
+  },
+  {
+   "id": "6c3266e80339",
+   "title": "View Details",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": null,
+   "posted": "2027-01-02",
+   "source": "India Government Jobs",
+   "link": "https://nabi.res.in/backend/web/img/jobs/addendum/jobs-629-apply%20online.pdf",
+   "notification": "https://nabi.res.in/backend/web/img/jobs/addendum/jobs-629-apply%20online.pdf",
+   "detail": true
+  },
+  {
+   "id": "e21518c226df",
+   "title": "MPRDC AGM and Computer Technician Recruitment 2026 - Apply Online for 48 Posts | Last Date 03-01-2027",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": 35,
+   "age_max": 63,
+   "last_date": "2027-01-03",
+   "posted": "2027-01-02",
+   "source": "India Government Jobs",
+   "link": "https://www.indgovtjobs.in/2026/12/mprdc-agm-and-computer-technician.html",
+   "notification": "https://drive.google.com/file/d/10cxFVW4veuKx33UTGhOIJkIWnSUu2vwq/view?usp=sharing",
+   "detail": true
+  },
+  {
+   "id": "c880d13aba00",
+   "title": "MPRDC Recruitment 2026 Detailed Notification PDF",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": null,
+   "posted": "2027-01-02",
+   "source": "India Government Jobs",
+   "link": "https://drive.google.com/file/d/10cxFVW4veuKx33UTGhOIJkIWnSUu2vwq/view?usp=sharing",
+   "notification": "https://drive.google.com/file/d/10cxFVW4veuKx33UTGhOIJkIWnSUu2vwq/view?usp=sharing",
+   "detail": true
+  },
+  {
+   "id": "8dcd26d764c9",
+   "title": "MPRDC Recruitment 2026 Apply Online Link",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [],
+   "age_min": null,
+   "age_max": null,
+   "last_date": null,
+   "posted": "2027-01-02",
+   "source": "India Government Jobs",
+   "link": "https://www.mponline.gov.in/portal/",
+   "notification": "https://www.mponline.gov.in/quick%20links/product%20catalogue/ERP%20Solution%20(University).pdf",
+   "detail": true
+  },
+  {
+   "id": "9e094895cd47",
+   "title": "Older Posts",
+   "sector": "Government",
+   "level": "Other",
+   "state": "",
+   "district": "",
+   "area": [],
+   "quals": [
+    "10th Pass",
+    "ITI"
+   ],
+   "age_min": 18,
+   "age_max": 33,
+   "last_date": "2027-02-03",
+   "posted": "2027-01-02",
+   "source": "India Government Jobs",
+   "link": "https://www.indgovtjobs.in/search?updated-max=2027-01-01T19:25:00%2B05:30&max-results=10",
+   "notification": "https://drive.google.com/file/d/1XIzYr37BJ1xg5VO_bnTN7Bu6W7qNeWR_/view?usp=sharing",
+   "detail": true
+  },
   {
    "id": "6d6e13781ebe",
    "title": "Advertisement",
@@ -59322,24 +59487,6 @@
    "detail": true
   },
   {
-   "id": "2f99a4555629",
-   "title": "DLRL DRDO Consultant Recruitment 2026 – Apply Offline",
-   "sector": "Government",
-   "level": "Central",
-   "state": "",
-   "district": "",
-   "area": [],
-   "quals": [],
-   "age_min": null,
-   "age_max": 63,
-   "last_date": "2026-12-02",
-   "posted": "2026-12-14",
-   "source": "FreeJobAlert",
-   "link": "https://www.freejobalert.com/articles/dlrl-drdo-consultant-recruitment-2026-3081204",
-   "notification": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtDLRL13112026.pdf",
-   "detail": true
-  },
-  {
    "id": "ee43d05d3224",
    "title": "VDU Faculty Recruitment 2026 – Walkin for 37 Head of the Department, Assistant Professor Posts",
    "sector": "Government",
@@ -79196,44 +79343,6 @@
    "source": "SarkariNaukriBlog",
    "link": "https://www.sarkarinaukriblog.com/2026/09/nic-scientific-technical-assistant.html",
    "notification": "https://www.sarkarinaukriblog.com/2026/09/nic-scientific-technical-assistant.html",
-   "detail": true
-  },
-  {
-   "id": "5fb242110e68",
-   "title": "UPSC Geo-Scientist Recruitment Examination 2027",
-   "sector": "Government",
-   "level": "Central",
-   "state": "Delhi",
-   "district": "",
-   "area": [],
-   "quals": [],
-   "age_min": 21,
-   "age_max": 32,
-   "last_date": null,
-   "posted": "2026-09-03",
-   "source": "SarkariNaukriBlog",
-   "link": "https://www.sarkarinaukriblog.com/2026/09/upsc-geo-scientist-recruitment.html",
-   "notification": "https://www.upsc.gov.in/sites/default/files/Notif-CGSPE-2027-Engl-020926.pdf",
-   "detail": true
-  },
-  {
-   "id": "76be83c1edb5",
-   "title": "SSC Junior Engineer Recruitment Examination 2026",
-   "sector": "Government",
-   "level": "Central",
-   "state": "",
-   "district": "",
-   "area": [],
-   "quals": [
-    "B.Tech / BE"
-   ],
-   "age_min": null,
-   "age_max": null,
-   "last_date": null,
-   "posted": "2026-09-03",
-   "source": "SarkariNaukriBlog",
-   "link": "https://www.sarkarinaukriblog.com/2026/09/ssc-junior-engineer-recruitment.html",
-   "notification": "https://www.sarkarinaukriblog.com/2026/09/ssc-junior-engineer-recruitment.html",
    "detail": true
   }
  ]
